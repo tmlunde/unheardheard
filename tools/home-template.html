@@ -127,6 +127,20 @@
     </div>
   </section>
 
+  <section id="film" data-screen-label="Film" style="background: var(--bg); padding: 120px var(--pad); border-top: 1px solid var(--line);">
+    <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 64px; align-items: end;">
+        <div style="display: flex; flex-direction: column; gap: 16px;">
+          <span class="label" style="color: var(--accent);">{{ t.filmLabel }}</span>
+          <h2 style="margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.08; letter-spacing: -0.015em; text-wrap: balance;">{{ t.filmTitle }}</h2>
+        </div>
+        <p class="lead" style="margin: 0; font-size: 18px; line-height: 1.55; color: var(--muted); max-width: 48ch; text-wrap: pretty;">{{ t.filmLead }}</p>
+      </div>
+      <div class="pq-film pq-film-l"><iframe src="https://player.vimeo.com/video/{{ t.filmL }}?dnt=1&amp;title=0&amp;byline=0&amp;portrait=0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="{{ t.filmTitleAttr }}"></iframe></div>
+      <div class="pq-film pq-film-p"><iframe src="https://player.vimeo.com/video/{{ t.filmP }}?dnt=1&amp;title=0&amp;byline=0&amp;portrait=0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="{{ t.filmTitleAttr }}"></iframe></div>
+    </div>
+  </section>
+
   <section id="product" data-screen-label="Product" style="background: var(--bg); padding: 120px var(--pad); border-top: 1px solid var(--line);">
     <div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px 72px; align-items: center;">
       <div style="position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--line); background: #141414;">
