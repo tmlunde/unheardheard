@@ -64,7 +64,6 @@ def paper(fn):
         '<meta property="og:url" content="%s">' % url,
         '<meta property="og:image" content="%s/assets/img/cond-vessel.jpg">' % SITE,
         '<meta name="author" content="Phoniq AS">',
-        '<link rel="icon" href="/assets/favicon-32x32.png" sizes="32x32">',
         '<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False),
         '<!-- seo:end -->'])
     s = re.sub(r'\n?<!-- seo:start -->.*?<!-- seo:end -->', '', s, flags=re.S)
@@ -104,8 +103,6 @@ def index(papers):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{SITE}/Whitepapers/">
 <meta property="og:image" content="{SITE}/assets/img/cond-vessel.jpg">
-<link rel="icon" href="/assets/favicon-32x32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="/assets/ylda/phoniq.css">
@@ -150,7 +147,7 @@ if __name__ == '__main__':
     papers = [paper(fn) for fn in ORDER]
     index(papers)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    import add_tracking
-    add_tracking.main()
+    import add_head
+    add_head.main()
     for p in papers:
         print('%-40s %s' % (p['file'], p['title']))
