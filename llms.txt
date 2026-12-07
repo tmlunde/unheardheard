@@ -1,0 +1,25 @@
+# Phoniq
+
+> Phoniq AS (Bergen, Norway; org. no. 937 389 086) builds acoustic monitoring for fish farms. AI-driven listening posts in each pen hear what the camera cannot see, and turn the sound into decisions, starting with feeding. Phoniq also makes Ylda, a lice-counting app, and runs Phoniq Insight, an open reference database of Norwegian aquaculture.
+
+## Products
+- [Feeding control](https://phoniq.no/en/): one unit per pen with hydrophone, microphone, camera and edge AI. Feeding fish make sound; as appetite fades the soundscape changes, and Phoniq adjusts feeding to what the fish need. Sound decides when the fish are full; the camera confirms when visibility allows. Works in darkness, against the light and in murky water, where cameras fail.
+- [Ylda](https://phoniq.no/ylda): count sea lice on paper, take a photo, and Ylda records the count, with lice alerts and the original sheet archived (Norwegian).
+- [Phoniq Insight](https://iq.phoniq.no/llms.txt): every Norwegian sea site, aquaculture company, hatchery, slaughterhouse and the vessels that visit them, with JSON per entity and bulk downloads.
+
+## White papers
+- [All white papers](https://phoniq.no/Whitepapers/)
+- [Acoustic Monitoring and Salmon Welfare](https://phoniq.no/Whitepapers/whitepaper-salmon-acoustics.html)
+- [Using Cod Vocalizations for Welfare Monitoring in Aquaculture](https://phoniq.no/Whitepapers/whitepaper-cod-acoustics.html)
+- [Sound as an Early-Warning Signal for harmful algal blooms](https://phoniq.no/Whitepapers/whitepaper-hab-early-warning.html)
+- [Passive Acoustic Monitoring for Salmon and Cod Farms](https://phoniq.no/Whitepapers/whitepaper-acoustic-monitoring.html)
+- [Ecosystem Health and Aquaculture Performance](https://phoniq.no/Whitepapers/whitepaper.html)
+
+## Company
+- [Home (Norwegian)](https://phoniq.no/) · [Home (English)](https://phoniq.no/en/)
+- [Privacy](https://phoniq.no/personvern)
+- Contact: skage@phoniq.no
+
+## Optional
+- [Aquaculture directory](https://iq.phoniq.no/katalog/): browsable lists by production area
+- [Open data](https://iq.phoniq.no/data/): CSV/JSON downloads, NLOD 2.0
