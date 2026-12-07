@@ -178,9 +178,6 @@ def head(lang):
         '<meta property="og:image" content="%s/assets/img/cond-vessel.jpg">' % SITE,
         '<meta name="twitter:card" content="summary_large_image">',
         '<meta name="theme-color" content="#04150f">',
-        '<link rel="icon" href="/assets/favicon.ico" sizes="any">',
-        '<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">',
-        '<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">',
         ''.join('<link rel="preload" href="/assets/fonts/%s" as="font" type="font/woff2" crossorigin>\n' % f for f in fonts).rstrip(),
         '<link rel="stylesheet" href="/assets/css/fonts.css">',
         '<link rel="stylesheet" href="/assets/css/home.css">',
@@ -213,5 +210,5 @@ if __name__ == '__main__':
     for lang in LANGS:
         build(lang)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    import add_tracking
-    add_tracking.main()
+    import add_head
+    add_head.main()
