@@ -125,7 +125,13 @@
         }
       ],
       "footPapers": "White papers",
-      "footCatalog": "Havbrukskatalog"
+      "footCatalog": "Havbrukskatalog",
+      "filmLabel": "Filmen",
+      "filmTitle": "Stans fôringen når fisken stopper.",
+      "filmLead": "38 sekunder om hvorfor vi lytter i stedet for å se. Slå på lyden.",
+      "filmTitleAttr": "Phoniq: fôring styrt av lyd (film)",
+      "filmL": "1253425617",
+      "filmP": "1253426348"
     },
     "en": {
       "category": "Listening aquaculture",
@@ -252,7 +258,13 @@
         }
       ],
       "footPapers": "White papers",
-      "footCatalog": "Aquaculture directory"
+      "footCatalog": "Aquaculture directory",
+      "filmLabel": "The film",
+      "filmTitle": "Stop feeding when the fish stop.",
+      "filmLead": "38 seconds on why we listen instead of watch. Turn the sound on.",
+      "filmTitleAttr": "Phoniq: feeding guided by sound (film)",
+      "filmL": "1253427111",
+      "filmP": "1253426796"
     }
   },
   "condPos": [
