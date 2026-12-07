@@ -10,7 +10,7 @@ Idempotent: rerun after editing a paper. For each paper it
   * adds a slim link bar back to phoniq.no and the paper list after <body>.
 The paper text is otherwise left as written.
 """
-import html, json, os, re
+import sys, html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, 'Whitepapers')
@@ -149,5 +149,8 @@ def index(papers):
 if __name__ == '__main__':
     papers = [paper(fn) for fn in ORDER]
     index(papers)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import add_tracking
+    add_tracking.main()
     for p in papers:
         print('%-40s %s' % (p['file'], p['title']))

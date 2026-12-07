@@ -1,6 +1,73 @@
 <!doctype html>
 <html lang="nb">
 <head>
+<!-- gtm:start --><script>
+/* Google Analytics via Tag Manager (GTM-KPK7Z5FR -> GA4 G-JL0N9C45YP), loaded only after consent.
+   The choice is kept in the cookie pq_consent on .phoniq.no, shared by phoniq.no and iq.phoniq.no.
+   Source: phoniq-web/tools/gtm-block.html. Any link with data-pq-consent reopens the choice. */
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function () {
+  var GTM = 'GTM-KPK7Z5FR', D = document, loaded = false;
+  var en = /^en/i.test(D.documentElement.lang || '');
+  var T = en ? { msg: 'We use Google Analytics to see how the site is used. It sets cookies only if you accept.', more: 'Privacy', yes: 'Accept', no: 'Decline' }
+             : { msg: 'Vi bruker Google Analytics for å se hvordan nettstedet brukes. Det settes informasjonskapsler bare hvis du godtar.', more: 'Personvern', yes: 'Godta', no: 'Avslå' };
+  function choice() { var m = D.cookie.match(/(?:^|; )pq_consent=(granted|denied)/); return m && m[1]; }
+  function remember(v) {
+    var dom = /(^|\.)phoniq\.no$/.test(location.hostname) ? '; domain=.phoniq.no' : '';
+    D.cookie = 'pq_consent=' + v + '; max-age=31536000; path=/; SameSite=Lax' + dom + (location.protocol === 'https:' ? '; Secure' : '');
+  }
+  function load() {
+    if (loaded) return; loaded = true;
+    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    gtag('js', new Date());
+    dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var s = D.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM;
+    D.head.appendChild(s);
+  }
+  function clearGa() {
+    D.cookie.split('; ').forEach(function (c) {
+      var n = c.split('=')[0];
+      if (/^_ga/.test(n)) ['', '; domain=.phoniq.no', '; domain=' + location.hostname].forEach(function (d) { D.cookie = n + '=; max-age=0; path=/' + d; });
+    });
+  }
+  function bar() {
+    if (D.getElementById('pq-consent')) return;
+    var b = D.createElement('div');
+    b.id = 'pq-consent'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', en ? 'Cookies' : 'Informasjonskapsler');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483000;max-width:720px;margin:0 auto;box-sizing:border-box;'
+      + 'display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding:16px 20px;border-radius:10px;background:#082e22;color:#eef5f0;'
+      + 'border:1px solid #1d4a3a;box-shadow:0 8px 30px rgba(0,0,0,.25);font:400 15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif';
+    var p = D.createElement('p'); p.style.cssText = 'margin:0;flex:1 1 320px';
+    p.appendChild(D.createTextNode(T.msg + ' '));
+    var a = D.createElement('a'); a.href = 'https://phoniq.no/personvern#informasjonskapsler'; a.textContent = T.more; a.style.color = '#b4d9c7';
+    p.appendChild(a);
+    var btns = D.createElement('div'); btns.style.cssText = 'display:flex;gap:10px';
+    function btn(label, v) {
+      var k = D.createElement('button'); k.type = 'button'; k.textContent = label;
+      k.style.cssText = 'min-width:96px;height:42px;padding:0 18px;border-radius:8px;border:1px solid #b4d9c7;cursor:pointer;font:600 15px system-ui,-apple-system,sans-serif;'
+        + 'background:' + (v === 'granted' ? '#b4d9c7;color:#082e22' : 'transparent;color:#eef5f0');
+      k.addEventListener('click', function () {
+        var was = choice(); remember(v); b.remove();
+        if (v === 'granted') load(); else if (was === 'granted' || loaded) { clearGa(); location.reload(); }
+      });
+      return k;
+    }
+    btns.appendChild(btn(T.no, 'denied')); btns.appendChild(btn(T.yes, 'granted'));
+    b.appendChild(p); b.appendChild(btns);
+    (D.body || D.documentElement).appendChild(b);
+  }
+  if (choice() === 'granted') load();
+  function ready() {
+    if (!choice()) bar();
+    D.addEventListener('click', function (e) {
+      var t = e.target.closest && e.target.closest('[data-pq-consent]');
+      if (t) { e.preventDefault(); bar(); }
+    });
+  }
+  if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', ready); else ready();
+})();
+</script><!-- gtm:end -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ylda · lusetelling fra Phoniq</title>
