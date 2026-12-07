@@ -1,0 +1,266 @@
+{
+  "copy": {
+    "nb": {
+      "category": "Lyttende havbruk",
+      "pre1": "Intelligens",
+      "pre2": "som",
+      "post": "fisken.",
+      "words": [
+        "mater",
+        "lytter til",
+        "beskytter",
+        "forstår"
+      ],
+      "lead": "AI-drevne lytteposter i merden hører det kameraet ikke ser. Phoniq gjør lyden om til beslutninger — først for fôring.",
+      "placeholder": "Søk etter selskap, båt, lokalitet eller eier…",
+      "cta": "Kontakt oss",
+      "search": "Søk",
+      "surprise": "Overrask meg",
+      "orgNr": "Org.nr.",
+      "navFeeding": "Slik virker det",
+      "navMap": "Kart",
+      "signIn": "Logg inn",
+      "navLice": "Lusetelling",
+      "footLice": "Ylda · lusetelling",
+      "footPrivacy": "Personvern",
+      "barNew": "Nytt:",
+      "barText": "Ylda tar lusetellingen fra papir til ferdig ført.",
+      "barLink": "Les mer og bestill",
+      "barClose": "Lukk",
+      "feedLabel": "Slik virker det",
+      "feedTitle": "Lytt. Forstå. Spar fôr.",
+      "feedLead": "Fisk som spiser lager lyd. Når appetitten avtar, endres lydbildet. Phoniq registrerer endringene og justerer fôringen automatisk etter fiskens behov.",
+      "steps": [
+        {
+          "n": "01",
+          "verb": "Lytt",
+          "title": "Ører i hver merd",
+          "body": "AI-drevne lytteposter i hver merd, døgnet rundt. Phoniq hører alt, men løfter bare fram øyeblikkene som betyr noe."
+        },
+        {
+          "n": "02",
+          "verb": "Forstå",
+          "title": "Lyd blir til mening",
+          "body": "Phoniq trener AI på lydbildet på deres lokasjon, og skiller spising fra vind, sjø og fartøy for å forstå når fisken er mett."
+        },
+        {
+          "n": "03",
+          "verb": "Spar fôr",
+          "title": "Kontinuerlig appetittscore",
+          "body": "Appetitten måles hele måltidet. Når fisken nærmer seg mettpunktet, strupes fôringen, før pelleten når bunnen."
+        }
+      ],
+      "prodLabel": "Lyttestasjonen",
+      "prodTitle": "Lyd leder. Bildet bekrefter.",
+      "prodLead": "Én enhet i hver merd. Lyden avgjør når fisken er mett, kameraet bekrefter når sikten tillater det. AI-en regner på merdkanten.",
+      "prodAlt": "Phoniq lyttestasjon, sprengskisse",
+      "parts": [
+        {
+          "part": "HYDROFON",
+          "title": "Hører spisingen under vann",
+          "body": "Fisken spiser under overflaten. Hydrofonen fanger mettpunktet der kameraet ikke ser."
+        },
+        {
+          "part": "MIKROFON",
+          "title": "Skiller fisk fra vær og fartøy",
+          "body": "Hører vind, regn og båter over vannet, så AI-en kan trekke dem fra."
+        },
+        {
+          "part": "KAMERA",
+          "title": "Bekrefter når sikten tillater det",
+          "body": "Bilde som støtte, ikke som eneste kilde. Lyd og bilde vurderes sammen."
+        },
+        {
+          "part": "EDGE AI",
+          "title": "Avgjør på merdkanten",
+          "body": "Analysen kjører i enheten. Appetittscoren kommer i sanntid, uten å vente på skyen."
+        },
+        {
+          "part": "INTERNETTBRO",
+          "title": "Når fram til fôringsrommet",
+          "body": "Sender appetittscore og varsler dit beslutningen tas."
+        }
+      ],
+      "condLabel": "Alltid på vakt",
+      "condTitle": "Ører som aldri går av vakt.",
+      "condLead": "Kameraet trenger lys og klart vann. Lyd trenger bare vann.",
+      "camLabel": "KAMERA",
+      "soundLabel": "LYD · PHONIQ",
+      "camStatus": [
+        "",
+        "INGEN SIKT",
+        "OVEREKSPONERT",
+        "USKARPT",
+        "BEGRENSET UTSNITT",
+        "UTENFOR BILDET"
+      ],
+      "camDay": "SER",
+      "camNight": "INGEN SIKT",
+      "listening": "LYTTER",
+      "vessel": "FARTØY OPPDAGET",
+      "conds": [
+        {
+          "big": "24/7",
+          "body": "Lytter hele døgnet, hele året."
+        },
+        {
+          "big": "Mørke",
+          "body": "Lyd trenger ikke lys. Natt og vinter er like klare som dag."
+        },
+        {
+          "big": "Motlys",
+          "body": "Ingen gjenskinn, ingen overeksponering."
+        },
+        {
+          "big": "Grumset vann",
+          "body": "Alger, partikler og fôrstøv stopper ikke lyden."
+        },
+        {
+          "big": "Hele merden",
+          "body": "Ikke bare det som svømmer forbi linsen."
+        },
+        {
+          "big": "Fartøy",
+          "body": "Fanger opp småbåter, skip og belastning fra operasjoner, også når dere ikke er på anlegget."
+        }
+      ],
+      "footPapers": "White papers",
+      "footCatalog": "Havbrukskatalog"
+    },
+    "en": {
+      "category": "Listening aquaculture",
+      "pre1": "Intelligence",
+      "pre2": "that",
+      "post": "the fish.",
+      "words": [
+        "feeds",
+        "listens to",
+        "protects",
+        "understands"
+      ],
+      "lead": "AI-driven listening posts in the pen hear what the camera cannot see. Phoniq turns the sound into decisions — starting with feeding.",
+      "placeholder": "Search a company, vessel, location or owner…",
+      "cta": "Contact us",
+      "search": "Search",
+      "surprise": "Surprise me",
+      "orgNr": "Org. no.",
+      "navFeeding": "How it works",
+      "navMap": "Map",
+      "signIn": "Sign in",
+      "navLice": "Lice counting",
+      "footLice": "Ylda · lice counting",
+      "footPrivacy": "Privacy",
+      "barNew": "New:",
+      "barText": "Ylda takes lice counts from paper to fully recorded.",
+      "barLink": "Read more and order (Norwegian)",
+      "barClose": "Close",
+      "feedLabel": "How it works",
+      "feedTitle": "Listen. Understand. Save feed.",
+      "feedLead": "Feeding fish make sound. As appetite fades, the soundscape changes. Phoniq registers the changes and adjusts feeding automatically to what the fish need.",
+      "steps": [
+        {
+          "n": "01",
+          "verb": "Listen",
+          "title": "Ears in every pen",
+          "body": "AI-driven listening posts in every pen, around the clock. Phoniq hears everything, but surfaces only the moments that matter."
+        },
+        {
+          "n": "02",
+          "verb": "Understand",
+          "title": "Sound becomes meaning",
+          "body": "Phoniq trains AI on the soundscape at your site, telling feeding apart from wind, sea and vessels to know when the fish are full."
+        },
+        {
+          "n": "03",
+          "verb": "Save feed",
+          "title": "Continuous appetite score",
+          "body": "Appetite is measured through the whole meal. As the fish approach the satiety point, feeding is throttled, before the pellet reaches the bottom."
+        }
+      ],
+      "prodLabel": "The listening station",
+      "prodTitle": "Sound leads. Vision confirms.",
+      "prodLead": "One unit in every pen. Sound decides when the fish are full, the camera confirms when visibility allows. The AI runs at the pen.",
+      "prodAlt": "Phoniq listening station, exploded view",
+      "parts": [
+        {
+          "part": "HYDROPHONE",
+          "title": "Hears feeding under water",
+          "body": "Fish feed below the surface. The hydrophone catches the satiety point where the camera cannot see."
+        },
+        {
+          "part": "MICROPHONE",
+          "title": "Tells fish from weather and vessels",
+          "body": "Hears wind, rain and boats above the water, so the AI can subtract them."
+        },
+        {
+          "part": "CAMERA",
+          "title": "Confirms when visibility allows",
+          "body": "Vision as support, not the only source. Sound and image are weighed together."
+        },
+        {
+          "part": "EDGE AI",
+          "title": "Decides at the pen",
+          "body": "Analysis runs on the unit. The appetite score arrives in real time, without waiting on the cloud."
+        },
+        {
+          "part": "INTERNET BRIDGE",
+          "title": "Reaches the feed room",
+          "body": "Sends appetite score and alerts to where the decision is made."
+        }
+      ],
+      "condLabel": "Always on",
+      "condTitle": "Ears that never clock out.",
+      "condLead": "A camera needs light and clear water. Sound only needs water.",
+      "camLabel": "CAMERA",
+      "soundLabel": "SOUND · PHONIQ",
+      "camStatus": [
+        "",
+        "NO VISIBILITY",
+        "OVEREXPOSED",
+        "BLURRED",
+        "LIMITED VIEW",
+        "OUT OF FRAME"
+      ],
+      "camDay": "VISIBLE",
+      "camNight": "NO VISIBILITY",
+      "listening": "LISTENING",
+      "vessel": "VESSEL DETECTED",
+      "conds": [
+        {
+          "big": "24/7",
+          "body": "Listening all day, all year."
+        },
+        {
+          "big": "Darkness",
+          "body": "Sound needs no light. Night and winter are as clear as day."
+        },
+        {
+          "big": "Glare",
+          "body": "No reflections, no overexposure."
+        },
+        {
+          "big": "Murky water",
+          "body": "Algae, particles and feed dust do not stop sound."
+        },
+        {
+          "big": "The whole pen",
+          "body": "Not just what swims past the lens."
+        },
+        {
+          "big": "Vessels",
+          "body": "Picks up small boats, ships and strain from operations, even when you are not on site."
+        }
+      ],
+      "footPapers": "White papers",
+      "footCatalog": "Aquaculture directory"
+    }
+  },
+  "condPos": [
+    "50% 40%",
+    "50% 50%",
+    "50% 60%",
+    "50% 55%",
+    "65% 50%",
+    "45% 35%"
+  ]
+}
