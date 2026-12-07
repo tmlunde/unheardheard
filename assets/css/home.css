@@ -1,0 +1,37 @@
+/* Home page: what the old in-browser runtime and its script used to do. */
+
+/* The runtime's full-page rule. */
+html, body { height: 100%; margin: 0; }
+#dc-root, #dc-root > .sc-host { height: 100%; }
+
+/* "Always on" section: one column below 900px, two from 900px
+   (was a JS switch on window.innerWidth >= 900). */
+:root {
+  --pq-cond-cols: minmax(0, 1fr);
+  --pq-block-h: 46vh;
+  --pq-m-order: -1;
+  --pq-m-top: 0px;
+  --pq-m-pad: 12px 0 16px;
+  --pq-img-h: 32vh;
+  --pq-sound-h: 64px;
+}
+@media (min-width: 900px) {
+  :root {
+    --pq-cond-cols: minmax(0, 5fr) minmax(0, 6fr);
+    --pq-block-h: 62vh;
+    --pq-m-order: 0;
+    --pq-m-top: 12vh;
+    --pq-m-pad: 0;
+    --pq-img-h: min(56vh, 40vw);
+    --pq-sound-h: clamp(88px, 14vh, 140px);
+  }
+}
+
+/* "How it works" reveal. Hidden only when JS runs (html.js), so the text is
+   always there for crawlers and for visitors without JS. home.js adds .pq-in
+   when the block scrolls into view; the inline transitions then play. */
+html.js [data-pq="feedHead"]:not(.pq-in) .label { opacity: 0 !important; }
+html.js [data-pq="feedHead"]:not(.pq-in) h2 { opacity: 0 !important; filter: blur(10px) !important; transform: translateY(18px) !important; }
+html.js [data-pq="feedHead"]:not(.pq-in) .lead { opacity: 0 !important; transform: translateY(18px) !important; }
+html.js [data-pq="feedGrid"]:not(.pq-in) > div:first-child { transform: scaleX(0) !important; }
+html.js [data-pq="feedGrid"]:not(.pq-in) > div:last-child > div { opacity: 0 !important; filter: blur(8px) !important; transform: translateY(24px) !important; }

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://phoniq.no/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://phoniq.no/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phoniq.no/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phoniq.no/"/>
+  </url>
+  <url>
+    <loc>https://phoniq.no/en/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://phoniq.no/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phoniq.no/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phoniq.no/"/>
+  </url>
+  <url><loc>https://phoniq.no/ylda</loc></url>
+  <url><loc>https://phoniq.no/personvern</loc></url>
+  <url><loc>https://phoniq.no/Whitepapers/</loc></url>
+  <url><loc>https://phoniq.no/Whitepapers/whitepaper-salmon-acoustics.html</loc></url>
+  <url><loc>https://phoniq.no/Whitepapers/whitepaper-cod-acoustics.html</loc></url>
+  <url><loc>https://phoniq.no/Whitepapers/whitepaper-hab-early-warning.html</loc></url>
+  <url><loc>https://phoniq.no/Whitepapers/whitepaper-acoustic-monitoring.html</loc></url>
+  <url><loc>https://phoniq.no/Whitepapers/whitepaper.html</loc></url>
+</urlset>

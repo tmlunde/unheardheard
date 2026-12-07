@@ -1,0 +1,162 @@
+<x-dc>
+
+<div style="min-height: 100vh; background: var(--bg); color: var(--text); font-family: var(--ui);">
+  <sc-if value="{{ showBar }}" hint-placeholder-val="{{ true }}">
+    <div style="background: var(--accent); color: var(--accent-ink);">
+      <div style="max-width: 1280px; margin: 0 auto; padding: 2px var(--pad); box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 0 16px; flex-wrap: wrap; font-size: 14px; line-height: 1.4;">
+        <span style="padding: 8px 0;"><span style="font-weight: 600;">{{ t.barNew }}</span> {{ t.barText }}</span>
+        <a href="/ylda" style="color: var(--accent-ink); font-weight: 600; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; text-decoration: underline; text-underline-offset: 3px;">{{ t.barLink }} <span aria-hidden="true">→</span></a>
+        <button sc-camel-on-click="{{ hideBar }}" aria-label="{{ t.barClose }}" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 0; background: transparent; color: var(--accent-ink); cursor: pointer; font: 400 20px var(--ui);">×</button>
+      </div>
+    </div>
+  </sc-if>
+  <section data-screen-label="Hero" style="position: relative; min-height: 100vh; display: flex; flex-direction: column; overflow: hidden; background: var(--canvas);">
+    <sc-if value="{{ hasVimeo }}" hint-placeholder-val="{{ false }}">
+      <iframe src="{{ vimeoSrc }}" allow="autoplay; fullscreen" frameborder="0" title="Background video" style="position: absolute; top: 50%; left: 50%; width: 100vw; height: 56.25vw; min-height: 100%; min-width: 177.78vh; transform: translate(-50%, -50%) scale(1.08); filter: {{ videoFilter }}; transition: {{ videoTransition }}; border: 0; pointer-events: none;"></iframe>
+    </sc-if>
+    <sc-if value="{{ hasVideo }}" hint-placeholder-val="{{ false }}">
+      <video ref="{{ videoRef }}" autoplay="" muted="" loop="" playsinline="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); filter: {{ videoFilter }}; transition: {{ videoTransition }};"></video>
+    </sc-if>
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4,21,15,0.55) 0%, rgba(4,21,15,0.35) 45%, rgba(8,46,34,0.92) 100%);"></div>
+    <sc-if value="{{ fCircle }}" hint-placeholder-val="{{ false }}">
+      <div style="position: absolute; width: 261.8vh; height: 261.8vh; left: calc(50vw - 80.9vh - 130.9vh); top: calc(50% - 130.9vh); border-radius: 50%; border: 1px solid var(--line); pointer-events: none;"></div>
+      <div style="position: absolute; width: 161.8vh; height: 161.8vh; left: calc(50vw - 161.8vh); top: calc(50% - 80.9vh); border-radius: 50%; background: rgba(4,21,15,0.55); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--line); pointer-events: none;"></div>
+    </sc-if>
+    <sc-if value="{{ fHatch }}" hint-placeholder-val="{{ false }}">
+      <div style="position: absolute; inset: 0; background: repeating-linear-gradient(135deg, rgba(107,141,126,0.35) 0 1px, transparent 1px 12px), rgba(4,21,15,0.5); -webkit-mask-image: linear-gradient(90deg, #000 35%, transparent 72%); mask-image: linear-gradient(90deg, #000 35%, transparent 72%); pointer-events: none;"></div>
+    </sc-if>
+    <sc-if value="{{ fWave }}" hint-placeholder-val="{{ false }}">
+      <div style="position: absolute; inset: 0; background: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='24'%3E%3Cpath d='M0 12 Q30 2 60 12 T120 12 T180 12 T240 12' fill='none' stroke='%236b8d7e' stroke-opacity='0.4' stroke-width='1'/%3E%3C/svg%3E&quot;) 0 0 / 240px 24px, rgba(4,21,15,0.5); -webkit-mask-image: linear-gradient(90deg, #000 35%, transparent 72%); mask-image: linear-gradient(90deg, #000 35%, transparent 72%); pointer-events: none;"></div>
+    </sc-if>
+    <sc-if value="{{ fPanel }}" hint-placeholder-val="{{ false }}">
+      <div style="position: absolute; top: 0; bottom: 0; left: 0; width: calc(max((100vw - 1280px) / 2, 0px) + min(820px, 78vw)); background: rgba(4,21,15,0.6); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-right: 1px solid var(--line); pointer-events: none;"></div>
+    </sc-if>
+
+    <header style="position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px var(--pad); max-width: 1280px; width: 100%; margin: 0 auto; box-sizing: border-box;">
+      <a href="/" style="display: flex;"><img src="52ca9e2a-7cfd-4ae7-ae98-182856808046" alt="Phoniq" style="height: 36px; width: auto; display: block;"></a>
+      <nav style="display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 8px;">
+        <a href="#feeding" style="color: var(--muted); font-size: 14px; padding: 10px 12px;">{{ t.navFeeding }}</a>
+        <a href="https://iq.phoniq.no" style="color: var(--muted); font-size: 14px; padding: 10px 12px;">Insight</a>
+        <a href="https://map.phoniq.no" style="color: var(--muted); font-size: 14px; padding: 10px 12px;">{{ t.navMap }}</a>
+        <a href="/ylda" style="color: var(--muted); font-size: 14px; padding: 10px 12px;">{{ t.navLice }}</a>
+        <div style="display: flex; gap: 2px; border: 1px solid var(--line-strong); border-radius: var(--r); padding: 2px;">
+          <button sc-camel-on-click="{{ setNb }}" style="font: 600 12px var(--ui); letter-spacing: 0.06em; padding: 6px 10px; border: 0; border-radius: var(--r-sm); cursor: pointer; background: {{ nbBg }}; color: {{ nbFg }};">NO</button>
+          <button sc-camel-on-click="{{ setEn }}" style="font: 600 12px var(--ui); letter-spacing: 0.06em; padding: 6px 10px; border: 0; border-radius: var(--r-sm); cursor: pointer; background: {{ enBg }}; color: {{ enFg }};">EN</button>
+        </div>
+        <a class="btn sm" href="https://app.phoniq.no" style="color: var(--text);">{{ t.signIn }}</a>
+      </nav>
+    </header>
+
+    <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 40px; padding: 48px var(--pad) 96px; max-width: 1280px; width: 100%; margin: 0 auto; box-sizing: border-box;">
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+        <span class="label" style="color: var(--accent);">{{ t.category }}</span>
+        <h1 style="margin: 0 0 0 -0.06em; display: flex; flex-direction: column; font-family: var(--serif); font-weight: 300; font-size: clamp(44px, min(7.4vw, 12vh), 120px); line-height: 1.06; letter-spacing: -0.035em; color: var(--text);">
+          <span style="white-space: nowrap;">{{ t.pre1 }}</span>
+          <span style="white-space: nowrap; display: flex; gap: 0.25em;"><span>{{ t.pre2 }}</span><span style="color: var(--accent);">{{ wordEl }}</span></span>
+          <span style="white-space: nowrap;">{{ t.post }}</span>
+        </h1>
+      </div>
+      <div style="display: flex; gap: 12px;">
+        <a class="btn primary" href="mailto:skage@phoniq.no" style="height: 52px; padding: 0 28px; font-size: 16px; display: inline-flex; align-items: center;">{{ t.cta }}</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="feeding" data-screen-label="Feeding" style="background: var(--bg); padding: 120px var(--pad); border-top: 1px solid var(--line);">
+    <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 64px;">
+      <div data-pq="feedHead" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 64px; align-items: end;">
+        <div style="display: flex; flex-direction: column; gap: 16px;">
+          <span class="label" style="color: var(--accent); opacity: {{ fh.o }}; transition: opacity 800ms ease;">{{ t.feedLabel }}</span>
+          <h2 style="margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.08; letter-spacing: -0.015em; text-wrap: balance; opacity: {{ fh.o }}; filter: {{ fh.f }}; transform: translateY({{ fh.y }}); transition: opacity 1100ms ease 150ms, filter 1400ms cubic-bezier(.2,.7,.3,1) 150ms, transform 1400ms cubic-bezier(.2,.7,.3,1) 150ms;">{{ t.feedTitle }}</h2>
+        </div>
+        <p class="lead" style="margin: 0; font-size: 18px; line-height: 1.55; color: var(--muted); max-width: 48ch; text-wrap: pretty; opacity: {{ fh.o }}; transform: translateY({{ fh.y }}); transition: opacity 1100ms ease 450ms, transform 1400ms cubic-bezier(.2,.7,.3,1) 450ms;">{{ t.feedLead }}</p>
+      </div>
+      <div data-pq="feedGrid" style="position: relative;">
+      <div style="position: absolute; left: var(--r-lg); right: var(--r-lg); top: 0; height: 1px; background: var(--accent); transform-origin: 0 50%; transform: scaleX({{ fg.s }}); transition: transform 1800ms cubic-bezier(.45,0,.25,1); z-index: 1; pointer-events: none;"></div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden;">
+        <sc-for list="{{ steps }}" as="s" hint-placeholder-count="3">
+          <div style="background: var(--surface); padding: 40px 32px; display: flex; flex-direction: column; gap: 14px; min-height: 260px; opacity: {{ s.o }}; filter: {{ s.f }}; transform: translateY({{ s.y }}); transition: opacity 900ms ease {{ s.d }}ms, filter 1200ms cubic-bezier(.2,.7,.3,1) {{ s.d }}ms, transform 1200ms cubic-bezier(.2,.7,.3,1) {{ s.d }}ms;">
+            <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px;">
+              <span class="label" style="color: var(--accent);">{{ s.verb }}</span>
+              <span style="font: 500 13px var(--mono); color: var(--faint);">{{ s.n }}</span>
+            </div>
+            <h3 style="margin: 0; font-family: var(--serif); font-weight: 300; font-size: 34px; line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance;">{{ s.title }}</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); text-wrap: pretty;">{{ s.body }}</p>
+          </div>
+        </sc-for>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="conditions" data-screen-label="Conditions" style="position: relative; background: var(--canvas); border-top: 1px solid var(--line); padding: 120px var(--pad) 40px;">
+    <div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: {{ condCols }}; gap: 0 72px;">
+      <div style="display: flex; flex-direction: column;">
+        <div style="display: flex; flex-direction: column; gap: 16px; padding-bottom: 24px;">
+          <span class="label" style="color: var(--accent);">{{ t.condLabel }}</span>
+          <h2 style="margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.08; letter-spacing: -0.015em; text-wrap: balance;">{{ t.condTitle }}</h2>
+          <p class="lead" style="margin: 0; font-size: 18px; line-height: 1.55; color: var(--muted); max-width: 44ch; text-wrap: pretty;">{{ t.condLead }}</p>
+        </div>
+        <sc-for list="{{ conds }}" as="c" hint-placeholder-count="6">
+          <div data-pq="cblock" sc-camel-on-click="{{ c.go }}" style="min-height: {{ blockH }}; display: flex; flex-direction: column; justify-content: center; gap: 14px; padding-left: 28px; border-left: 1px solid {{ c.rail }}; transition: border-color 500ms; cursor: pointer;">
+            <span style="font: 500 13px var(--mono); letter-spacing: 0.04em; color: {{ c.nc }}; transition: color 500ms;">{{ c.n }}</span>
+            <span style="font-family: var(--serif); font-weight: 300; font-size: clamp(36px, 4.6vw, 68px); line-height: 1; letter-spacing: -0.02em; color: {{ c.tc }}; transition: color 600ms;">{{ c.big }}</span>
+            <span style="font-size: 17px; line-height: 1.55; color: {{ c.bc }}; max-width: 40ch; text-wrap: pretty; transition: color 600ms;">{{ c.body }}</span>
+          </div>
+        </sc-for>
+      </div>
+      <div style="order: {{ mOrder }}; position: sticky; top: {{ mTop }}; align-self: start; z-index: 2; display: flex; flex-direction: column; gap: 12px; padding: {{ mPad }}; background: var(--canvas);">
+        <div style="position: relative; height: {{ imgH }}; border-radius: var(--r-lg); overflow: hidden; background: #020b08; border: 1px solid var(--line);">
+          <sc-for list="{{ conds }}" as="c" hint-placeholder-count="0">
+            <div role="img" aria-label="{{ c.big }}" style="position: absolute; inset: 0; background-image: {{ c.bg }}; background-size: cover; background-position: {{ c.pos }}; opacity: {{ c.o }}; filter: blur({{ c.bl }}px); transform: scale({{ c.sc }}); transition: opacity 1100ms cubic-bezier(.4,0,.2,1), filter 1400ms cubic-bezier(.2,.7,.3,1), transform 7000ms cubic-bezier(.2,.7,.3,1);"></div>
+          </sc-for>
+          {{ pingEl }}
+          <div style="position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; gap: 12px; padding: 14px 16px; font: 500 12px var(--mono); letter-spacing: 0.04em; color: var(--text); background: linear-gradient(0deg, rgba(2,11,8,0.7), rgba(2,11,8,0));">
+            <span>{{ curN }}</span>
+            <span>{{ curBig }}</span>
+          </div>
+        </div>
+        <div style="position: relative; height: {{ soundH }}; border-radius: var(--r-lg); overflow: hidden; background: #020b08; border: 1px solid var(--line);">
+          <canvas data-pq="wave" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block;"></canvas>
+          <div style="position: absolute; left: 0; right: 0; top: 0; display: flex; justify-content: space-between; gap: 12px; padding: 14px 16px; font: 500 12px var(--mono); letter-spacing: 0.04em; color: var(--text);">
+            <span style="display: flex; align-items: center; gap: 8px;"><span data-pq="dot" style="width: 7px; height: 7px; border-radius: 50%; background: var(--pulse, #e63926);"></span>{{ t.soundLabel }}</span>
+            <span style="color: var(--accent);">{{ soundStatus }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="product" data-screen-label="Product" style="background: var(--bg); padding: 120px var(--pad); border-top: 1px solid var(--line);">
+    <div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px 72px; align-items: center;">
+      <div style="position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--line); background: #141414;">
+        <iframe src="https://player.vimeo.com/video/1239591477?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;dnt=1" allow="autoplay; fullscreen" frameborder="0" title="{{ t.prodAlt }}" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0; pointer-events: none;"></iframe>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 36px;">
+        <div style="display: flex; flex-direction: column; gap: 16px;">
+          <span class="label" style="color: var(--accent);">{{ t.prodLabel }}</span>
+          <h2 style="margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.08; letter-spacing: -0.015em; text-wrap: balance;">{{ t.prodTitle }}</h2>
+          <p class="lead" style="margin: 0; font-size: 18px; line-height: 1.55; color: var(--muted); max-width: 46ch; text-wrap: pretty;">{{ t.prodLead }}</p>
+        </div>
+        <div style="display: flex; flex-direction: column; border-top: 1px solid var(--line-strong);">
+          <sc-for list="{{ t.parts }}" as="p" hint-placeholder-count="5">
+            <div style="display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 24px; padding: 18px 0; border-bottom: 1px solid var(--line);">
+              <span style="font-size: 17px; font-weight: 500; color: var(--text);">{{ p.title }}</span>
+              <span style="font: 500 11px var(--mono); letter-spacing: 0.06em; color: var(--faint); align-self: center;">{{ p.part }}</span>
+              <span style="grid-column: 1 / -1; font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 52ch; text-wrap: pretty;">{{ p.body }}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background: var(--bg); border-top: 1px solid var(--line); padding: 32px var(--pad);">
+    <div style="max-width: 1280px; margin: 0 auto; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--faint);">
+      <span>Phoniq AS</span>
+      <span style="display: flex; gap: 20px; flex-wrap: wrap;"><a href="/ylda" style="color: var(--faint);">{{ t.footLice }}</a><a href="/Whitepapers/" style="color: var(--faint);">{{ t.footPapers }}</a><a href="https://iq.phoniq.no/katalog/" style="color: var(--faint);">{{ t.footCatalog }}</a><a href="/personvern" style="color: var(--faint);">{{ t.footPrivacy }}</a></span>
+      <span>{{ t.orgNr }} 937 389 086</span>
+    </div>
+  </footer>
+</div>
+</x-dc>
