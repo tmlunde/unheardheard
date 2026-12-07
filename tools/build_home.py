@@ -10,7 +10,7 @@ Sources:
 The behaviour lives in assets/js/home.js; styles in assets/css/.
 Edit the copy or the template, then rerun this script and commit the output.
 """
-import html, json, os, re
+import sys, html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://phoniq.no'
@@ -212,3 +212,6 @@ def build(lang):
 if __name__ == '__main__':
     for lang in LANGS:
         build(lang)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import add_tracking
+    add_tracking.main()
