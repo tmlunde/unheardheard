@@ -199,3 +199,25 @@
   var loop = function (now) { onScroll(); if (!W.__pqFreeze) draw(now); requestAnimationFrame(loop); };
   requestAnimationFrame(loop);
 })();
+
+/* Film: when it ends, go back to the start (poster + play button) instead of
+   Vimeo's end screen of other videos. Uses Vimeo's postMessage API. */
+(function () {
+  var frames = document.querySelectorAll('.pq-film iframe');
+  if (!frames.length) return;
+  function send(f, method, value) {
+    var m = { method: method }; if (value !== undefined) m.value = value;
+    f.contentWindow && f.contentWindow.postMessage(JSON.stringify(m), 'https://player.vimeo.com');
+  }
+  window.addEventListener('message', function (e) {
+    if (!/^https:\/\/player\.vimeo\.com$/.test(e.origin)) return;
+    var d; try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+    if (!d || !d.event) return;
+    for (var i = 0; i < frames.length; i++) {
+      var f = frames[i];
+      if (f.contentWindow !== e.source) continue;
+      if (d.event === 'ready') send(f, 'addEventListener', 'finish');
+      else if (d.event === 'finish' || d.event === 'ended') send(f, 'unload');
+    }
+  });
+})();

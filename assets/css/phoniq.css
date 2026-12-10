@@ -252,8 +252,9 @@ html, body { margin: 0; background: #04150f; }
       100% { transform: scaleY(0.02) scaleX(1.1); opacity: 0; filter: blur(8px); }
     }
 /* Film section: landscape player on wide screens, portrait on phones (only the visible iframe loads). */
-.pq-film { position: relative; border-radius: var(--r-lg); overflow: hidden; background: var(--canvas); border: 1px solid var(--line); }
-.pq-film iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pq-film { position: relative; border-radius: var(--r-lg); overflow: hidden; background: var(--canvas); }
+/* The player is 2 px larger on each side: Vimeo leaves a 1 px light seam at its edges. */
+.pq-film iframe { position: absolute; top: -2px; left: -2px; width: calc(100% + 4px); height: calc(100% + 4px); border: 0; }
 .pq-film-l { aspect-ratio: 16 / 9; display: none; }
 .pq-film-p { aspect-ratio: 9 / 16; width: 100%; max-width: 420px; margin: 0 auto; }
 @media (min-width: 720px) { .pq-film-l { display: block; } .pq-film-p { display: none; } }
