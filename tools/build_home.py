@@ -21,12 +21,12 @@ COND_IMG = ['cond-feeding', 'cond-morke', 'cond-motlys', 'cond-grumset', 'cond-s
 LANGS = {
     'nb': {'path': '/', 'out': 'index.html', 'title': 'Phoniq · Lyttende havbruk',
            'desc': 'Phoniq utvikler autonom fôring for laks og ørret: mikrofoner over og under vann hører når fisken er mett, kamera bekrefter. Nytt: Ylda for lusetelling.',
-           'og_locale': 'nb_NO', 'product': 'Phoniq lyttestasjon', 'category': 'Akustisk overvåking for havbruk',
+           'og_locale': 'nb_NO', 'about': '/om', 'product': 'Phoniq lyttestasjon', 'category': 'Akustisk overvåking for havbruk',
            'md': {'more': 'Mer', 'film': 'Film', 'links': 'Lenker', 'home': 'Forsiden (HTML)',
                   'other': ('English', '/en/index.md')}},
     'en': {'path': '/en/', 'out': 'en/index.html', 'title': 'Phoniq · Listening aquaculture',
            'desc': 'Phoniq is developing autonomous feeding for salmon and trout: microphones above and below the water hear when the fish are full. New: Ylda, lice counting.',
-           'og_locale': 'en_GB', 'product': 'Phoniq listening station', 'category': 'Acoustic monitoring for aquaculture',
+           'og_locale': 'en_GB', 'about': '/en/about', 'product': 'Phoniq listening station', 'category': 'Acoustic monitoring for aquaculture',
            'md': {'more': 'More', 'film': 'Film', 'links': 'Links', 'home': 'Home page (HTML)',
                   'other': ('Norsk', '/index.md')}},
 }
@@ -160,6 +160,7 @@ def context(lang):
                           bc='var(--muted)' if a else 'var(--faint)', nc='var(--accent)' if a else 'var(--faint)'))
     vimeo = 'https://player.vimeo.com/video/1237757811?background=1&autoplay=1&loop=1&muted=1&dnt=1'
     return {
+        'aboutHref': LANGS[lang]['about'],
         't': dict(t, faq=[dict(q, html=link_html(q['a'])) for q in t['faq']]), 'wordHtml': word_html(t['words'][0]), 'pingHtml': PING,
         'fh': visible, 'fg': {'s': 1},
         'steps': [dict(s, d=250 + i * 550, **visible) for i, s in enumerate(t['steps'])],
@@ -174,19 +175,26 @@ def context(lang):
     }
 
 
-def head(lang):
-    L, t = LANGS[lang], DATA['copy'][lang]
-    url = SITE + L['path']
-    org = {
+def organization(desc):
+    """schema.org Organization for Phoniq AS; build_about.py uses it too."""
+    return {
         '@context': 'https://schema.org', '@type': 'Organization', '@id': SITE + '/#org',
         'name': 'Phoniq AS', 'alternateName': 'Phoniq', 'url': SITE + '/', 'logo': SITE + '/assets/phoniq-logo.svg',
-        'description': L['desc'], 'taxID': '937389086',
+        'description': desc, 'taxID': '937389086', 'foundingDate': '2026',
+        'foundingLocation': {'@type': 'Place', 'name': 'Bergen, Norway'},
         'identifier': {'@type': 'PropertyValue', 'propertyID': 'Organisasjonsnummer', 'value': '937 389 086'},
-        'address': {'@type': 'PostalAddress', 'addressCountry': 'NO'},
+        'address': {'@type': 'PostalAddress', 'streetAddress': 'Hunstadsvingen 11C', 'postalCode': '5053',
+                    'addressLocality': 'Bergen', 'addressCountry': 'NO'},
         'contactPoint': {'@type': 'ContactPoint', 'contactType': 'sales', 'email': 'skage@phoniq.no',
                          'availableLanguage': ['nb', 'en']},
         'sameAs': ['https://app.phoniq.no', 'https://map.phoniq.no', 'https://iq.phoniq.no'],
     }
+
+
+def head(lang):
+    L, t = LANGS[lang], DATA['copy'][lang]
+    url = SITE + L['path']
+    org = organization(L['desc'])
     site = {'@context': 'https://schema.org', '@type': 'WebSite', 'url': url, 'name': 'Phoniq',
             'inLanguage': lang, 'publisher': {'@id': SITE + '/#org'}}
     products = {'@context': 'https://schema.org', '@graph': [
@@ -262,6 +270,7 @@ def markdown(lang):
             '- [%s](%s%s)' % (m['home'], SITE, L['path']),
             '- [%s](%s%s)' % (m['other'][0], SITE, m['other'][1]),
             '- [Ylda](%s/ylda)' % SITE,
+            '- [%s](%s%s)' % (t['footAbout'], SITE, L['about']),
             '- [White papers](%s/Whitepapers/)' % SITE,
             '- [Phoniq Insight](https://iq.phoniq.no) · [%s](https://iq.phoniq.no/katalog/)' % t['footCatalog'],
             '- [%s](https://map.phoniq.no)' % t['navMap'],
@@ -290,9 +299,11 @@ def build(lang):
 
 
 if __name__ == '__main__':
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     for lang in LANGS:
         build(lang)
         markdown(lang)
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import build_about
+    build_about.main()
     import add_head
     add_head.main()

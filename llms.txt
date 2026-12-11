@@ -16,6 +16,7 @@
 - [Ecosystem Health and Aquaculture Performance](https://phoniq.no/Whitepapers/whitepaper.html)
 
 ## Company
+- [About Phoniq](https://phoniq.no/en/about) · [Om Phoniq](https://phoniq.no/om): garage start-up from Bergen, founded spring 2026. Builds its own hardware and models. First tests in the fjords outside Bergen with low-cost underwater microphones, then in the Oslofjord with technology from the University of Oxford; pilot at a fish farm from August 2026. Over 5,000 hours of recordings above and below water by December 2026, equal to 600 million fish-hours.
 - [Home (Norwegian)](https://phoniq.no/) · [Home (English)](https://phoniq.no/en/)
 - Home page as Markdown, with FAQ: [Norwegian](https://phoniq.no/index.md) · [English](https://phoniq.no/en/index.md)
 - [Privacy](https://phoniq.no/personvern)

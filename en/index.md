@@ -83,13 +83,14 @@ Write to [skage@phoniq.no](mailto:skage@phoniq.no) for pricing and a quote for y
 
 ### Who is behind Phoniq?
 
-Phoniq AS in Bergen, Norway, org. no. 937 389 086: a new company developing the technology together with fish farmers. The research behind it is in [our white papers](https://phoniq.no/Whitepapers/).
+Phoniq AS in Bergen, Norway, org. no. 937 389 086: a new company developing the technology together with fish farmers. [Read our story](https://phoniq.no/en/about). The research behind it is in [our white papers](https://phoniq.no/Whitepapers/).
 
 ## Links
 
 - [Home page (HTML)](https://phoniq.no/en/)
 - [Norsk](https://phoniq.no/index.md)
 - [Ylda](https://phoniq.no/ylda)
+- [About](https://phoniq.no/en/about)
 - [White papers](https://phoniq.no/Whitepapers/)
 - [Phoniq Insight](https://iq.phoniq.no) · [Aquaculture directory](https://iq.phoniq.no/katalog/)
 - [Map](https://map.phoniq.no)

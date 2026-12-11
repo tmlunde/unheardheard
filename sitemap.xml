@@ -12,6 +12,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://phoniq.no/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://phoniq.no/"/>
   </url>
+  <url>
+    <loc>https://phoniq.no/om</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://phoniq.no/om"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phoniq.no/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phoniq.no/om"/>
+  </url>
+  <url>
+    <loc>https://phoniq.no/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://phoniq.no/om"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phoniq.no/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phoniq.no/om"/>
+  </url>
   <url><loc>https://phoniq.no/ylda</loc></url>
   <url><loc>https://phoniq.no/personvern</loc></url>
   <url><loc>https://phoniq.no/Whitepapers/</loc></url>

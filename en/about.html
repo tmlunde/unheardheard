@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- gtm:start --><script>
+/* Google Analytics via Tag Manager (GTM-KPK7Z5FR -> GA4 G-JL0N9C45YP), loaded only after consent.
+   The choice is kept in the cookie pq_consent on .phoniq.no, shared by phoniq.no and iq.phoniq.no.
+   Source: phoniq-web/tools/gtm-block.html. Any link with data-pq-consent reopens the choice. */
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function () {
+  var GTM = 'GTM-KPK7Z5FR', D = document, loaded = false;
+  var en = /^en/i.test(D.documentElement.lang || '');
+  var T = en ? { msg: 'We use Google Analytics to see how the site is used. It sets cookies only if you accept.', more: 'Privacy', yes: 'Accept', no: 'Decline' }
+             : { msg: 'Vi bruker Google Analytics for å se hvordan nettstedet brukes. Det settes informasjonskapsler bare hvis du godtar.', more: 'Personvern', yes: 'Godta', no: 'Avslå' };
+  function choice() { var m = D.cookie.match(/(?:^|; )pq_consent=(granted|denied)/); return m && m[1]; }
+  function remember(v) {
+    var dom = /(^|\.)phoniq\.no$/.test(location.hostname) ? '; domain=.phoniq.no' : '';
+    D.cookie = 'pq_consent=' + v + '; max-age=31536000; path=/; SameSite=Lax' + dom + (location.protocol === 'https:' ? '; Secure' : '');
+  }
+  function load() {
+    if (loaded) return; loaded = true;
+    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    gtag('js', new Date());
+    dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var s = D.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM;
+    D.head.appendChild(s);
+  }
+  function clearGa() {
+    D.cookie.split('; ').forEach(function (c) {
+      var n = c.split('=')[0];
+      if (/^_ga/.test(n)) ['', '; domain=.phoniq.no', '; domain=' + location.hostname].forEach(function (d) { D.cookie = n + '=; max-age=0; path=/' + d; });
+    });
+  }
+  function bar() {
+    if (D.getElementById('pq-consent')) return;
+    var b = D.createElement('div');
+    b.id = 'pq-consent'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', en ? 'Cookies' : 'Informasjonskapsler');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483000;max-width:720px;margin:0 auto;box-sizing:border-box;'
+      + 'display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding:16px 20px;border-radius:10px;background:#082e22;color:#eef5f0;'
+      + 'border:1px solid #1d4a3a;box-shadow:0 8px 30px rgba(0,0,0,.25);font:400 15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif';
+    var p = D.createElement('p'); p.style.cssText = 'margin:0;flex:1 1 320px';
+    p.appendChild(D.createTextNode(T.msg + ' '));
+    var a = D.createElement('a'); a.href = 'https://phoniq.no/personvern#informasjonskapsler'; a.textContent = T.more; a.style.color = '#b4d9c7';
+    p.appendChild(a);
+    var btns = D.createElement('div'); btns.style.cssText = 'display:flex;gap:10px';
+    function btn(label, v) {
+      var k = D.createElement('button'); k.type = 'button'; k.textContent = label;
+      k.style.cssText = 'min-width:96px;height:42px;padding:0 18px;border-radius:8px;border:1px solid #b4d9c7;cursor:pointer;font:600 15px system-ui,-apple-system,sans-serif;'
+        + 'background:' + (v === 'granted' ? '#b4d9c7;color:#082e22' : 'transparent;color:#eef5f0');
+      k.addEventListener('click', function () {
+        var was = choice(); remember(v); b.remove();
+        if (v === 'granted') load(); else if (was === 'granted' || loaded) { clearGa(); location.reload(); }
+      });
+      return k;
+    }
+    btns.appendChild(btn(T.no, 'denied')); btns.appendChild(btn(T.yes, 'granted'));
+    b.appendChild(p); b.appendChild(btns);
+    (D.body || D.documentElement).appendChild(b);
+  }
+  if (choice() === 'granted') load();
+  function ready() {
+    if (!choice()) bar();
+    D.addEventListener('click', function (e) {
+      var t = e.target.closest && e.target.closest('[data-pq-consent]');
+      if (t) { e.preventDefault(); bar(); }
+    });
+  }
+  if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', ready); else ready();
+})();
+</script><!-- gtm:end -->
+<!-- icons:start --><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><!-- icons:end -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Phoniq · Listening aquaculture</title>
+<meta name="description" content="Phoniq is a garage start-up from Bergen, Norway, founded in 2026. We build our own hardware and models, and have listened for over 5,000 hours at fish farms.">
+<link rel="canonical" href="https://phoniq.no/en/about">
+<link rel="alternate" hreflang="nb" href="https://phoniq.no/om">
+<link rel="alternate" hreflang="en" href="https://phoniq.no/en/about">
+<link rel="alternate" hreflang="x-default" href="https://phoniq.no/om">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Phoniq">
+<meta property="og:url" content="https://phoniq.no/en/about">
+<meta property="og:title" content="About Phoniq · Listening aquaculture">
+<meta property="og:description" content="Phoniq is a garage start-up from Bergen, Norway, founded in 2026. We build our own hardware and models, and have listened for over 5,000 hours at fish farms.">
+<meta property="og:image" content="https://phoniq.no/assets/img/cond-vessel.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#04150f">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/phoniq.css">
+<style>
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--ui); }
+  a { color: inherit; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 var(--pad); box-sizing: border-box; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 24px; padding-bottom: 24px; }
+  .top nav { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+  .top nav a { color: var(--muted); font-size: 14px; padding: 10px 12px; text-decoration: none; }
+  .top nav a.lang { font: 600 12px var(--ui); letter-spacing: 0.06em; border: 1px solid var(--line-strong); border-radius: var(--r); padding: 6px 10px; }
+  section { padding-top: 96px; padding-bottom: 96px; border-top: 1px solid var(--line); }
+  section.hero { border-top: 0; padding-top: 72px; background: var(--canvas); }
+  h1, h2 { font-family: var(--serif); font-weight: 300; margin: 0; text-wrap: balance; }
+  h1 { font-size: clamp(42px, 6vw, 88px); line-height: 1.06; letter-spacing: -0.03em; max-width: 16ch; }
+  h2 { font-size: clamp(32px, 4vw, 52px); line-height: 1.1; letter-spacing: -0.015em; }
+  .hero .lead { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: var(--text); opacity: 0.88; max-width: 52ch; margin: 28px 0 0; }
+  .label { color: var(--accent); display: block; margin-bottom: 18px; }
+  .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px 72px; align-items: start; }
+  ol.story { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line-strong); }
+  ol.story li { position: relative; padding: 0 0 36px 28px; }
+  ol.story li:last-child { padding-bottom: 0; }
+  ol.story li::before { content: ""; position: absolute; left: -4px; top: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+  ol.story li:last-child::before { background: var(--pulse, #e63926); }
+  .when { font: 500 12px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--faint); }
+  ol.story h3 { margin: 6px 0 6px; font-size: 19px; font-weight: 500; }
+  ol.story p, .body { margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted); max-width: 58ch; text-wrap: pretty; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; margin-top: 56px; }
+  .stats div { background: var(--surface); padding: 32px 28px; display: flex; flex-direction: column; gap: 8px; }
+  .stats b { font-family: var(--serif); font-weight: 300; font-size: clamp(40px, 4.4vw, 60px); line-height: 1; letter-spacing: -0.02em; color: var(--accent); }
+  .stats span { font-size: 15px; line-height: 1.5; color: var(--muted); }
+  .ahead { font-family: var(--serif); font-size: clamp(20px, 2vw, 26px); line-height: 1.5; color: var(--text); max-width: 46ch; margin: 0; text-wrap: pretty; }
+  dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 24px; font-size: 16px; }
+  dt { color: var(--faint); }
+  dd { margin: 0; color: var(--text); }
+  dd a { color: var(--accent); text-underline-offset: 3px; }
+  .more { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 28px; font-size: 15px; }
+  .more a { color: var(--accent); text-underline-offset: 3px; }
+  footer { border-top: 1px solid var(--line); padding: 32px 0; font-size: 13px; color: var(--faint); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://phoniq.no/#org", "name": "Phoniq AS", "alternateName": "Phoniq", "url": "https://phoniq.no/", "logo": "https://phoniq.no/assets/phoniq-logo.svg", "description": "Phoniq is a garage start-up from Bergen, Norway, founded in 2026. We build our own hardware and models, and have listened for over 5,000 hours at fish farms.", "taxID": "937389086", "foundingDate": "2026", "foundingLocation": {"@type": "Place", "name": "Bergen, Norway"}, "identifier": {"@type": "PropertyValue", "propertyID": "Organisasjonsnummer", "value": "937 389 086"}, "address": {"@type": "PostalAddress", "streetAddress": "Hunstadsvingen 11C", "postalCode": "5053", "addressLocality": "Bergen", "addressCountry": "NO"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "skage@phoniq.no", "availableLanguage": ["nb", "en"]}, "sameAs": ["https://app.phoniq.no", "https://map.phoniq.no", "https://iq.phoniq.no"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "@id": "https://phoniq.no/en/about#page", "url": "https://phoniq.no/en/about", "name": "About Phoniq · Listening aquaculture", "description": "Phoniq is a garage start-up from Bergen, Norway, founded in 2026. We build our own hardware and models, and have listened for over 5,000 hours at fish farms.", "inLanguage": "en", "about": {"@id": "https://phoniq.no/#org"}}</script>
+</head>
+<body>
+<header style="background: var(--canvas);"><div class="wrap top">
+  <a href="/en/" style="display: flex;"><img src="/assets/phoniq-logo.svg" alt="Phoniq" style="height: 36px; width: auto; display: block;"></a>
+  <nav><a href="/en/">Home</a><a class="lang" href="/om" hreflang="nb" lang="nb">NO</a></nav>
+</div></header>
+<main>
+  <section class="hero"><div class="wrap">
+    <span class="label">About us</span>
+    <h1>A garage start-up listening to the fish.</h1>
+    <p class="lead">Phoniq is a new company from Bergen, Norway. We build our own hardware and develop our own models, and we develop the technology together with fish farmers.</p>
+  </div></section>
+  <section><div class="wrap">
+    <div class="split">
+      <h2>How it started</h2>
+      <ol class="story"><li><span class="when">Before founding</span><h3>The fjords outside Bergen</h3><p>We ran the first tests in the fjords outside Bergen, before we had agreements with any fish farmer. We put low-cost microphones under water to find out which sounds were actually there.</p></li><li><span class="when">Before founding</span><h3>The Oslofjord</h3><p>We continued testing in the Oslofjord, with technology from the University of Oxford, until we were confident enough that this should be tried together with a fish farmer.</p></li><li><span class="when">Spring 2026</span><h3>Phoniq AS is founded</h3><p>The company was founded in Bergen.</p></li><li><span class="when">August 2026</span><h3>The pilot is running</h3><p>A few months later the first stations were listening at a fish farm, above and below the water.</p></li><li><span class="when">December 2026</span><h3>Over 5,000 hours of sound</h3><p>Since the pilot started we have collected and systematised sound recordings above and below the water from fish farms: over 5,000 hours, equal to 600 million fish-hours.</p></li></ol>
+    </div>
+    <div class="stats"><div><b>5,000+</b><span>hours of recordings above and below water</span></div><div><b>600 million</b><span>fish-hours listened to</span></div><div><b>2026</b><span>founded in Bergen, pilot running in August</span></div></div>
+  </div></section>
+  <section><div class="wrap split">
+    <h2>Only the start</h2>
+    <p class="ahead">The recordings are the start of a dataset and algorithms that make it possible to see how fish react to feeding, environment and operations, in real time. The first thing we use it for is feeding: we are developing autonomous feeding for salmon and trout, together with fish farmers.</p>
+  </div></section>
+  <section id="kontakt"><div class="wrap split">
+    <div><h2>Contact</h2><p class="body" style="margin-top: 16px;">Want to help develop this, or learn more about the technology? Get in touch.</p></div>
+    <div>
+      <dl>
+        <dt>Sales and partnerships</dt><dd><a href="mailto:skage@phoniq.no">skage@phoniq.no</a></dd>
+        <dt>General</dt><dd><a href="mailto:post@phoniq.no">post@phoniq.no</a></dd>
+        <dt>Phoniq AS</dt><dd>Hunstadsvingen 11C, 5053 Bergen</dd>
+        <dt>Org. no.</dt><dd>937 389 086</dd>
+      </dl>
+      <div class="more"><a href="/en/#feeding">How it works</a><a href="/en/#species">Salmon and trout</a><a href="/Whitepapers/">White papers</a><a href="/ylda">Ylda · lice counting (Norwegian)</a><a href="/personvern">Privacy (Norwegian)</a></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap"><span>Phoniq AS · Bergen</span><span>Org. no. 937 389 086</span></div></footer>
+</body>
+</html>

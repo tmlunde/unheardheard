@@ -16,7 +16,7 @@ ICONS = ('<!-- icons:start --><link rel="icon" href="/assets/favicon.svg" type="
          '<link rel="icon" href="/assets/favicon.ico" sizes="48x48">'
          '<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><!-- icons:end -->')
 BLOCK = open(os.path.join(ROOT, 'tools', 'gtm-block.html'), encoding='utf-8').read().strip()
-PAGES = ['index.html', 'en/index.html', 'ylda.html', 'personvern.html', 'Whitepapers/*.html']
+PAGES = ['index.html', 'en/index.html', 'om.html', 'en/about.html', 'ylda.html', 'personvern.html', 'Whitepapers/*.html']
 
 
 def apply(path):

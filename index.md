@@ -83,13 +83,14 @@ Ta kontakt på [skage@phoniq.no](mailto:skage@phoniq.no) for pris og tilbud til 
 
 ### Hvem står bak Phoniq?
 
-Phoniq AS i Bergen, org.nr. 937 389 086: et nytt selskap som utvikler teknologien sammen med oppdretterne. Forskningen bak finner du i [våre white papers](https://phoniq.no/Whitepapers/).
+Phoniq AS i Bergen, org.nr. 937 389 086: et nytt selskap som utvikler teknologien sammen med oppdretterne. [Les historien vår](https://phoniq.no/om). Forskningen bak finner du i [våre white papers](https://phoniq.no/Whitepapers/).
 
 ## Lenker
 
 - [Forsiden (HTML)](https://phoniq.no/)
 - [English](https://phoniq.no/en/index.md)
 - [Ylda](https://phoniq.no/ylda)
+- [Om oss](https://phoniq.no/om)
 - [White papers](https://phoniq.no/Whitepapers/)
 - [Phoniq Insight](https://iq.phoniq.no) · [Havbrukskatalog](https://iq.phoniq.no/katalog/)
 - [Kart](https://map.phoniq.no)
