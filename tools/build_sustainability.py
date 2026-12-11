@@ -80,6 +80,35 @@ EN = [
 ]
 
 
+# The front page's header, taken from the built page so the two never drift.
+# Its CSS variables are resolved here: this page does not load phoniq.css.
+VARS = {'--muted': '#b9cec3', '--line-strong': '#6b8d7e', '--r': '4px', '--r-sm': '3px',
+        '--ui': "'Plus Jakarta Sans', system-ui, sans-serif", '--text': '#e6f1ea',
+        '--accent': '#b4d9c7', '--accent-ink': '#082e22', '--pad': 'max(8vw, 20px)'}
+HOME = {'nb': 'index.html', 'en': 'en/index.html'}
+
+
+def header(lang):
+    import re
+    s = open(os.path.join(ROOT, HOME[lang]), encoding='utf-8').read()
+    h = re.search(r'<header.*?</header>', s, re.S).group(0)
+    for k, v in VARS.items():
+        h = h.replace('var(%s)' % k, v)
+    assert 'var(--' not in h, 'unresolved variable in header'
+    home = LANGS[lang]['home']
+    h = h.replace('href="#', 'href="%s#' % home)
+    # language switch points at this page in each language
+    h = h.replace('href="/" hreflang="nb"', 'href="/baerekraft" hreflang="nb"')
+    h = h.replace('href="/en/" hreflang="en"', 'href="/en/sustainability" hreflang="en"')
+    h = h.replace('<a class="btn sm" ', '<a style="display: inline-flex; align-items: center; min-height: 38px; padding: 7px 14px; border: 1px solid #6b8d7e; border-radius: 4px; font-weight: 600; font-size: 14px; white-space: nowrap;" ')
+    h = h.replace('style="color: #e6f1ea;"', '')
+    # this page is current in the menu
+    me = 'href="%s" style="color: #b9cec3;' % LANGS[lang]['path']
+    assert me in h, 'no menu item for this page'
+    h = h.replace(me, 'href="%s" aria-current="page" style="color: #e6f1ea;' % LANGS[lang]['path'])
+    return '<div class="site">' + h + '</div>'
+
+
 def page(lang):
     L = LANGS[lang]
     s = open(TPL, encoding='utf-8').read()
@@ -92,6 +121,7 @@ def page(lang):
             s = s.replace(a, b)
     for k in ('lang', 'title', 'desc', 'path', 'home', 'locale'):
         s = s.replace('{{%s}}' % k, lang if k == 'lang' else L[k])
+    s = s.replace('{{header}}', header(lang))
     s = s.replace('{{data}}', json.dumps(data, ensure_ascii=False))
     assert '{{' not in s.split('<script>')[0], 'unfilled placeholder'
     out = os.path.join(ROOT, L['out'])
