@@ -151,12 +151,12 @@ nav.dots a:focus-visible{outline:1px solid var(--sig);border-radius:50%}
  </div>
 </section>
 
-<section id="lokaliteter" data-t="Sites">
+<section id="lokaliteter" data-t="Pens">
  <div class="in-wrap">
-  <p class="eb rv">Sites</p>
-  <p class="big rv"><span data-c="lok24">0</span> of <span data-c="lokaliteter">0</span></p>
-  <p class="lbl rv d2">around the clock</p>
-  <div class="bar rv d2" aria-label="1 of 2 sites monitored around the clock, target 2 in 2026"><i data-w="lok"></i><u style="left:100%"></u><span style="left:100%">target 2026: 2</span></div>
+  <p class="eb rv">Pens</p>
+  <p class="big rv"><span data-c="merder">0</span> of <span data-c="merder_mal">0</span></p>
+  <p class="lbl rv d2">pens listened to in 2026</p>
+  <div class="bar rv d2" aria-label="4 of 50 pens, target 50 in 2027"><i data-w="lok"></i><u style="left:100%"></u><span style="left:100%">target 2027: 50</span></div>
  </div>
 </section>
 
@@ -201,7 +201,7 @@ nav.dots a:focus-visible{outline:1px solid var(--sig);border-radius:50%}
 
 <script>
 (async()=>{
-const DATA={"updated": "2026-12-11T11:21:17Z", "lyttetimer": 5348, "lyttetimer_siden": "2026-07-27", "torr_ukjent_timer": 692, "lokaliteter": 2, "lok24": 1, "lokaliteter_mal_2026": 2, "foringstimer": 277, "foringsdager": 138, "fisk_telt": 370, "fisk_telt_siden": "2026-08-19", "velferd_scoret": 0, "foringsstopp_foreslatt": 61, "fartoy_hendelser": 81, "for_spart_malt_t": 0, "eget_co2_kg": 4, "modell": {"for_per_lokalitetsar_t": 2330, "spart_pct": [1, 2], "for_spart_t": [23, 47], "co2e_spart_t": [61, 123], "kg_co2e_per_kg_for": 2.64}, "lydtyper": 8, "lydtype_navn": ["feeding", "feeding system", "jumping", "blasting", "ships", "pressure washing", "feed barge", "dolphins"]};
+const DATA={"updated": "2026-12-11T11:21:17Z", "lyttetimer": 5348, "lyttetimer_siden": "2026-07-27", "torr_ukjent_timer": 692, "lok24": 1, "merder": 4, "merder_mal": 50, "foringstimer": 277, "foringsdager": 138, "fisk_telt": 370, "fisk_telt_siden": "2026-08-19", "velferd_scoret": 0, "foringsstopp_foreslatt": 61, "fartoy_hendelser": 81, "for_spart_malt_t": 0, "eget_co2_kg": 4, "modell": {"for_per_lokalitetsar_t": 2330, "spart_pct": [1, 2], "for_spart_t": [23, 47], "co2e_spart_t": [61, 123], "kg_co2e_per_kg_for": 2.64}, "lydtyper": 8, "lydtype_navn": ["feeding", "feeding system", "jumping", "blasting", "ships", "pressure washing", "feed barge", "dolphins"]};
 try{const r=await fetch("/metrics.json",{cache:"no-cache"});if(r.ok)Object.assign(DATA,await r.json())}catch(e){}
 const $=s=>document.querySelector(s);
 const nf=(n,d=0)=>Number(n).toLocaleString('en-GB',{minimumFractionDigits:d,maximumFractionDigits:d});
@@ -219,6 +219,7 @@ const ud=new Date(T0);
 $('#upd').textContent=`Updated ${ud.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})} at ${ud.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})}. Method: Ocean Impact Navigator.`;
 
 /* ---------- the school ---------- */
+function penGrid(g){const ph=W<700,cols=ph?5:10,rows=Math.ceil(DATA.merder_mal/cols),w=ph?W*.84:g.w*.92,cell=Math.min(w/cols,(ph?H*.36:g.h*.8)/rows),x0=(ph?W*.08:g.r.x0+g.w*.04)+(w-cell*cols)/2,y0=ph?H*.6:g.cy-cell*rows/2,c=[];for(let j=0;j<DATA.merder_mal;j++)c.push([x0+cell*(j%cols+.5),y0+cell*(Math.floor(j/cols)+.5)]);const on=[0,1,2,3,4,5,6,7].slice(0,DATA.merder).map(n=>n*13%DATA.merder_mal);return{c,r:cell*.38,on}}
 const cv=$('#sea'),ctx=cv.getContext('2d');
 const hash=n=>{const x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x)};
 const cl=x=>Math.max(0,Math.min(1,x));
@@ -261,9 +262,7 @@ function target(f,t){
    const a=u*6.283+t*.12*(v>.5?1:-.7),rr=Math.sqrt(v)*Math.min(g.w*.36,g.h*.36);
    if(f.born&&clock-f.born<6&&!RM){f.ta=1}
    return[cx+Math.cos(a)*rr*1.25,cy+Math.sin(a)*rr*.8]}
-  case'lokaliteter':{const R=phone?W*.19:Math.min(g.w*.2,g.h*.24),py=phone?H*.82:g.cy,c1=[g.r.x0+g.w*.27,py],c2=[g.r.x0+g.w*.75,py];
-   if(i%2===0){const a=u*6.283+t*.55,rr=R*(.3+.62*Math.sqrt(v));return[c1[0]+Math.cos(a)*rr,c1[1]+Math.sin(a)*rr]}
-   f.ta=.28;const a=u*6.283,rr=R*(.3+.62*Math.sqrt(v));return[c2[0]+Math.cos(a)*rr,c2[1]+Math.sin(a)*rr]}
+  case'lokaliteter':{if(i>=DATA.merder*24){f.ta=0;return[W+40,g.cy+(v-.5)*H]}const P=penGrid(g),k=i%DATA.merder,c=P.c[P.on[k]],a=u*6.283+t*(.5+.2*(k%2)),rr=P.r*(.2+.7*Math.sqrt(v));return[c[0]+Math.cos(a)*rr,c[1]+Math.sin(a)*rr]}
   case'horer':{const yS=g.r.y0+g.h*.2,base=yS+30+(g.r.y1-yS-30)*v,p=((t-scrT)%4.5)/4.5,pull=hash(i*4.41)<.5?Math.pow(Math.sin(Math.PI*cl(p/.6)),2):0;
    return[g.r.x0+g.w*(.04+.92*u)+Math.sin(t*.4+f.ph)*12,base+(yS+10-base)*pull*.9]}
   case'fisk':{if(i>=DATA.fisk_telt){f.ta=0;return[W+40,g.cy+(v-.5)*H]}const G=gridSpec();return[G.x0+(i%G.cols)*G.s,G.y0+Math.floor(i/G.cols)*G.s]}
@@ -305,7 +304,7 @@ function step(dt){
  if(scr==='ikke'&&frames%20===0)readFails();
  buildGrid();
  const fisk=scr==='fisk',freeS=scr==='lytter'||scr==='horer'||scr==='ikke',el=clock-scrT;let lk=0;
- const KP=scr==='horer'?[.06,.5]:scr==='ikke'?[.03,.03]:[.07,.28],SEP=scr==='ikke'?160:scr==='lytter'?110:64,AW=scr==='ikke'?.3:2.2,yS=geo().r.y0+geo().h*.2,pp=((clock-scrT)%4.5)/4.5,pull=Math.pow(Math.sin(Math.PI*cl(pp/.6)),2);
+ const KP=scr==='horer'?[.06,.5]:scr==='ikke'?[.03,.03]:[.07,.28],SEP=scr==='lokaliteter'?12:scr==='ikke'?160:scr==='lytter'?110:64,AW=scr==='ikke'?.3:2.2,yS=geo().r.y0+geo().h*.2,pp=((clock-scrT)%4.5)/4.5,pull=Math.pow(Math.sin(Math.PI*cl(pp/.6)),2);
  const LD=freeS?[0,1].map(g=>{const a=lead(clock,g),b=lead(clock+.1,g),vx=(b[0]-a[0])/.1,vy=(b[1]-a[1])/.1,m=Math.hypot(vx,vy)||1;return{x:a[0],y:a[1],vx,vy,hx:vx/m,hy:vy/m}}):null;
  for(const f of F){
   const free=freeS&&!f.red;
@@ -353,7 +352,7 @@ function draw(){
  if(scr==='lytter'){const sx=phone?W*.82:g.r.x0+g.w*.78,sy=g.r.y1-g.h*.04;
   for(let k=0;k<2;k++){const ph=RM?.35+k*.3:((t+k*1.6)%3.2)/3.2;ring(sx,sy,6+ph*140,'#b4d9c7',(1-ph)*.45*G*ov)}
   ctx.globalAlpha=ov;ctx.fillStyle='#e63926';ctx.beginPath();ctx.arc(sx,sy,3.5,0,6.283);ctx.fill();ctx.globalAlpha=1}
- if(scr==='lokaliteter'){const R=phone?W*.19:Math.min(g.w*.2,g.h*.24),py=phone?H*.82:g.cy;ring(g.r.x0+g.w*.27,py,R+10,'#b4d9c7',.55*G*ov,1.2);ring(g.r.x0+g.w*.75,py,R+10,'#b4d9c7',.18*G*ov,1)}
+ if(scr==='lokaliteter'){const P=penGrid(g);P.c.forEach((c,j)=>{const on=P.on.includes(j);ring(c[0],c[1],P.r+3,'#b4d9c7',(on?.6:.16)*G*ov,on?1.2:.8)})}
  if(scr==='horer'){const yS=g.r.y0+g.h*.2;ctx.strokeStyle='#b4d9c7';ctx.globalAlpha=.25*G*ov;ctx.beginPath();ctx.moveTo(g.r.x0,yS);ctx.lineTo(g.r.x1,yS);ctx.stroke();ctx.globalAlpha=1;
   ['#b4d9c7','#eef4ef','#5f9a80'].forEach((c,k)=>{const ph=RM?.4:((t+k*1.5)%4.5)/4.5;ring(g.r.x0+g.w*(.2+.3*k),yS,4+ph*70,c,(1-ph)*.7*G*ov,1.2)})}
  /* fish: filled tapered body + forked tail, batched by alpha */
@@ -404,7 +403,7 @@ let liveOn=false;
 function live(){if(liveOn)$('#liveH').textContent=nf(Math.floor(liveVal()))}
 function enter(s){
  s.querySelectorAll('[data-c]').forEach(el=>{if(el.dataset.done)return;el.dataset.done=1;count(el,DATA[el.dataset.c],1400)});
- s.querySelectorAll('[data-w="lok"]').forEach(el=>el.style.width=(DATA.lok24/DATA.lokaliteter_mal_2026*100)+'%');
+ s.querySelectorAll('[data-w="lok"]').forEach(el=>el.style.width=(DATA.merder/DATA.merder_mal*100)+'%');
  if(s.id==='lytter'&&!liveOn){const el=$('#liveH'),to=liveVal();
   if(RM){liveOn=true;live()}else{const t0=performance.now();const st=t=>{if(fin)return;const k=Math.min(1,(t-t0)/1800),e=1-Math.pow(1-k,3);el.textContent=nf(Math.floor(to*e));if(k<1)requestAnimationFrame(st);else liveOn=true};requestAnimationFrame(st)}}
 }
