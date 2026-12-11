@@ -32,4 +32,16 @@
   <url><loc>https://phoniq.no/Whitepapers/whitepaper-hab-early-warning.html</loc></url>
   <url><loc>https://phoniq.no/Whitepapers/whitepaper-acoustic-monitoring.html</loc></url>
   <url><loc>https://phoniq.no/Whitepapers/whitepaper.html</loc></url>
+  <url>
+    <loc>https://phoniq.no/baerekraft</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://phoniq.no/baerekraft"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phoniq.no/en/sustainability"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phoniq.no/baerekraft"/>
+  </url>
+  <url>
+    <loc>https://phoniq.no/en/sustainability</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://phoniq.no/baerekraft"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phoniq.no/en/sustainability"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phoniq.no/baerekraft"/>
+  </url>
 </urlset>

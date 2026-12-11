@@ -21,12 +21,12 @@ COND_IMG = ['cond-feeding', 'cond-morke', 'cond-motlys', 'cond-grumset', 'cond-s
 LANGS = {
     'nb': {'path': '/', 'out': 'index.html', 'title': 'Phoniq · Lyttende havbruk',
            'desc': 'Phoniq utvikler autonom fôring for laks og ørret: mikrofoner over og under vann hører når fisken er mett, kamera bekrefter. Nytt: Ylda for lusetelling.',
-           'og_locale': 'nb_NO', 'about': '/om', 'product': 'Phoniq lyttestasjon', 'category': 'Akustisk overvåking for havbruk',
+           'og_locale': 'nb_NO', 'about': '/om', 'sust': '/baerekraft', 'product': 'Phoniq lyttestasjon', 'category': 'Akustisk overvåking for havbruk',
            'md': {'more': 'Mer', 'film': 'Film', 'links': 'Lenker', 'home': 'Forsiden (HTML)',
                   'other': ('English', '/en/index.md')}},
     'en': {'path': '/en/', 'out': 'en/index.html', 'title': 'Phoniq · Listening aquaculture',
            'desc': 'Phoniq is developing autonomous feeding for salmon and trout: microphones above and below the water hear when the fish are full. New: Ylda, lice counting.',
-           'og_locale': 'en_GB', 'about': '/en/about', 'product': 'Phoniq listening station', 'category': 'Acoustic monitoring for aquaculture',
+           'og_locale': 'en_GB', 'about': '/en/about', 'sust': '/en/sustainability', 'product': 'Phoniq listening station', 'category': 'Acoustic monitoring for aquaculture',
            'md': {'more': 'More', 'film': 'Film', 'links': 'Links', 'home': 'Home page (HTML)',
                   'other': ('Norsk', '/index.md')}},
 }
@@ -161,6 +161,7 @@ def context(lang):
     vimeo = 'https://player.vimeo.com/video/1237757811?background=1&autoplay=1&loop=1&muted=1&dnt=1'
     return {
         'aboutHref': LANGS[lang]['about'],
+        'sustHref': LANGS[lang]['sust'],
         't': dict(t, faq=[dict(q, html=link_html(q['a'])) for q in t['faq']]), 'wordHtml': word_html(t['words'][0]), 'pingHtml': PING,
         'fh': visible, 'fg': {'s': 1},
         'steps': [dict(s, d=250 + i * 550, **visible) for i, s in enumerate(t['steps'])],
@@ -271,6 +272,7 @@ def markdown(lang):
             '- [%s](%s%s)' % (m['other'][0], SITE, m['other'][1]),
             '- [Ylda](%s/ylda)' % SITE,
             '- [%s](%s%s)' % (t['footAbout'], SITE, L['about']),
+            '- [%s](%s%s)' % (t['footSust'], SITE, L['sust']),
             '- [White papers](%s/Whitepapers/)' % SITE,
             '- [Phoniq Insight](https://iq.phoniq.no) · [%s](https://iq.phoniq.no/katalog/)' % t['footCatalog'],
             '- [%s](https://map.phoniq.no)' % t['navMap'],

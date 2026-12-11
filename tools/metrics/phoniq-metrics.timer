@@ -1,0 +1,11 @@
+[Unit]
+Description=Nightly phoniq.no/metrics.json
+
+[Timer]
+# After the analyzer refresh has settled, before the 03:17 backup.
+OnCalendar=*-*-* 02:43:00
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

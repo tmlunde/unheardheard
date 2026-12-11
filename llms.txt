@@ -17,6 +17,7 @@
 
 ## Company
 - Founders: Torleif Markussen Lunde (co-founder, science and technology; PhD, ex-EVP Innovation at StormGeo) and Skage Grønneberg (co-founder and CEO; ex-Bellona, Handelsbanken). Both full time.
+- [Sustainability](https://phoniq.no/en/sustainability) · [Bærekraft](https://phoniq.no/baerekraft): numbers updated every night from our own systems (machine-readable at https://phoniq.no/metrics.json): listening hours at sea, sites monitored around the clock, feeding hours, fish counted for lice, our own estimated CO2e footprint against estimated savings per site, and what does not work yet (no fish welfare-scored so far, feed savings not yet measured in kg).
 - [About Phoniq](https://phoniq.no/en/about) · [Om Phoniq](https://phoniq.no/om): garage start-up from Bergen, founded spring 2026. Builds its own hardware and models. First tests in the fjords outside Bergen with low-cost underwater microphones, then in the Oslofjord with technology from the University of Oxford; pilot at a fish farm from August 2026. Over 5,000 hours of recordings above and below water by December 2026, equal to 600 million fish-hours.
 - [Home (Norwegian)](https://phoniq.no/) · [Home (English)](https://phoniq.no/en/)
 - Home page as Markdown, with FAQ: [Norwegian](https://phoniq.no/index.md) · [English](https://phoniq.no/en/index.md)

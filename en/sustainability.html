@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- gtm:start --><script>
+/* Google Analytics via Tag Manager (GTM-KPK7Z5FR -> GA4 G-JL0N9C45YP), loaded only after consent.
+   The choice is kept in the cookie pq_consent on .phoniq.no, shared by phoniq.no and iq.phoniq.no.
+   Source: phoniq-web/tools/gtm-block.html. Any link with data-pq-consent reopens the choice. */
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function () {
+  var GTM = 'GTM-KPK7Z5FR', D = document, loaded = false;
+  var en = /^en/i.test(D.documentElement.lang || '');
+  var T = en ? { msg: 'We use Google Analytics to see how the site is used. It sets cookies only if you accept.', more: 'Privacy', yes: 'Accept', no: 'Decline' }
+             : { msg: 'Vi bruker Google Analytics for å se hvordan nettstedet brukes. Det settes informasjonskapsler bare hvis du godtar.', more: 'Personvern', yes: 'Godta', no: 'Avslå' };
+  function choice() { var m = D.cookie.match(/(?:^|; )pq_consent=(granted|denied)/); return m && m[1]; }
+  function remember(v) {
+    var dom = /(^|\.)phoniq\.no$/.test(location.hostname) ? '; domain=.phoniq.no' : '';
+    D.cookie = 'pq_consent=' + v + '; max-age=31536000; path=/; SameSite=Lax' + dom + (location.protocol === 'https:' ? '; Secure' : '');
+  }
+  function load() {
+    if (loaded) return; loaded = true;
+    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    gtag('js', new Date());
+    dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var s = D.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM;
+    D.head.appendChild(s);
+  }
+  function clearGa() {
+    D.cookie.split('; ').forEach(function (c) {
+      var n = c.split('=')[0];
+      if (/^_ga/.test(n)) ['', '; domain=.phoniq.no', '; domain=' + location.hostname].forEach(function (d) { D.cookie = n + '=; max-age=0; path=/' + d; });
+    });
+  }
+  function bar() {
+    if (D.getElementById('pq-consent')) return;
+    var b = D.createElement('div');
+    b.id = 'pq-consent'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', en ? 'Cookies' : 'Informasjonskapsler');
+    b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483000;max-width:720px;margin:0 auto;box-sizing:border-box;'
+      + 'display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding:16px 20px;border-radius:10px;background:#082e22;color:#eef5f0;'
+      + 'border:1px solid #1d4a3a;box-shadow:0 8px 30px rgba(0,0,0,.25);font:400 15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif';
+    var p = D.createElement('p'); p.style.cssText = 'margin:0;flex:1 1 320px';
+    p.appendChild(D.createTextNode(T.msg + ' '));
+    var a = D.createElement('a'); a.href = 'https://phoniq.no/personvern#informasjonskapsler'; a.textContent = T.more; a.style.color = '#b4d9c7';
+    p.appendChild(a);
+    var btns = D.createElement('div'); btns.style.cssText = 'display:flex;gap:10px';
+    function btn(label, v) {
+      var k = D.createElement('button'); k.type = 'button'; k.textContent = label;
+      k.style.cssText = 'min-width:96px;height:42px;padding:0 18px;border-radius:8px;border:1px solid #b4d9c7;cursor:pointer;font:600 15px system-ui,-apple-system,sans-serif;'
+        + 'background:' + (v === 'granted' ? '#b4d9c7;color:#082e22' : 'transparent;color:#eef5f0');
+      k.addEventListener('click', function () {
+        var was = choice(); remember(v); b.remove();
+        if (v === 'granted') load(); else if (was === 'granted' || loaded) { clearGa(); location.reload(); }
+      });
+      return k;
+    }
+    btns.appendChild(btn(T.no, 'denied')); btns.appendChild(btn(T.yes, 'granted'));
+    b.appendChild(p); b.appendChild(btns);
+    (D.body || D.documentElement).appendChild(b);
+  }
+  if (choice() === 'granted') load();
+  function ready() {
+    if (!choice()) bar();
+    D.addEventListener('click', function (e) {
+      var t = e.target.closest && e.target.closest('[data-pq-consent]');
+      if (t) { e.preventDefault(); bar(); }
+    });
+  }
+  if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', ready); else ready();
+})();
+</script><!-- gtm:end -->
+<!-- icons:start --><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><!-- icons:end -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sustainability at Phoniq</title>
+<meta name="description" content="Sustainability in numbers, updated every night: listening hours at sea, feeding hours, fish counted for lice, our own climate footprint and what does not work yet.">
+<link rel="canonical" href="https://phoniq.no/en/sustainability">
+<link rel="alternate" hreflang="nb" href="https://phoniq.no/baerekraft">
+<link rel="alternate" hreflang="en" href="https://phoniq.no/en/sustainability">
+<meta property="og:title" content="Sustainability at Phoniq">
+<meta property="og:description" content="Sustainability in numbers, updated every night: listening hours at sea, feeding hours, fish counted for lice, our own climate footprint and what does not work yet.">
+<meta property="og:url" content="https://phoniq.no/en/sustainability">
+<meta property="og:image" content="https://phoniq.no/screenshot.png">
+<script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Plus+Jakarta+Sans:wght@400;500&family=Spectral:wght@200;300&display=swap" rel="stylesheet">
+<style>
+/* VOICE quiet, confident, one fact per screen
+   IDEA a school of fish that is the data: each screen re-forms the school into the figure
+   PICTURE one fixed full-page canvas behind the text; fish = boids steering to per-screen targets
+   COLOUR canvas #04150f with a deep #082e22 glow, fish #b4d9c7, red #e63926 only for live and failures
+   TYPE Spectral 200-300 figures, IBM Plex Mono eyebrows, Plus Jakarta Sans lines
+   LAYOUT snap sections, text in the left column; fish weighted right on desktop, faint behind text on phone */
+:root{color-scheme:dark;--bg:#04150f;--deep:#082e22;--ink:#eef4ef;--sig:#b4d9c7;--soft:#8fae9f;--line:#1f4335;--red:#e63926}
+*{box-sizing:border-box;min-width:0}
+html{scroll-snap-type:y mandatory;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+#sea{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0;pointer-events:none}
+section{min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:72px max(8vw,20px);position:relative;z-index:1}
+.in-wrap{max-width:1100px;width:100%}
+.eb{font:400 13px/1 "IBM Plex Mono",ui-monospace,monospace;color:var(--sig);letter-spacing:.06em;margin:0 0 22px;text-transform:uppercase}
+.big{font-family:Spectral,Georgia,serif;font-weight:200;font-size:clamp(64px,11vw,170px);line-height:.95;letter-spacing:-.03em;margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+.big small{font-size:.32em;font-weight:300;letter-spacing:-.01em;color:var(--sig);margin-left:.25em}
+.stmt{font-family:Spectral,Georgia,serif;font-weight:300;font-size:clamp(48px,8vw,116px);line-height:1;letter-spacing:-.025em;margin:0 0 .25em}
+.sub{color:var(--soft);font-size:clamp(16px,1.5vw,19px);margin:22px 0 0}
+.logo{position:absolute;top:28px;left:max(8vw,20px);height:24px;color:var(--sig);z-index:2}.logo svg{height:100%;display:block}footer a{color:inherit}#lydnavn{max-width:30ch}
+.live{display:inline-flex;align-items:center;gap:10px;font:400 13px/1 "IBM Plex Mono",ui-monospace,monospace;color:var(--soft);margin-top:26px}
+.pulse{width:9px;height:9px;border-radius:50%;background:var(--red)}
+.bar{position:relative;height:2px;background:var(--line);margin-top:40px;max-width:520px}
+.bar i{position:absolute;left:0;top:-1px;height:4px;width:0;background:var(--sig);transition:width 1.6s cubic-bezier(.2,.7,.2,1) .3s}
+.bar u{position:absolute;top:-10px;width:1px;height:22px;background:var(--ink)}
+.bar span{position:absolute;top:18px;font:400 12px/1 "IBM Plex Mono",ui-monospace,monospace;color:var(--soft);white-space:nowrap;transform:translateX(-100%)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:24px 6vw}
+.pair .big{font-size:clamp(64px,9vw,140px)}
+.lbl{font-family:Spectral,Georgia,serif;font-weight:300;font-size:clamp(20px,2.2vw,28px);margin:10px 0 0}
+.cmp .big{font-size:clamp(56px,7vw,110px)}
+.fails{list-style:none;margin:28px 0 0;padding:0;max-width:640px}
+.fails li{display:grid;grid-template-columns:clamp(120px,14vw,200px) minmax(0,1fr);gap:20px;align-items:baseline;border-top:1px solid var(--line);padding:14px 0}
+.fails b{font-family:Spectral,Georgia,serif;font-weight:300;font-size:clamp(32px,3.6vw,50px);line-height:1;color:var(--red);font-variant-numeric:tabular-nums;white-space:nowrap}
+.fails span{font-size:clamp(15px,1.4vw,17px)}
+.fails em{font-style:normal;color:var(--soft)}
+footer{position:relative;z-index:1;min-height:40svh;scroll-snap-align:end;display:flex;align-items:flex-end;padding:48px max(8vw,20px);color:var(--soft);font-size:14px}
+footer p{margin:0}
+nav.dots{position:fixed;right:max(2vw,10px);top:50%;transform:translateY(-50%);display:grid;gap:4px;z-index:5}
+nav.dots a{display:grid;place-items:center;width:28px;height:28px}
+nav.dots a::after{content:"";width:7px;height:7px;border-radius:50%;border:1px solid var(--sig);transition:background .3s,transform .3s}
+nav.dots a.on::after{background:var(--sig);transform:scale(1.3)}
+nav.dots a:focus-visible{outline:1px solid var(--sig);border-radius:50%}
+.rv{transition:opacity 1s ease,filter 1s ease,transform 1s ease}
+.js section:not(.on) .rv{opacity:0;filter:blur(8px);transform:translateY(14px)}
+.done .rv{transition:none!important;opacity:1!important;filter:none!important;transform:none!important}
+.done .bar i{transition:none!important}
+.on .rv.d2{transition-delay:.25s}.on .rv.d3{transition-delay:.5s}
+@keyframes p{0%{box-shadow:0 0 0 0 rgba(230,57,38,.6)}70%{box-shadow:0 0 0 10px rgba(230,57,38,0)}100%{box-shadow:0 0 0 0 rgba(230,57,38,0)}}
+.on .pulse{animation:p 2s infinite}
+@media(max-width:700px){.pair{grid-template-columns:minmax(0,1fr)}section{padding-right:52px}.fails li{gap:14px}.in-wrap{text-shadow:0 0 18px #04150f,0 0 4px #04150f}}
+@media(prefers-reduced-motion:reduce){.rv{transition:none}.bar i{transition:none}.on .pulse{animation:none}html{scroll-snap-type:none}}
+</style>
+</head>
+<body>
+<canvas id="sea" aria-hidden="true"></canvas>
+<nav class="dots" aria-label="Screens" id="dots"></nav>
+
+<section id="lytter" data-t="We are listening">
+ <a class="logo" href="/en/" aria-label="Phoniq"><svg viewBox="12 66 182 62" aria-hidden="true"><g transform="translate(-8.176699,-5.6688879)"><path fill="currentColor" d="m 30.247238,129.66129 h 7.97976 v -0.1064 c -1.117166,-2.97911 -1.223563,-5.79862 -1.223563,-10.58648 v -1.54275 c 1.702349,0.74477 3.830285,1.27676 6.383808,1.27676 9.256521,0 13.61879,-6.38381 13.61879,-14.20397 0,-7.926566 -4.149475,-13.671993 -10.692878,-13.671993 -4.309071,0 -7.288181,2.287531 -9.203323,4.628261 l -0.319191,-0.0532 v -4.841054 l -7.820164,2.925912 v 0.106397 c 1.383158,1.489555 2.553523,3.511094 2.553523,7.181787 v 18.24705 c 0,4.84105 -0.265992,7.55417 -1.276762,10.53328 z M 43.81283,117.10647 c -3.032309,0 -6.809395,-2.18114 -6.809395,-9.41612 V 97.263463 c 1.170365,-1.383158 3.191904,-2.713118 6.277411,-2.713118 4.681459,0 7.926561,3.245102 7.926561,10.958865 0,7.18179 -3.032308,11.59726 -7.394577,11.59726 z m 16.464917,0.79797 h 8.032958 v -0.10639 c -1.117167,-3.03231 -1.32996,-5.79863 -1.32996,-10.58649 v -9.575708 c 1.64915,-2.021539 3.777086,-3.085507 6.171014,-3.085507 3.67069,0 5.107046,2.553523 5.107046,5.585835 v 7.07538 c 0,4.62826 -0.265992,7.55418 -1.276761,10.58649 v 0.10639 h 8.032958 v -0.10639 c -1.117166,-3.03231 -1.223563,-5.63904 -1.223563,-10.58649 v -8.405343 c 0,-4.841055 -2.819515,-7.97976 -7.820165,-7.97976 -3.883483,0 -6.543403,2.127936 -8.937331,5.107046 h -0.0532 V 75.718112 l -7.97976,2.819515 v 0.159595 c 1.32996,1.436357 2.500325,3.511094 2.500325,7.128585 v 21.385753 c 0,4.89426 -0.212794,7.55418 -1.223563,10.58649 z m 42.000123,0.79798 c 7.82017,0 14.20397,-6.49021 14.20397,-13.88478 0,-7.394582 -6.437,-13.991183 -14.20397,-13.991183 -7.660568,0 -14.044376,6.596601 -14.097575,13.991183 -0.106396,7.39457 6.277411,13.88478 14.097575,13.88478 z m 0,-1.64915 c -5.373037,0 -8.086156,-5.79863 -8.086156,-12.23563 0,-6.43701 2.766317,-12.342033 8.086156,-12.342033 5.37304,0 8.13936,5.905023 8.13936,12.342033 0,6.437 -2.71312,12.23563 -8.13936,12.23563 z m 17.68846,0.85117 h 7.97976 v -0.10639 c -1.11716,-3.03231 -1.22356,-5.79863 -1.22356,-10.63968 v -9.575716 c 1.59595,-2.02154 3.77708,-3.032309 6.11781,-3.032309 3.67069,0 5.05385,2.553523 5.05385,5.585835 v 7.07538 c 0,4.62826 -0.21279,7.55418 -1.22356,10.58649 v 0.10639 h 8.03296 v -0.10639 c -1.17037,-3.03231 -1.27676,-5.63904 -1.27676,-10.63968 v -8.352153 c 0,-4.841055 -2.76632,-7.97976 -7.76697,-7.97976 -3.88348,0 -6.5434,2.127936 -8.93733,5.107046 l -0.2128,-0.0532 v -5.31984 l -7.82016,2.925912 v 0.106397 c 1.38316,1.489555 2.55352,3.511094 2.55352,7.181788 v 6.437 c 0,4.89426 -0.26599,7.55418 -1.27676,10.58649 z m 32.42444,-32.238228 c 1.86195,0 3.3515,-1.489555 3.3515,-3.2983 0,-1.915143 -1.48955,-3.404698 -3.3515,-3.404698 -1.86194,0 -3.2983,1.489555 -3.2983,3.404698 0,1.808745 1.43636,3.2983 3.2983,3.2983 z m -3.72388,32.238228 h 7.97976 v -0.10639 c -1.11717,-3.03231 -1.22357,-5.90503 -1.22357,-10.63968 V 90.560465 l -8.03296,2.925912 v 0.425587 c 1.38316,1.436357 2.55353,3.564293 2.55353,7.075386 v 6.22421 c 0,4.84106 -0.53199,7.55418 -1.27676,10.58649 z m 37.79741,11.75685 v -0.1064 c -1.06397,-2.97911 -1.17037,-5.79862 -1.17037,-10.58648 V 91.092449 h -0.21279 l -2.50032,2.606721 c -1.43636,-1.64915 -4.52187,-2.872713 -8.40535,-2.872713 -9.46932,0 -14.41677,7.181784 -14.41677,15.108343 0,7.39458 4.09628,12.76762 10.63968,12.76762 4.62826,0 7.76697,-2.65992 9.36292,-5.42624 v 5.74543 c 0,4.84105 -0.21279,7.55417 -1.27676,10.53328 v 0.1064 z m -20.90697,-25.58843 c 0,-6.756198 3.1387,-11.597253 7.87336,-11.597253 2.60672,0 5.42624,1.383159 6.33061,6.011419 v 13.033604 c -1.48955,2.02154 -3.67069,3.3515 -6.5434,3.3515 -5.05385,0 -7.66057,-4.30907 -7.66057,-10.79927 z"/><circle fill="#e63926" cx="195.18405" cy="94.379784" r="3.2779167"/></g></svg></a>
+ <div class="in-wrap">
+  <p class="eb rv">Listening hours at sea</p>
+  <p class="stmt rv">We are listening.</p>
+  <p class="big rv d2"><span id="liveH">0</span><small>hours</small></p>
+  <p class="live rv d3"><i class="pulse"></i>live · counting while the station listens</p>
+ </div>
+</section>
+
+<section id="lokaliteter" data-t="Sites">
+ <div class="in-wrap">
+  <p class="eb rv">Sites</p>
+  <p class="big rv"><span data-c="lok24">0</span> of <span data-c="lokaliteter">0</span></p>
+  <p class="lbl rv d2">around the clock</p>
+  <div class="bar rv d2" aria-label="1 of 2 sites monitored around the clock, target 2 in 2026"><i data-w="lok"></i><u style="left:100%"></u><span style="left:100%">target 2026: 2</span></div>
+ </div>
+</section>
+
+<section id="horer" data-t="What we hear">
+ <div class="in-wrap">
+  <p class="eb rv">What we hear</p>
+  <div class="pair">
+   <div class="rv"><p class="big"><span data-c="foringstimer">0</span></p><p class="lbl">feeding hours</p><p class="sub">over <span data-c="foringsdager">0</span> days</p></div>
+   <div class="rv d2"><p class="big"><span data-c="lydtyper">0</span></p><p class="lbl">sounds we recognise</p><p class="sub" id="lydnavn"></p></div>
+  </div>
+ </div>
+</section>
+
+<section id="fisk" data-t="Fish">
+ <div class="in-wrap">
+  <p class="eb rv">Fish</p>
+  <p class="big rv"><span id="fiskN">0</span></p>
+  <p class="lbl rv d2">fish counted for lice</p>
+  <p class="sub rv d3">since 19 August 2026</p>
+ </div>
+</section>
+
+<section id="klima" data-t="Climate">
+ <div class="in-wrap cmp">
+  <p class="eb rv">Climate</p>
+  <p class="big rv">≈ <span data-c="eget_co2_kg">0</span><small>kg CO₂e</small></p>
+  <p class="sub rv d2">our own footprint (estimated)</p>
+  <p class="big rv d3" style="margin-top:36px;color:var(--sig)"><span id="modLo">61</span>–<span id="modHi">123</span><small>t CO₂e</small></p>
+  <p class="sub rv d3">saved per site per year with Phoniq (estimated)</p>
+ </div>
+</section>
+
+<section id="ikke" data-t="What does not work yet">
+ <div class="in-wrap">
+  <p class="eb rv">Shortfalls</p>
+  <p class="stmt rv" style="font-size:clamp(40px,5.4vw,78px)">What does not work yet.</p>
+  <ul class="fails" id="fails"></ul>
+ </div>
+</section>
+
+<footer><p id="upd"></p></footer>
+
+<script>
+(async()=>{
+const DATA={"updated": "2026-12-11T11:21:17Z", "lyttetimer": 5348, "lyttetimer_siden": "2026-07-27", "torr_ukjent_timer": 692, "lokaliteter": 2, "lok24": 1, "lokaliteter_mal_2026": 2, "foringstimer": 277, "foringsdager": 138, "fisk_telt": 370, "fisk_telt_siden": "2026-08-19", "velferd_scoret": 0, "foringsstopp_foreslatt": 61, "fartoy_hendelser": 81, "for_spart_malt_t": 0, "eget_co2_kg": 4, "modell": {"for_per_lokalitetsar_t": 2330, "spart_pct": [1, 2], "for_spart_t": [23, 47], "co2e_spart_t": [61, 123], "kg_co2e_per_kg_for": 2.64}, "lydtyper": 8, "lydtype_navn": ["feeding", "feeding system", "jumping", "blasting", "ships", "pressure washing", "feed barge", "dolphins"]};
+try{const r=await fetch("/metrics.json",{cache:"no-cache"});if(r.ok)Object.assign(DATA,await r.json())}catch(e){}
+const $=s=>document.querySelector(s);
+const nf=(n,d=0)=>Number(n).toLocaleString('en-GB',{minimumFractionDigits:d,maximumFractionDigits:d});
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const T0=Date.parse(DATA.updated);
+const liveVal=()=>DATA.lyttetimer+(DATA.lok24>0?Math.max(0,(Date.now()-T0)/3600000):0);
+
+$('#lydnavn').textContent=DATA.lydtype_navn.join(' · ');
+const [lo,hi]=DATA.modell.co2e_spart_t;
+$('#modLo').textContent=nf(lo);$('#modHi').textContent=nf(hi);
+const pctTorr=Math.round(DATA.torr_ukjent_timer/(DATA.lyttetimer+DATA.torr_ukjent_timer)*100);
+const FL=[[`${nf(DATA.velferd_scoret)} of ${nf(DATA.fisk_telt)}`,'fish welfare-scored'],[`${nf(DATA.for_spart_malt_t)} t`,'feed saved, measured',' we lack feed in kg'],[nf(DATA.torr_ukjent_timer),'hours dry or unknown',` ${pctTorr} %`],[nf(DATA.foringsstopp_foreslatt),'feeding stops proposed',' unknown how many were followed']];
+$('#fails').innerHTML=FL.map((f,i)=>`<li class="rv${i?' d'+Math.min(3,i+1):''}"><b>${f[0]}</b><span>${f[1]}${f[2]?` <em>·${f[2]}</em>`:''}</span></li>`).join('');
+const ud=new Date(T0);
+$('#upd').textContent=`Updated ${ud.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})} at ${ud.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})}. Method: Ocean Impact Navigator.`;
+
+/* ---------- the school ---------- */
+const cv=$('#sea'),ctx=cv.getContext('2d');
+const hash=n=>{const x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+const cl=x=>Math.max(0,Math.min(1,x));
+const ease=x=>{x=cl(x);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
+let secs=[];let W=0,H=0,DPR=1,phone=false,F=[],scr='lytter',scrT=0,clock=0,raf=0,frames=0,ftSum=0,ftN=0,locked=0,lastLive=0,failPts=[];
+const baseN=()=>phone?DATA.fisk_telt:Math.min(600,Math.round(DATA.lyttetimer/10));
+const liveExtra=()=>Math.max(0,Math.floor(liveVal()/10)-Math.floor(DATA.lyttetimer/10));
+const totalN=()=>Math.min(phone?420:600,baseN()+liveExtra());
+function reg(){return phone?{x0:W*.06,x1:W*.94,y0:H*.1,y1:H*.92}:{x0:W*.53,x1:W*.93,y0:H*.12,y1:H*.88}}
+function mkFish(i,x,y){return{i,x,y,vx:0,vy:0,tx:x,ty:y,ang:hash(i*5.1)*6.28,a:0,ta:1,ph:hash(i*3.3)*6.28,sp:.8+.4*hash(i*9.7),red:0,lock:0,mode:0}}
+function spawnAll(){
+ const r=reg(),n=totalN();
+ while(F.length<n){const i=F.length;F.push(mkFish(i,r.x0+(r.x1-r.x0)*hash(i*1.7),r.y0+(r.y1-r.y0)*hash(i*2.3)))}
+}
+function resize(){
+ W=innerWidth;H=innerHeight;phone=W<700;DPR=Math.min(2,devicePixelRatio||1);
+ cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);
+ spawnAll();assign(true);
+}
+/* halo sprite, borrowed technique: radial gradient drawn with 'lighter' */
+const spr=document.createElement('canvas');spr.width=spr.height=32;
+{const g=spr.getContext('2d'),rg=g.createRadialGradient(16,16,0,16,16,16);rg.addColorStop(0,'rgba(180,217,199,.9)');rg.addColorStop(.35,'rgba(180,217,199,.25)');rg.addColorStop(1,'rgba(180,217,199,0)');g.fillStyle=rg;g.fillRect(0,0,32,32)}
+
+function geo(){
+ const r=reg(),w=r.x1-r.x0,h=r.y1-r.y0,cx=(r.x0+r.x1)/2,cy=(r.y0+r.y1)/2;
+ return {r,w,h,cx,cy};
+}
+function gridSpec(){
+ const g=geo(),cols=phone?18:20,rows=Math.ceil(DATA.fisk_telt/cols);
+ const s=Math.min(g.w/cols,(phone?g.h*.62:g.h)/rows);
+ const x0=g.cx-s*(cols-1)/2,y0=phone?g.r.y1-s*(rows-1)-8:g.cy-s*(rows-1)/2;
+ return{cols,s,x0,y0};
+}
+/* per-screen targets; called on screen change (and each frame for moving targets) */
+function target(f,t){
+ const g=geo(),n=F.length,i=f.i,u=hash(i*1.31),v=hash(i*7.77);
+ f.red=0;f.ta=1;f.mode=0;
+ switch(scr){
+  case'lytter':{f.mode=1;const cx=g.cx+Math.sin(t*.13)*g.w*.12,cy=g.cy+Math.sin(t*.09+1)*g.h*.1;
+   const a=u*6.283+t*.12*(v>.5?1:-.7),rr=Math.sqrt(v)*Math.min(g.w*.36,g.h*.36);
+   if(f.born&&clock-f.born<6&&!RM){f.ta=1}
+   return[cx+Math.cos(a)*rr*1.25,cy+Math.sin(a)*rr*.8]}
+  case'lokaliteter':{const R=phone?W*.19:Math.min(g.w*.2,g.h*.24),py=phone?H*.82:g.cy,c1=[g.r.x0+g.w*.27,py],c2=[g.r.x0+g.w*.75,py];
+   if(i%2===0){const a=u*6.283+t*.55,rr=R*(.3+.62*Math.sqrt(v));return[c1[0]+Math.cos(a)*rr,c1[1]+Math.sin(a)*rr]}
+   f.ta=.28;const a=u*6.283,rr=R*(.3+.62*Math.sqrt(v));return[c2[0]+Math.cos(a)*rr,c2[1]+Math.sin(a)*rr]}
+  case'horer':{const yS=g.r.y0+g.h*.2,base=yS+30+(g.r.y1-yS-30)*v,p=((t-scrT)%4.5)/4.5,pull=hash(i*4.41)<.5?Math.pow(Math.sin(Math.PI*cl(p/.6)),2):0;
+   return[g.r.x0+g.w*(.04+.92*u)+Math.sin(t*.4+f.ph)*12,base+(yS+10-base)*pull*.9]}
+  case'fisk':{if(i>=DATA.fisk_telt){f.ta=0;return[W+40,g.cy+(v-.5)*H]}const G=gridSpec();return[G.x0+(i%G.cols)*G.s,G.y0+Math.floor(i/G.cols)*G.s]}
+  case'klima':{if(i===0)return phone?[g.r.x0+g.w*.08,g.r.y1-g.h*.22]:[g.r.x0+g.w*.02,g.cy];
+   const R=phone?Math.min(g.w*.34,g.h*.2):Math.min(g.w*.34,g.h*.4),c=phone?[g.r.x0+g.w*.62,g.r.y1-g.h*.22]:[g.r.x0+g.w*.64,g.cy],k=i-1,m=n-1,rr=R*Math.sqrt((k+.5)/m),a=k*2.39996+t*.12;
+   return[c[0]+Math.cos(a)*rr,c[1]+Math.sin(a)*rr]}
+  case'ikke':{f.mode=1;if(i<4&&failPts[i]){f.red=1;f.mode=0;return failPts[i]}
+   const sx0=phone?g.r.x0:W*.64;return[sx0+(g.r.x1-sx0)*u+Math.sin(t*.2+f.ph)*30,g.r.y0+g.h*v+Math.cos(t*.17+f.ph)*30]}
+ }
+ return[f.x,f.y];
+}
+function readFails(){failPts=[...document.querySelectorAll('#fails li')].map(li=>{const r=li.getBoundingClientRect();return[Math.min(W-44,r.right+40),r.top+r.height/2]})}
+function assign(snap){
+ if(scr==='ikke')readFails();
+ locked=0;
+ for(const f of F){const p=target(f,clock);f.tx=p[0];f.ty=p[1];f.lock=0;if(snap&&RM){f.x=p[0];f.y=p[1];f.a=f.ta;f.ang=scr==='fisk'?0:f.ang;f.lock=1}}
+}
+function setScreen(id){
+ if(id===scr&&F.length)return;scr=id;scrT=clock;assign(RM);
+ if(scr==='fisk'&&!RM){$('#fiskN').textContent='0'}
+ if(RM)draw();
+}
+
+/* neighbours on a spatial grid */
+const CELL=24;let gridM=new Map();
+function buildGrid(){gridM.clear();for(const f of F){const k=((f.x/CELL)|0)*4096+((f.y/CELL)|0);const a=gridM.get(k);if(a)a.push(f);else gridM.set(k,[f])}}
+
+function splitAmt(t){const u=(t%26)/26;return ease((u-.6)/.06)*(1-ease((u-.8)/.06))}
+function lead(t,g){const G0=geo();
+ if(scr==='horer'){const yS=G0.r.y0+G0.h*.2;return[G0.cx+G0.w*.16*Math.sin(t*.12),yS+(G0.r.y1-yS)*.45+G0.h*.06*Math.sin(t*.21)]}
+ if(scr==='ikke'){const x0=phone?G0.r.x0:W*.64;return[(x0+G0.r.x1)/2+G0.w*.06*Math.sin(t*.07),G0.cy+G0.h*.12*Math.sin(t*.05)]}
+ const a=t*.16,A=G0.w*(phone?.22:.3),B=G0.h*(phone?.2:.26);let x=G0.cx+A*Math.sin(a),y=G0.cy+B*Math.sin(2*a);
+ if(g){const hx=Math.cos(a)*A,hy=Math.cos(2*a)*2*B,m=Math.hypot(hx,hy)||1,o=splitAmt(t)*Math.min(G0.w,G0.h)*.24;x+=-hy/m*o;y+=hx/m*o}return[x,y]}
+let lastTick=0;
+function step(dt){
+ clock+=dt;lastTick=performance.now();
+ const n=totalN();
+ if(F.length<n){const g=geo();const i=F.length;const f=mkFish(i,W+20,g.r.y0+g.h*hash(i*2.3));f.vx=-120;f.born=clock;F.push(f)}
+ if(scr==='ikke'&&frames%20===0)readFails();
+ buildGrid();
+ const fisk=scr==='fisk',freeS=scr==='lytter'||scr==='horer'||scr==='ikke',el=clock-scrT;let lk=0;
+ const KP=scr==='horer'?[.06,.5]:scr==='ikke'?[.03,.03]:[.07,.28],SEP=scr==='ikke'?160:scr==='lytter'?110:64,AW=scr==='ikke'?.3:2.2,yS=geo().r.y0+geo().h*.2,pp=((clock-scrT)%4.5)/4.5,pull=Math.pow(Math.sin(Math.PI*cl(pp/.6)),2);
+ const LD=freeS?[0,1].map(g=>{const a=lead(clock,g),b=lead(clock+.1,g),vx=(b[0]-a[0])/.1,vy=(b[1]-a[1])/.1,m=Math.hypot(vx,vy)||1;return{x:a[0],y:a[1],vx,vy,hx:vx/m,hy:vy/m}}):null;
+ for(const f of F){
+  const free=freeS&&!f.red;
+  const p=target(f,clock);f.tx=p[0];f.ty=p[1];
+  let dx=f.tx-f.x,dy=f.ty-f.y;const d=Math.hypot(dx,dy)+1e-3;
+  const maxV=(fisk?380:free?150:230)*f.sp*(phone?.8:1);
+  const late=fisk&&f.i<DATA.fisk_telt&&el<f.i*.002;
+  let wx=0,wy=0;
+  if(!late){const sp=Math.min(maxV,d*(fisk||f.red?2.6:1.5));wx=dx/d*sp;wy=dy/d*sp;
+   const cur=Math.min(1,d/180)*70*Math.sin(f.ph+clock*.3);wx+=-dy/d*cur;wy+=dx/d*cur}
+  else{wx=Math.cos(f.ang)*40;wy=Math.sin(f.ang)*40}
+  if(free){const Ld=LD[hash(f.i*8.8)<.45?1:0],ox=f.x-Ld.x,oy=f.y-Ld.y,par=ox*Ld.hx+oy*Ld.hy,per=-ox*Ld.hy+oy*Ld.hx,k=.35+1.1*hash(f.i*6.1);
+   const sp=-par*KP[0]*k,sn=-per*KP[1]*k;wx=Ld.vx+Ld.hx*(10+sp)-Ld.hy*sn;wy=Ld.vy+Ld.hy*(10+sp)+Ld.hx*sn;
+   if(scr==='horer'&&hash(f.i*4.41)<.45)wy+=(yS+12-f.y)*1.4*pull;
+   if(scr==='ikke'){wx+=Math.sin(clock*.5+f.ph)*28;wy+=Math.cos(clock*.4+f.ph*1.3)*28}}
+  let sx=0,sy=0,ax=0,ay=0,an=0;
+  const cx=(f.x/CELL)|0,cy=(f.y/CELL)|0;
+  for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++){const L=gridM.get((cx+a)*4096+cy+b);if(!L)continue;
+   for(const q of L){if(q===f)continue;const ex=f.x-q.x,ey=f.y-q.y,dd=ex*ex+ey*ey;if(dd<(free?SEP:49)&&dd>0){sx+=ex/dd;sy+=ey/dd}if(f.mode&&dd<576){ax+=q.vx;ay+=q.vy;an++}}}
+  let gx=(wx-f.vx)*(free?1.6:3),gy=(wy-f.vy)*(free?1.6:3);
+  if(!(fisk&&d<40)){gx+=sx*900;gy+=sy*900}
+  if(an){const aw=free?AW:.8;gx+=(ax/an-f.vx)*aw;gy+=(ay/an-f.vy)*aw}
+  {const m=36,bx=W-(phone?52:70);if(f.x<m)gx+=(m-f.x)*12;if(f.x>bx&&f.i>=0&&!(fisk&&f.i>=DATA.fisk_telt))gx-=(f.x-bx)*12;if(f.y<m)gy+=(m-f.y)*12;if(f.y>H-m)gy-=(f.y-(H-m))*12}
+  f.vx+=gx*dt;f.vy+=gy*dt;
+  const s=Math.hypot(f.vx,f.vy),cap=maxV*1.25;if(s>cap){f.vx*=cap/s;f.vy*=cap/s}
+  f.x+=f.vx*dt;f.y+=f.vy*dt;
+  const want=fisk&&d<14?0:f.red&&d<14?Math.PI:(s>10?Math.atan2(f.vy,f.vx):f.ang);
+  let da=want-f.ang;da=Math.atan2(Math.sin(da),Math.cos(da));f.ang+=da*Math.min(1,dt*((fisk||f.red)&&d<14?6:5));
+  f.a+=(f.ta-f.a)*Math.min(1,dt*2.5);
+  if(fisk&&f.i<DATA.fisk_telt&&(d<8||el>5))f.lock=1;
+  if(fisk&&f.lock){f.x+=(f.tx-f.x)*Math.min(1,dt*8);f.y+=(f.ty-f.y)*Math.min(1,dt*8);f.vx*=.8;f.vy*=.8}
+  if(f.lock)lk++;
+ }
+ if(fisk){locked=Math.max(locked,lk);$('#fiskN').textContent=nf(locked>=DATA.fisk_telt-2?DATA.fisk_telt:locked)}
+}
+
+function ring(x,y,r,col,a,w){ctx.strokeStyle=col;ctx.globalAlpha=a;ctx.lineWidth=w||1;ctx.beginPath();ctx.arc(x,y,r,0,6.283);ctx.stroke();ctx.globalAlpha=1}
+function draw(){
+ ctx.setTransform(DPR,0,0,DPR,0,0);
+ ctx.fillStyle='#04150f';ctx.fillRect(0,0,W,H);
+ const g=geo(),gl=ctx.createRadialGradient(g.cx,g.cy,0,g.cx,g.cy,Math.max(W,H)*.6);
+ gl.addColorStop(0,'rgba(8,46,34,.95)');gl.addColorStop(1,'rgba(8,46,34,0)');ctx.fillStyle=gl;ctx.fillRect(0,0,W,H);
+ const t=clock,el=RM?9:t-scrT,ov=ease((el-.5)/1.2),G=phone?.4:1;
+ /* overlays */
+ if(scr==='lytter'){const sx=phone?W*.82:g.r.x0+g.w*.78,sy=g.r.y1-g.h*.04;
+  for(let k=0;k<2;k++){const ph=RM?.35+k*.3:((t+k*1.6)%3.2)/3.2;ring(sx,sy,6+ph*140,'#b4d9c7',(1-ph)*.45*G*ov)}
+  ctx.globalAlpha=ov;ctx.fillStyle='#e63926';ctx.beginPath();ctx.arc(sx,sy,3.5,0,6.283);ctx.fill();ctx.globalAlpha=1}
+ if(scr==='lokaliteter'){const R=phone?W*.19:Math.min(g.w*.2,g.h*.24),py=phone?H*.82:g.cy;ring(g.r.x0+g.w*.27,py,R+10,'#b4d9c7',.55*G*ov,1.2);ring(g.r.x0+g.w*.75,py,R+10,'#b4d9c7',.18*G*ov,1)}
+ if(scr==='horer'){const yS=g.r.y0+g.h*.2;ctx.strokeStyle='#b4d9c7';ctx.globalAlpha=.25*G*ov;ctx.beginPath();ctx.moveTo(g.r.x0,yS);ctx.lineTo(g.r.x1,yS);ctx.stroke();ctx.globalAlpha=1;
+  ['#b4d9c7','#eef4ef','#5f9a80'].forEach((c,k)=>{const ph=RM?.4:((t+k*1.5)%4.5)/4.5;ring(g.r.x0+g.w*(.2+.3*k),yS,4+ph*70,c,(1-ph)*.7*G*ov,1.2)})}
+ /* fish: filled tapered body + forked tail, batched by alpha */
+ const LEN=phone?6:7,WID=phone?2.2:2.6;
+ ctx.globalCompositeOperation='lighter';
+ for(const f of F){if(f.a<.02||f.red)continue;ctx.globalAlpha=f.a*.05*G;ctx.drawImage(spr,f.x-8,f.y-8,16,16)}
+ ctx.globalCompositeOperation='source-over';
+ const bins=[[],[],[],[]],reds=[];
+ for(const f of F){if(f.red){reds.push(f);continue}const al=f.a*G;if(al<.03)continue;bins[Math.min(3,(al*4)|0)].push(f)}
+ const shape=(P,T,f,sc)=>{const c=Math.cos(f.ang),s=Math.sin(f.ang),l=LEN*sc*(.85+.3*hash(f.i*2.9)),w=WID*sc*(.85+.3*hash(f.i*2.9)),sp=Math.hypot(f.vx,f.vy);
+  const hx=f.x+c*l*.5,hy=f.y+s*l*.5,tx=f.x-c*l*.5,ty=f.y-s*l*.5,nx=-s*w,ny=c*w,fx=f.x+c*l*.1,fy=f.y+s*l*.1;
+  P.moveTo(hx,hy);P.quadraticCurveTo(fx+nx,fy+ny,tx,ty);P.quadraticCurveTo(fx-nx,fy-ny,hx,hy);
+  const wig=RM?0:Math.sin(clock*(6+sp*.06)+f.ph)*(.2+Math.min(.45,sp/300)),tl=l*.42;
+  for(const q of[.55,-.55]){const a=f.ang+wig+q;T.moveTo(tx,ty);T.lineTo(tx-Math.cos(a)*tl,ty-Math.sin(a)*tl)}};
+ ctx.fillStyle=ctx.strokeStyle='#b4d9c7';ctx.lineWidth=1.1;ctx.lineCap='round';
+ bins.forEach((B,b)=>{if(!B.length)return;const P=new Path2D(),T=new Path2D();for(const f of B)shape(P,T,f,1);ctx.globalAlpha=(b+1)/4;ctx.fill(P);ctx.stroke(T)});
+ if(reds.length){const P=new Path2D(),T=new Path2D();for(const f of reds)shape(P,T,f,2.6);ctx.globalAlpha=1;ctx.strokeStyle='#e63926';ctx.lineWidth=1.3;ctx.stroke(P);ctx.stroke(T)}
+ if(scr==='fisk'){const G2=gridSpec(),q=G2.s;ctx.globalAlpha=.85*G;ctx.lineWidth=1;
+  ctx.strokeStyle='#b4d9c7';ctx.beginPath();
+  for(const f of F){if(!f.lock)continue;const x=f.x+q*.18,y=f.y-q*.22;ctx.moveTo(x,y);ctx.lineTo(x+1.6,y+1.6);ctx.lineTo(x+4.2,y-2.4)}ctx.stroke();
+  ctx.globalAlpha=.6*G;ctx.beginPath();for(const f of F){if(!f.lock)continue;const x=f.x+q*.3,y=f.y+q*.24;ctx.moveTo(x+1.7,y);ctx.arc(x,y,1.7,0,6.283)}ctx.stroke();ctx.globalAlpha=1}
+ ctx.globalAlpha=1;
+}
+let last=0;
+function loop(ts){
+ const dt=Math.min(.05,last?(ts-last)/1000:.016);last=ts;
+ if(frames%8===0)pick();const t1=performance.now();step(dt);draw();ftSum+=performance.now()-t1;ftN++;frames++;
+ if(ftN===120){document.documentElement.dataset.ft=(ftSum/ftN).toFixed(2);ftSum=0;ftN=0}
+ raf=requestAnimationFrame(loop);
+}
+function start(){if(!raf&&!RM){last=0;raf=requestAnimationFrame(loop)}}
+function pick(){if(!secs.length)return;const h=innerHeight;let best=null,bv=0;for(const sc of secs){const r=sc.getBoundingClientRect(),v=Math.min(h,r.bottom)-Math.max(0,r.top);if(v>bv){bv=v;best=sc}}if(best&&best.id!==scr){reveal(best);mark(best)}}
+addEventListener('scroll',()=>pick(),{passive:true});
+setInterval(()=>{if(RM||document.hidden)return;pick();if(performance.now()-lastTick>150){step(.05);draw();frames++}},60);
+function stop(){cancelAnimationFrame(raf);raf=0}
+document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
+addEventListener('resize',()=>{resize();if(RM)draw()});
+resize();
+if(RM){assign(true);draw();$('#fiskN').textContent=nf(DATA.fisk_telt)}else start();
+
+/* ---------- text, nav, reveal ---------- */
+secs=[...document.querySelectorAll('section')];
+$('#dots').innerHTML=secs.map(s=>`<a href="#${s.id}" aria-label="${s.dataset.t}"></a>`).join('');
+const dots=[...document.querySelectorAll('#dots a')];
+let fin=false;
+function count(el,to,dur){if(RM||fin){el.textContent=nf(to);return}const t0=performance.now();const st=t=>{if(fin)return;const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=nf(Math.round(to*e));if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)}
+let liveOn=false;
+function live(){if(liveOn)$('#liveH').textContent=nf(Math.floor(liveVal()))}
+function enter(s){
+ s.querySelectorAll('[data-c]').forEach(el=>{if(el.dataset.done)return;el.dataset.done=1;count(el,DATA[el.dataset.c],1400)});
+ s.querySelectorAll('[data-w="lok"]').forEach(el=>el.style.width=(DATA.lok24/DATA.lokaliteter_mal_2026*100)+'%');
+ if(s.id==='lytter'&&!liveOn){const el=$('#liveH'),to=liveVal();
+  if(RM){liveOn=true;live()}else{const t0=performance.now();const st=t=>{if(fin)return;const k=Math.min(1,(t-t0)/1800),e=1-Math.pow(1-k,3);el.textContent=nf(Math.floor(to*e));if(k<1)requestAnimationFrame(st);else liveOn=true};requestAnimationFrame(st)}}
+}
+setInterval(live,1000);
+function reveal(s){if(!s)return;s.classList.add('on');enter(s)}
+function mark(s){dots.forEach((d,i)=>d.classList.toggle('on',secs[i]===s));setScreen(s.id)}
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){reveal(e.target);if(e.intersectionRatio>=.5)mark(e.target)}}},{threshold:[.01,.5]});
+secs.forEach(s=>io.observe(s));
+function inView(){const h=innerHeight;let best=null,bv=0;secs.forEach(s=>{const r=s.getBoundingClientRect(),v=Math.min(h,r.bottom)-Math.max(0,r.top);if(v>0)reveal(s);if(v>bv){bv=v;best=s}});if(best)mark(best)}
+const fromHash=()=>{const s=location.hash&&document.getElementById(location.hash.slice(1));if(s&&secs.includes(s)){reveal(s);mark(s)}};
+inView();fromHash();requestAnimationFrame(inView);
+addEventListener('hashchange',()=>{fromHash();requestAnimationFrame(inView)});
+$('#dots').addEventListener('click',e=>{const a=e.target.closest('a');if(a){const s=document.getElementById(a.getAttribute('href').slice(1));reveal(s);mark(s)}});
+setTimeout(()=>{secs.forEach(reveal);fin=true;document.documentElement.classList.add('done');document.querySelectorAll('[data-c]').forEach(el=>el.textContent=nf(DATA[el.dataset.c]));liveOn=true;live();if(!frames)$('#fiskN').textContent=nf(DATA.fisk_telt)},1500);
+})();
+</script>
+</body>
+</html>

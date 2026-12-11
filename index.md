@@ -91,6 +91,7 @@ Phoniq AS i Bergen, org.nr. 937 389 086: et nytt selskap som utvikler teknologie
 - [English](https://phoniq.no/en/index.md)
 - [Ylda](https://phoniq.no/ylda)
 - [Om oss](https://phoniq.no/om)
+- [Bærekraft](https://phoniq.no/baerekraft)
 - [White papers](https://phoniq.no/Whitepapers/)
 - [Phoniq Insight](https://iq.phoniq.no) · [Havbrukskatalog](https://iq.phoniq.no/katalog/)
 - [Kart](https://map.phoniq.no)

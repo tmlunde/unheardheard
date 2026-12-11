@@ -91,6 +91,7 @@ Phoniq AS in Bergen, Norway, org. no. 937 389 086: a new company developing the 
 - [Norsk](https://phoniq.no/index.md)
 - [Ylda](https://phoniq.no/ylda)
 - [About](https://phoniq.no/en/about)
+- [Sustainability](https://phoniq.no/en/sustainability)
 - [White papers](https://phoniq.no/Whitepapers/)
 - [Phoniq Insight](https://iq.phoniq.no) · [Aquaculture directory](https://iq.phoniq.no/katalog/)
 - [Map](https://map.phoniq.no)

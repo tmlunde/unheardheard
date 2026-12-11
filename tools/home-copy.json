@@ -181,7 +181,8 @@
       "speciesTitle": "Hører fisken der den spiser.",
       "speciesLead": "Laksen tar fôret nede i merden, og der hører hydrofonene spisingen. Ørreten spiser i overflaten, og der fanger mikrofonene over vann opp aktiviteten. Med flere mikrofoner over og under vann i samme stasjon bygger vi ett system for begge artene. Kameraet er med som støtte, ikke som eneste kilde.",
       "speciesCodev": "Phoniq er et nytt selskap. Vi utvikler teknologien sammen med oppdretterne, på deres lokaliteter og med deres fisk, og lærer AI-en lydbildet der den skal brukes.",
-      "footAbout": "Om oss"
+      "footAbout": "Om oss",
+      "footSust": "Bærekraft"
     },
     "en": {
       "category": "Listening aquaculture",
@@ -364,7 +365,8 @@
       "speciesTitle": "Hearing the fish where they feed.",
       "speciesLead": "Salmon take their feed down in the pen, where the hydrophones hear them eat. Trout feed at the surface, where the microphones above the water pick up the activity. With several microphones above and below the water in one station, we are building one system for both species. The camera is there in support, not as the only source.",
       "speciesCodev": "Phoniq is a new company. We develop the technology together with fish farmers, at their sites and with their fish, and teach the AI the soundscape where it will be used.",
-      "footAbout": "About"
+      "footAbout": "About",
+      "footSust": "Sustainability"
     }
   },
   "condPos": [
