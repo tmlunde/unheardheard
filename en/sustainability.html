@@ -175,7 +175,7 @@ nav.dots a:focus-visible{outline:1px solid var(--sig);border-radius:50%}
   <p class="eb rv">Fish</p>
   <p class="big rv"><span id="fiskN">0</span></p>
   <p class="lbl rv d2">fish counted for lice</p>
-  <p class="sub rv d3">since 19 August 2026</p>
+  <p class="sub rv d3">since October 2026</p>
  </div>
 </section>
 
@@ -201,7 +201,7 @@ nav.dots a:focus-visible{outline:1px solid var(--sig);border-radius:50%}
 
 <script>
 (async()=>{
-const DATA={"updated": "2026-12-11T11:21:17Z", "lyttetimer": 5348, "lyttetimer_siden": "2026-07-27", "torr_ukjent_timer": 692, "lok24": 1, "merder": 4, "merder_mal": 50, "foringstimer": 277, "foringsdager": 138, "fisk_telt": 370, "fisk_telt_siden": "2026-08-19", "velferd_scoret": 0, "foringsstopp_foreslatt": 61, "fartoy_hendelser": 81, "for_spart_malt_t": 0, "eget_co2_kg": 4, "modell": {"for_per_lokalitetsar_t": 2330, "spart_pct": [1, 2], "for_spart_t": [23, 47], "co2e_spart_t": [61, 123], "kg_co2e_per_kg_for": 2.64}, "lydtyper": 8, "lydtype_navn": ["feeding", "feeding system", "jumping", "blasting", "ships", "pressure washing", "feed barge", "dolphins"]};
+const DATA={"updated": "2026-12-11T11:21:17Z", "lyttetimer": 5348, "lyttetimer_siden": "2026-07-27", "torr_ukjent_timer": 692, "lok24": 1, "merder": 4, "merder_mal": 50, "foringstimer": 277, "foringsdager": 138, "fisk_telt": 370, "fisk_telt_siden": "2026-10", "velferd_scoret": 0, "foringsstopp_foreslatt": 61, "fartoy_hendelser": 81, "for_spart_malt_t": 0, "eget_co2_kg": 4, "modell": {"for_per_lokalitetsar_t": 2330, "spart_pct": [1, 2], "for_spart_t": [23, 47], "co2e_spart_t": [61, 123], "kg_co2e_per_kg_for": 2.64}, "lydtyper": 8, "lydtype_navn": ["feeding", "feeding system", "jumping", "blasting", "ships", "pressure washing", "feed barge", "dolphins"]};
 try{const r=await fetch("/metrics.json",{cache:"no-cache"});if(r.ok)Object.assign(DATA,await r.json())}catch(e){}
 const $=s=>document.querySelector(s);
 const nf=(n,d=0)=>Number(n).toLocaleString('en-GB',{minimumFractionDigits:d,maximumFractionDigits:d});
