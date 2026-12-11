@@ -51,7 +51,7 @@ Phoniq utvikler autonom fôring for laks og ørret, sammen med oppdretterne. Lyt
 
 ### Styrer Phoniq fôringen selv?
 
-Det er målet, og det vi utvikler sammen med oppdretterne. Phoniq måler appetitten gjennom hele måltidet, og fôringen justeres automatisk når fisken nærmer seg mettpunktet.
+Det er målet, og det vi utvikler sammen med oppdretterne. Phoniq måler appetitten gjennom hele måltidet og justerer fôringen når fisken nærmer seg mettpunktet. Modellen viser hvor sikker den er, og røkteren kan alltid overstyre.
 
 ### Fungerer Phoniq for ørret?
 

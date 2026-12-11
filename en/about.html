@@ -122,11 +122,27 @@ function gtag(){dataLayer.push(arguments);}
   dd a { color: var(--accent); text-underline-offset: 3px; }
   .more { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 28px; font-size: 15px; }
   .more a { color: var(--accent); text-underline-offset: 3px; }
+  .team-img { width: 100%; height: auto; aspect-ratio: 1600 / 457; object-fit: cover; border-radius: var(--r-lg); border: 1px solid var(--line); display: block; margin: 40px 0 48px; filter: grayscale(1); }
+  @media (max-width: 700px) { .team-img { aspect-ratio: 2 / 1; } }
+  .people { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 72px; }
+  .person { border-top: 1px solid var(--line-strong); padding-top: 20px; }
+  .role { font: 500 12px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+  .person h3 { font-family: var(--serif); font-weight: 300; font-size: clamp(28px, 2.6vw, 36px); margin: 8px 0 12px; letter-spacing: -0.01em; }
+  .person ul { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  .person li { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.5; color: var(--muted); }
+  .note { margin: 40px 0 0; font-size: 16px; line-height: 1.6; color: var(--muted); max-width: 70ch; }
+  .values { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; margin-top: 48px; }
+  .values div { background: var(--surface); padding: 32px 28px; }
+  .values h3 { font-family: var(--serif); font-weight: 300; font-size: 26px; margin: 0 0 10px; }
+  .values p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); }
+  ul.promises { margin: 32px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px 40px; }
+  ul.promises li { font-size: 15px; line-height: 1.55; color: var(--text); padding-left: 18px; position: relative; }
+  ul.promises li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
   footer { border-top: 1px solid var(--line); padding: 32px 0; font-size: 13px; color: var(--faint); }
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://phoniq.no/#org", "name": "Phoniq AS", "alternateName": "Phoniq", "url": "https://phoniq.no/", "logo": "https://phoniq.no/assets/phoniq-logo.svg", "description": "Phoniq is a garage start-up from Bergen, Norway, founded in 2026. We build our own hardware and models, and have listened for over 5,000 hours at fish farms.", "taxID": "937389086", "foundingDate": "2026", "foundingLocation": {"@type": "Place", "name": "Bergen, Norway"}, "identifier": {"@type": "PropertyValue", "propertyID": "Organisasjonsnummer", "value": "937 389 086"}, "address": {"@type": "PostalAddress", "streetAddress": "Hunstadsvingen 11C", "postalCode": "5053", "addressLocality": "Bergen", "addressCountry": "NO"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "skage@phoniq.no", "availableLanguage": ["nb", "en"]}, "sameAs": ["https://app.phoniq.no", "https://map.phoniq.no", "https://iq.phoniq.no"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "@id": "https://phoniq.no/en/about#page", "url": "https://phoniq.no/en/about", "name": "About Phoniq · Listening aquaculture", "description": "Phoniq is a garage start-up from Bergen, Norway, founded in 2026. We build our own hardware and models, and have listened for over 5,000 hours at fish farms.", "inLanguage": "en", "about": {"@id": "https://phoniq.no/#org"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "@id": "https://phoniq.no/en/about#page", "url": "https://phoniq.no/en/about", "name": "About Phoniq · Listening aquaculture", "description": "Phoniq is a garage start-up from Bergen, Norway, founded in 2026. We build our own hardware and models, and have listened for over 5,000 hours at fish farms.", "inLanguage": "en", "about": {"@id": "https://phoniq.no/#org"}, "mainEntity": {"@id": "https://phoniq.no/#org"}, "mentions": [{"@type": "Person", "name": "Torleif Markussen Lunde", "jobTitle": "Co-founder · science and technology", "worksFor": {"@id": "https://phoniq.no/#org"}}, {"@type": "Person", "name": "Skage Grønneberg", "jobTitle": "Co-founder · CEO", "worksFor": {"@id": "https://phoniq.no/#org"}}]}</script>
 </head>
 <body>
 <header style="background: var(--canvas);"><div class="wrap top">
@@ -139,6 +155,13 @@ function gtag(){dataLayer.push(arguments);}
     <h1>A garage start-up listening to the fish.</h1>
     <p class="lead">Phoniq is a new company from Bergen, Norway. We build our own hardware and develop our own models, and we develop the technology together with fish farmers.</p>
   </div></section>
+  <section id="team"><div class="wrap">
+    <span class="label">The team</span>
+    <h2 style="max-width: 22ch;">One builds the models. The other builds the company around them.</h2>
+    <img class="team-img" src="/assets/img/founders.jpg" width="1600" height="457" alt="The founders Torleif Markussen Lunde and Skage Grønneberg at a fish farm" loading="lazy">
+    <div class="people"><div class="person"><span class="role">Co-founder · science and technology</span><h3>Torleif Markussen Lunde</h3><p class="body">Aquaculture engineer and researcher who has taken satellite and model data all the way to product. Researcher at the Institute of Marine Research, the University of Bergen and the Bjerknes Centre, then eight years at StormGeo, last as EVP Innovation with AI and satellite data. Has led the ocean incubator 70Blå.</p><ul><li>BSc aquaculture (HVL) · MSc hydrology · PhD climate and health (UiB)</li><li>1,000+ citations: Aquaculture, ICES JMS, IEEE, The Lancet</li><li>Builds the models, the data platform and the lice forecast</li></ul></div><div class="person"><span class="role">Co-founder · CEO</span><h3>Skage Grønneberg</h3><p class="body">Economist and natural resource manager who has built a company from the ground up. Equity Sales at Handelsbanken, head of the business department at Bellona 2021–2025, and founder of Fåvne Eiendom in 2010.</p><ul><li>MSc natural resource management (NMBU) · BBA</li><li>Financing, operations and green transition in industry</li><li>Leads Phoniq commercially and in the field</li></ul></div></div>
+    <p class="note">Both work full time at Phoniq. Since founding we have delivered sensor nodes at sea, the map at map.phoniq.no, the database at iq.phoniq.no and a lice forecast in operation.</p>
+  </div></section>
   <section><div class="wrap">
     <div class="split">
       <h2>How it started</h2>
@@ -149,6 +172,12 @@ function gtag(){dataLayer.push(arguments);}
   <section><div class="wrap split">
     <h2>Only the start</h2>
     <p class="ahead">The recordings are the start of a dataset and algorithms that make it possible to see how fish react to feeding, environment and operations, in real time. The first thing we use it for is feeding: we are developing autonomous feeding for salmon and trout, together with fish farmers.</p>
+  </div></section>
+  <section id="verdier"><div class="wrap">
+    <span class="label">How we listen</span>
+    <h2 style="max-width: 22ch;">We build instruments people should trust.</h2>
+    <div class="values"><div><h3>Listen before you act</h3><p>We take in the views of farm operators, customers and the sea before we decide. The person at the pen often knows more than the model.</p></div><div><h3>Say what is true</h3><p>An estimate is marked as an estimate. We report uncertainty, errors and negative effects as clearly as good results.</p></div><div><h3>Leave the sea better</h3><p>We listen passively and never emit sound. Every site should mean less feed waste, less noise stress and better knowledge.</p></div></div>
+    <ul class="promises"><li>Customers own their raw operational data.</li><li>Speech is filtered out on the sensor, and the camera points at the pen.</li><li>All storage and processing happens in Norway or the EEA.</li><li>The model shows how certain it is, and the farm operator can always override it.</li></ul>
   </div></section>
   <section id="kontakt"><div class="wrap split">
     <div><h2>Contact</h2><p class="body" style="margin-top: 16px;">Want to help develop this, or learn more about the technology? Get in touch.</p></div>

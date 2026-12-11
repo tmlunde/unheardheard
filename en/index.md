@@ -51,7 +51,7 @@ Phoniq is developing autonomous feeding for salmon and trout, together with fish
 
 ### Does Phoniq control feeding on its own?
 
-That is the goal, and what we are developing together with fish farmers. Phoniq measures appetite through the whole meal, and feeding is adjusted automatically as the fish approach the satiety point.
+That is the goal, and what we are developing together with fish farmers. Phoniq measures appetite through the whole meal and adjusts feeding as the fish approach the satiety point. The model shows how certain it is, and the farm operator can always override it.
 
 ### Does Phoniq work for trout?
 

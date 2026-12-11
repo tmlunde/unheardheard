@@ -142,7 +142,7 @@
         },
         {
           "q": "Styrer Phoniq fôringen selv?",
-          "a": "Det er målet, og det vi utvikler sammen med oppdretterne. Phoniq måler appetitten gjennom hele måltidet, og fôringen justeres automatisk når fisken nærmer seg mettpunktet."
+          "a": "Det er målet, og det vi utvikler sammen med oppdretterne. Phoniq måler appetitten gjennom hele måltidet og justerer fôringen når fisken nærmer seg mettpunktet. Modellen viser hvor sikker den er, og røkteren kan alltid overstyre."
         },
         {
           "q": "Fungerer Phoniq for ørret?",
@@ -325,7 +325,7 @@
         },
         {
           "q": "Does Phoniq control feeding on its own?",
-          "a": "That is the goal, and what we are developing together with fish farmers. Phoniq measures appetite through the whole meal, and feeding is adjusted automatically as the fish approach the satiety point."
+          "a": "That is the goal, and what we are developing together with fish farmers. Phoniq measures appetite through the whole meal and adjusts feeding as the fish approach the satiety point. The model shows how certain it is, and the farm operator can always override it."
         },
         {
           "q": "Does Phoniq work for trout?",

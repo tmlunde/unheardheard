@@ -11,16 +11,45 @@
     "lead": "Phoniq er et nytt selskap fra Bergen. Vi bygger maskinvaren selv og utvikler modellene selv, og vi utvikler teknologien sammen med oppdretterne.",
     "storyTitle": "Slik startet det",
     "story": [
-      {"when": "Før stiftelsen", "title": "Fjordene utenfor Bergen", "body": "De første testene gjorde vi i fjordene utenfor Bergen, før vi hadde avtaler med noen oppdretter. Vi satte ut rimelige mikrofoner under vann for å finne ut hvilke lyder som faktisk var der."},
-      {"when": "Før stiftelsen", "title": "Oslofjorden", "body": "Vi fortsatte testingen i Oslofjorden, med teknologi fra University of Oxford, til vi var sikre nok på at dette burde prøves ut sammen med en oppdretter."},
-      {"when": "Våren 2026", "title": "Phoniq AS stiftes", "body": "Selskapet ble stiftet i Bergen."},
-      {"when": "August 2026", "title": "Piloten er i gang", "body": "Få måneder senere lyttet de første stasjonene på et oppdrettsanlegg, over og under vann."},
-      {"when": "Desember 2026", "title": "Over 5 000 timer med lyd", "body": "Siden piloten startet har vi samlet og systematisert lydopptak over og under vann fra oppdrettsanlegg: over 5 000 timer, tilsvarende 600 millioner fisketimer."}
+      {
+        "when": "Før stiftelsen",
+        "title": "Fjordene utenfor Bergen",
+        "body": "De første testene gjorde vi i fjordene utenfor Bergen, før vi hadde avtaler med noen oppdretter. Vi satte ut rimelige mikrofoner under vann for å finne ut hvilke lyder som faktisk var der."
+      },
+      {
+        "when": "Før stiftelsen",
+        "title": "Oslofjorden",
+        "body": "Vi fortsatte testingen i Oslofjorden, med teknologi fra University of Oxford, til vi var sikre nok på at dette burde prøves ut sammen med en oppdretter."
+      },
+      {
+        "when": "Våren 2026",
+        "title": "Phoniq AS stiftes",
+        "body": "Selskapet ble stiftet i Bergen."
+      },
+      {
+        "when": "August 2026",
+        "title": "Piloten er i gang",
+        "body": "Få måneder senere lyttet de første stasjonene på et oppdrettsanlegg, over og under vann."
+      },
+      {
+        "when": "Desember 2026",
+        "title": "Over 5 000 timer med lyd",
+        "body": "Siden piloten startet har vi samlet og systematisert lydopptak over og under vann fra oppdrettsanlegg: over 5 000 timer, tilsvarende 600 millioner fisketimer."
+      }
     ],
     "stats": [
-      {"n": "5 000+", "t": "timer med lydopptak over og under vann"},
-      {"n": "600 mill.", "t": "fisketimer lyttet på"},
-      {"n": "2026", "t": "stiftet i Bergen, pilot i gang i august"}
+      {
+        "n": "5 000+",
+        "t": "timer med lydopptak over og under vann"
+      },
+      {
+        "n": "600 mill.",
+        "t": "fisketimer lyttet på"
+      },
+      {
+        "n": "2026",
+        "t": "stiftet i Bergen, pilot i gang i august"
+      }
     ],
     "aheadTitle": "Bare starten",
     "ahead": "Lydopptakene er starten på et datasett og algoritmer som gjør det mulig å se hvordan fisk reagerer på fôring, miljø og drift, i sanntid. Det første vi bruker det til er fôring: vi utvikler autonom fôring for laks og ørret, sammen med oppdretterne.",
@@ -30,8 +59,81 @@
     "postLabel": "Generelt",
     "orgNr": "Org.nr.",
     "more": "Les mer",
-    "links": [["Slik virker det", "/#feeding"], ["Laks og ørret", "/#species"], ["White papers", "/Whitepapers/"], ["Ylda · lusetelling", "/ylda"], ["Personvern", "/personvern"]],
-    "other": ["en", "/en/about", "EN"]
+    "links": [
+      [
+        "Slik virker det",
+        "/#feeding"
+      ],
+      [
+        "Laks og ørret",
+        "/#species"
+      ],
+      [
+        "White papers",
+        "/Whitepapers/"
+      ],
+      [
+        "Ylda · lusetelling",
+        "/ylda"
+      ],
+      [
+        "Personvern",
+        "/personvern"
+      ]
+    ],
+    "other": [
+      "en",
+      "/en/about",
+      "EN"
+    ],
+    "teamLabel": "Teamet",
+    "teamTitle": "Den ene bygger modellene. Den andre bygger selskapet rundt dem.",
+    "teamImgAlt": "Gründerne Torleif Markussen Lunde og Skage Grønneberg på et oppdrettsanlegg",
+    "team": [
+      {
+        "role": "Medgründer · fag og teknologi",
+        "name": "Torleif Markussen Lunde",
+        "body": "Havbruksingeniør og forsker som har tatt satellitt- og modelldata helt fram til produkt. Forsker ved Havforskningsinstituttet, UiB og Bjerknessenteret, deretter åtte år i StormGeo, sist som EVP Innovation med KI og satellittdata. Har ledet havinkubatoren 70Blå.",
+        "facts": [
+          "BSc havbruk (HVL) · MSc hydrologi · PhD klima og helse (UiB)",
+          "1 000+ siteringer: Aquaculture, ICES JMS, IEEE, The Lancet",
+          "Bygger modellene, dataplattformen og lusevarselet"
+        ]
+      },
+      {
+        "role": "Medgründer · daglig leder",
+        "name": "Skage Grønneberg",
+        "body": "Økonom og naturforvalter som har bygget et selskap fra grunnen. Equity Sales i Handelsbanken, leder for næringslivsavdelingen i Bellona 2021–2025, og grunnlegger av Fåvne Eiendom i 2010.",
+        "facts": [
+          "Master i naturressursforvaltning (NMBU) · BBA",
+          "Finansiering, drift og grønn omstilling i næringslivet",
+          "Leder Phoniq kommersielt og i felt"
+        ]
+      }
+    ],
+    "teamNote": "Begge jobber 100 % i Phoniq. Siden stiftelsen har vi levert sensornoder i sjø, kartet map.phoniq.no, databasen iq.phoniq.no og et lusevarsel i drift.",
+    "valuesLabel": "Slik lytter vi",
+    "valuesTitle": "Vi bygger instrumenter folk skal stole på.",
+    "values": [
+      {
+        "t": "Lytt før du handler",
+        "b": "Vi tar inn røkternes, kundenes og havets perspektiv før vi bestemmer. Den som står på merdkanten vet ofte mer enn modellen."
+      },
+      {
+        "t": "Si det som er sant",
+        "b": "Et estimat merkes som estimat. Vi rapporterer usikkerhet, feil og negative effekter like tydelig som gode resultater."
+      },
+      {
+        "t": "Etterlat havet bedre",
+        "b": "Vi lytter passivt og sender aldri ut lyd. Hver lokalitet skal gi mindre fôrspill, mindre støystress og bedre kunnskap."
+      }
+    ],
+    "promises": [
+      "Kunden eier sine rå driftsdata.",
+      "Tale filtreres bort på sensoren, og kameraet rettes mot merden.",
+      "All lagring og prosessering skjer i Norge eller EØS.",
+      "Modellen viser hvor sikker den er, og røkteren kan alltid overstyre."
+    ]
   },
   "en": {
     "path": "/en/about",
@@ -45,16 +147,45 @@
     "lead": "Phoniq is a new company from Bergen, Norway. We build our own hardware and develop our own models, and we develop the technology together with fish farmers.",
     "storyTitle": "How it started",
     "story": [
-      {"when": "Before founding", "title": "The fjords outside Bergen", "body": "We ran the first tests in the fjords outside Bergen, before we had agreements with any fish farmer. We put low-cost microphones under water to find out which sounds were actually there."},
-      {"when": "Before founding", "title": "The Oslofjord", "body": "We continued testing in the Oslofjord, with technology from the University of Oxford, until we were confident enough that this should be tried together with a fish farmer."},
-      {"when": "Spring 2026", "title": "Phoniq AS is founded", "body": "The company was founded in Bergen."},
-      {"when": "August 2026", "title": "The pilot is running", "body": "A few months later the first stations were listening at a fish farm, above and below the water."},
-      {"when": "December 2026", "title": "Over 5,000 hours of sound", "body": "Since the pilot started we have collected and systematised sound recordings above and below the water from fish farms: over 5,000 hours, equal to 600 million fish-hours."}
+      {
+        "when": "Before founding",
+        "title": "The fjords outside Bergen",
+        "body": "We ran the first tests in the fjords outside Bergen, before we had agreements with any fish farmer. We put low-cost microphones under water to find out which sounds were actually there."
+      },
+      {
+        "when": "Before founding",
+        "title": "The Oslofjord",
+        "body": "We continued testing in the Oslofjord, with technology from the University of Oxford, until we were confident enough that this should be tried together with a fish farmer."
+      },
+      {
+        "when": "Spring 2026",
+        "title": "Phoniq AS is founded",
+        "body": "The company was founded in Bergen."
+      },
+      {
+        "when": "August 2026",
+        "title": "The pilot is running",
+        "body": "A few months later the first stations were listening at a fish farm, above and below the water."
+      },
+      {
+        "when": "December 2026",
+        "title": "Over 5,000 hours of sound",
+        "body": "Since the pilot started we have collected and systematised sound recordings above and below the water from fish farms: over 5,000 hours, equal to 600 million fish-hours."
+      }
     ],
     "stats": [
-      {"n": "5,000+", "t": "hours of recordings above and below water"},
-      {"n": "600 million", "t": "fish-hours listened to"},
-      {"n": "2026", "t": "founded in Bergen, pilot running in August"}
+      {
+        "n": "5,000+",
+        "t": "hours of recordings above and below water"
+      },
+      {
+        "n": "600 million",
+        "t": "fish-hours listened to"
+      },
+      {
+        "n": "2026",
+        "t": "founded in Bergen, pilot running in August"
+      }
     ],
     "aheadTitle": "Only the start",
     "ahead": "The recordings are the start of a dataset and algorithms that make it possible to see how fish react to feeding, environment and operations, in real time. The first thing we use it for is feeding: we are developing autonomous feeding for salmon and trout, together with fish farmers.",
@@ -64,7 +195,80 @@
     "postLabel": "General",
     "orgNr": "Org. no.",
     "more": "Read more",
-    "links": [["How it works", "/en/#feeding"], ["Salmon and trout", "/en/#species"], ["White papers", "/Whitepapers/"], ["Ylda · lice counting (Norwegian)", "/ylda"], ["Privacy (Norwegian)", "/personvern"]],
-    "other": ["nb", "/om", "NO"]
+    "links": [
+      [
+        "How it works",
+        "/en/#feeding"
+      ],
+      [
+        "Salmon and trout",
+        "/en/#species"
+      ],
+      [
+        "White papers",
+        "/Whitepapers/"
+      ],
+      [
+        "Ylda · lice counting (Norwegian)",
+        "/ylda"
+      ],
+      [
+        "Privacy (Norwegian)",
+        "/personvern"
+      ]
+    ],
+    "other": [
+      "nb",
+      "/om",
+      "NO"
+    ],
+    "teamLabel": "The team",
+    "teamTitle": "One builds the models. The other builds the company around them.",
+    "teamImgAlt": "The founders Torleif Markussen Lunde and Skage Grønneberg at a fish farm",
+    "team": [
+      {
+        "role": "Co-founder · science and technology",
+        "name": "Torleif Markussen Lunde",
+        "body": "Aquaculture engineer and researcher who has taken satellite and model data all the way to product. Researcher at the Institute of Marine Research, the University of Bergen and the Bjerknes Centre, then eight years at StormGeo, last as EVP Innovation with AI and satellite data. Has led the ocean incubator 70Blå.",
+        "facts": [
+          "BSc aquaculture (HVL) · MSc hydrology · PhD climate and health (UiB)",
+          "1,000+ citations: Aquaculture, ICES JMS, IEEE, The Lancet",
+          "Builds the models, the data platform and the lice forecast"
+        ]
+      },
+      {
+        "role": "Co-founder · CEO",
+        "name": "Skage Grønneberg",
+        "body": "Economist and natural resource manager who has built a company from the ground up. Equity Sales at Handelsbanken, head of the business department at Bellona 2021–2025, and founder of Fåvne Eiendom in 2010.",
+        "facts": [
+          "MSc natural resource management (NMBU) · BBA",
+          "Financing, operations and green transition in industry",
+          "Leads Phoniq commercially and in the field"
+        ]
+      }
+    ],
+    "teamNote": "Both work full time at Phoniq. Since founding we have delivered sensor nodes at sea, the map at map.phoniq.no, the database at iq.phoniq.no and a lice forecast in operation.",
+    "valuesLabel": "How we listen",
+    "valuesTitle": "We build instruments people should trust.",
+    "values": [
+      {
+        "t": "Listen before you act",
+        "b": "We take in the views of farm operators, customers and the sea before we decide. The person at the pen often knows more than the model."
+      },
+      {
+        "t": "Say what is true",
+        "b": "An estimate is marked as an estimate. We report uncertainty, errors and negative effects as clearly as good results."
+      },
+      {
+        "t": "Leave the sea better",
+        "b": "We listen passively and never emit sound. Every site should mean less feed waste, less noise stress and better knowledge."
+      }
+    ],
+    "promises": [
+      "Customers own their raw operational data.",
+      "Speech is filtered out on the sensor, and the camera points at the pen.",
+      "All storage and processing happens in Norway or the EEA.",
+      "The model shows how certain it is, and the farm operator can always override it."
+    ]
   }
 }

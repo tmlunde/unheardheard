@@ -3,7 +3,7 @@
 > Phoniq AS (Bergen, Norway; org. no. 937 389 086) is a new company developing autonomous feeding for salmon and trout, together with fish farmers. Listening stations in each pen, with several microphones above and below the water and a camera in support, hear when the fish feed and when they are full. Salmon feed below the surface, where hydrophones hear them; trout feed at the surface, where microphones above the water hear them. Phoniq also makes Ylda, a lice-counting app, and runs Phoniq Insight, an open reference database of Norwegian aquaculture.
 
 ## Products
-- [Autonomous feeding](https://phoniq.no/en/): one station per pen with hydrophones, microphones above the water, camera and edge AI, for salmon and trout. Feeding fish make sound; as appetite fades the soundscape changes, and Phoniq adjusts feeding to what the fish need. Sound decides when the fish are full; the camera confirms when visibility allows. Works in darkness, against the light and in murky water, where cameras fail. Developed together with fish farmers at their sites.
+- [Autonomous feeding](https://phoniq.no/en/): one station per pen with hydrophones, microphones above the water, camera and edge AI, for salmon and trout. Feeding fish make sound; as appetite fades the soundscape changes, and Phoniq adjusts feeding to what the fish need. Sound decides when the fish are full; the camera confirms when visibility allows. Works in darkness, against the light and in murky water, where cameras fail. Developed together with fish farmers at their sites. The model shows how certain it is, and the farm operator can always override it.
 - [Ylda](https://phoniq.no/ylda): count sea lice on paper, take a photo, and Ylda records the count, with lice alerts and the original sheet archived (Norwegian).
 - [Phoniq Insight](https://iq.phoniq.no/llms.txt): every Norwegian sea site, aquaculture company, hatchery, slaughterhouse and the vessels that visit them, with JSON per entity and bulk downloads.
 
@@ -16,6 +16,7 @@
 - [Ecosystem Health and Aquaculture Performance](https://phoniq.no/Whitepapers/whitepaper.html)
 
 ## Company
+- Founders: Torleif Markussen Lunde (co-founder, science and technology; PhD, ex-EVP Innovation at StormGeo) and Skage Grønneberg (co-founder and CEO; ex-Bellona, Handelsbanken). Both full time.
 - [About Phoniq](https://phoniq.no/en/about) · [Om Phoniq](https://phoniq.no/om): garage start-up from Bergen, founded spring 2026. Builds its own hardware and models. First tests in the fjords outside Bergen with low-cost underwater microphones, then in the Oslofjord with technology from the University of Oxford; pilot at a fish farm from August 2026. Over 5,000 hours of recordings above and below water by December 2026, equal to 600 million fish-hours.
 - [Home (Norwegian)](https://phoniq.no/) · [Home (English)](https://phoniq.no/en/)
 - Home page as Markdown, with FAQ: [Norwegian](https://phoniq.no/index.md) · [English](https://phoniq.no/en/index.md)

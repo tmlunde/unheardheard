@@ -122,11 +122,27 @@ function gtag(){dataLayer.push(arguments);}
   dd a { color: var(--accent); text-underline-offset: 3px; }
   .more { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 28px; font-size: 15px; }
   .more a { color: var(--accent); text-underline-offset: 3px; }
+  .team-img { width: 100%; height: auto; aspect-ratio: 1600 / 457; object-fit: cover; border-radius: var(--r-lg); border: 1px solid var(--line); display: block; margin: 40px 0 48px; filter: grayscale(1); }
+  @media (max-width: 700px) { .team-img { aspect-ratio: 2 / 1; } }
+  .people { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 72px; }
+  .person { border-top: 1px solid var(--line-strong); padding-top: 20px; }
+  .role { font: 500 12px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+  .person h3 { font-family: var(--serif); font-weight: 300; font-size: clamp(28px, 2.6vw, 36px); margin: 8px 0 12px; letter-spacing: -0.01em; }
+  .person ul { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  .person li { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.5; color: var(--muted); }
+  .note { margin: 40px 0 0; font-size: 16px; line-height: 1.6; color: var(--muted); max-width: 70ch; }
+  .values { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; margin-top: 48px; }
+  .values div { background: var(--surface); padding: 32px 28px; }
+  .values h3 { font-family: var(--serif); font-weight: 300; font-size: 26px; margin: 0 0 10px; }
+  .values p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); }
+  ul.promises { margin: 32px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px 40px; }
+  ul.promises li { font-size: 15px; line-height: 1.55; color: var(--text); padding-left: 18px; position: relative; }
+  ul.promises li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
   footer { border-top: 1px solid var(--line); padding: 32px 0; font-size: 13px; color: var(--faint); }
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://phoniq.no/#org", "name": "Phoniq AS", "alternateName": "Phoniq", "url": "https://phoniq.no/", "logo": "https://phoniq.no/assets/phoniq-logo.svg", "description": "Phoniq er en garasjeoppstart fra Bergen, stiftet i 2026. Vi bygger maskinvaren og modellene selv, og har lyttet over 5 000 timer på oppdrettsanlegg.", "taxID": "937389086", "foundingDate": "2026", "foundingLocation": {"@type": "Place", "name": "Bergen, Norway"}, "identifier": {"@type": "PropertyValue", "propertyID": "Organisasjonsnummer", "value": "937 389 086"}, "address": {"@type": "PostalAddress", "streetAddress": "Hunstadsvingen 11C", "postalCode": "5053", "addressLocality": "Bergen", "addressCountry": "NO"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "skage@phoniq.no", "availableLanguage": ["nb", "en"]}, "sameAs": ["https://app.phoniq.no", "https://map.phoniq.no", "https://iq.phoniq.no"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "@id": "https://phoniq.no/om#page", "url": "https://phoniq.no/om", "name": "Om Phoniq · Lyttende havbruk", "description": "Phoniq er en garasjeoppstart fra Bergen, stiftet i 2026. Vi bygger maskinvaren og modellene selv, og har lyttet over 5 000 timer på oppdrettsanlegg.", "inLanguage": "nb", "about": {"@id": "https://phoniq.no/#org"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "@id": "https://phoniq.no/om#page", "url": "https://phoniq.no/om", "name": "Om Phoniq · Lyttende havbruk", "description": "Phoniq er en garasjeoppstart fra Bergen, stiftet i 2026. Vi bygger maskinvaren og modellene selv, og har lyttet over 5 000 timer på oppdrettsanlegg.", "inLanguage": "nb", "about": {"@id": "https://phoniq.no/#org"}, "mainEntity": {"@id": "https://phoniq.no/#org"}, "mentions": [{"@type": "Person", "name": "Torleif Markussen Lunde", "jobTitle": "Medgründer · fag og teknologi", "worksFor": {"@id": "https://phoniq.no/#org"}}, {"@type": "Person", "name": "Skage Grønneberg", "jobTitle": "Medgründer · daglig leder", "worksFor": {"@id": "https://phoniq.no/#org"}}]}</script>
 </head>
 <body>
 <header style="background: var(--canvas);"><div class="wrap top">
@@ -139,6 +155,13 @@ function gtag(){dataLayer.push(arguments);}
     <h1>En garasjeoppstart som lytter til fisken.</h1>
     <p class="lead">Phoniq er et nytt selskap fra Bergen. Vi bygger maskinvaren selv og utvikler modellene selv, og vi utvikler teknologien sammen med oppdretterne.</p>
   </div></section>
+  <section id="team"><div class="wrap">
+    <span class="label">Teamet</span>
+    <h2 style="max-width: 22ch;">Den ene bygger modellene. Den andre bygger selskapet rundt dem.</h2>
+    <img class="team-img" src="/assets/img/founders.jpg" width="1600" height="457" alt="Gründerne Torleif Markussen Lunde og Skage Grønneberg på et oppdrettsanlegg" loading="lazy">
+    <div class="people"><div class="person"><span class="role">Medgründer · fag og teknologi</span><h3>Torleif Markussen Lunde</h3><p class="body">Havbruksingeniør og forsker som har tatt satellitt- og modelldata helt fram til produkt. Forsker ved Havforskningsinstituttet, UiB og Bjerknessenteret, deretter åtte år i StormGeo, sist som EVP Innovation med KI og satellittdata. Har ledet havinkubatoren 70Blå.</p><ul><li>BSc havbruk (HVL) · MSc hydrologi · PhD klima og helse (UiB)</li><li>1 000+ siteringer: Aquaculture, ICES JMS, IEEE, The Lancet</li><li>Bygger modellene, dataplattformen og lusevarselet</li></ul></div><div class="person"><span class="role">Medgründer · daglig leder</span><h3>Skage Grønneberg</h3><p class="body">Økonom og naturforvalter som har bygget et selskap fra grunnen. Equity Sales i Handelsbanken, leder for næringslivsavdelingen i Bellona 2021–2025, og grunnlegger av Fåvne Eiendom i 2010.</p><ul><li>Master i naturressursforvaltning (NMBU) · BBA</li><li>Finansiering, drift og grønn omstilling i næringslivet</li><li>Leder Phoniq kommersielt og i felt</li></ul></div></div>
+    <p class="note">Begge jobber 100 % i Phoniq. Siden stiftelsen har vi levert sensornoder i sjø, kartet map.phoniq.no, databasen iq.phoniq.no og et lusevarsel i drift.</p>
+  </div></section>
   <section><div class="wrap">
     <div class="split">
       <h2>Slik startet det</h2>
@@ -149,6 +172,12 @@ function gtag(){dataLayer.push(arguments);}
   <section><div class="wrap split">
     <h2>Bare starten</h2>
     <p class="ahead">Lydopptakene er starten på et datasett og algoritmer som gjør det mulig å se hvordan fisk reagerer på fôring, miljø og drift, i sanntid. Det første vi bruker det til er fôring: vi utvikler autonom fôring for laks og ørret, sammen med oppdretterne.</p>
+  </div></section>
+  <section id="verdier"><div class="wrap">
+    <span class="label">Slik lytter vi</span>
+    <h2 style="max-width: 22ch;">Vi bygger instrumenter folk skal stole på.</h2>
+    <div class="values"><div><h3>Lytt før du handler</h3><p>Vi tar inn røkternes, kundenes og havets perspektiv før vi bestemmer. Den som står på merdkanten vet ofte mer enn modellen.</p></div><div><h3>Si det som er sant</h3><p>Et estimat merkes som estimat. Vi rapporterer usikkerhet, feil og negative effekter like tydelig som gode resultater.</p></div><div><h3>Etterlat havet bedre</h3><p>Vi lytter passivt og sender aldri ut lyd. Hver lokalitet skal gi mindre fôrspill, mindre støystress og bedre kunnskap.</p></div></div>
+    <ul class="promises"><li>Kunden eier sine rå driftsdata.</li><li>Tale filtreres bort på sensoren, og kameraet rettes mot merden.</li><li>All lagring og prosessering skjer i Norge eller EØS.</li><li>Modellen viser hvor sikker den er, og røkteren kan alltid overstyre.</li></ul>
   </div></section>
   <section id="kontakt"><div class="wrap split">
     <div><h2>Kontakt</h2><p class="body" style="margin-top: 16px;">Vil dere være med og utvikle dette, eller lære mer om teknologien? Ta kontakt.</p></div>

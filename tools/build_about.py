@@ -48,6 +48,22 @@ STYLE = '''
   dd a { color: var(--accent); text-underline-offset: 3px; }
   .more { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 28px; font-size: 15px; }
   .more a { color: var(--accent); text-underline-offset: 3px; }
+  .team-img { width: 100%; height: auto; aspect-ratio: 1600 / 457; object-fit: cover; border-radius: var(--r-lg); border: 1px solid var(--line); display: block; margin: 40px 0 48px; filter: grayscale(1); }
+  @media (max-width: 700px) { .team-img { aspect-ratio: 2 / 1; } }
+  .people { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 72px; }
+  .person { border-top: 1px solid var(--line-strong); padding-top: 20px; }
+  .role { font: 500 12px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+  .person h3 { font-family: var(--serif); font-weight: 300; font-size: clamp(28px, 2.6vw, 36px); margin: 8px 0 12px; letter-spacing: -0.01em; }
+  .person ul { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  .person li { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.5; color: var(--muted); }
+  .note { margin: 40px 0 0; font-size: 16px; line-height: 1.6; color: var(--muted); max-width: 70ch; }
+  .values { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; margin-top: 48px; }
+  .values div { background: var(--surface); padding: 32px 28px; }
+  .values h3 { font-family: var(--serif); font-weight: 300; font-size: 26px; margin: 0 0 10px; }
+  .values p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); }
+  ul.promises { margin: 32px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px 40px; }
+  ul.promises li { font-size: 15px; line-height: 1.55; color: var(--text); padding-left: 18px; position: relative; }
+  ul.promises li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
   footer { border-top: 1px solid var(--line); padding: 32px 0; font-size: 13px; color: var(--faint); }
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 '''
@@ -59,6 +75,14 @@ def page(lang):
     nb, en = SITE + COPY['nb']['path'], SITE + COPY['en']['path']
     about = {'@context': 'https://schema.org', '@type': 'AboutPage', '@id': url + '#page', 'url': url,
              'name': c['title'], 'description': c['desc'], 'inLanguage': lang, 'about': {'@id': SITE + '/#org'}}
+    people = [{'@type': 'Person', 'name': m['name'], 'jobTitle': m['role'], 'worksFor': {'@id': SITE + '/#org'}}
+              for m in c['team']]
+    about['mainEntity'] = {'@id': SITE + '/#org'}
+    about['mentions'] = people
+    team = ''.join('<div class="person"><span class="role">%s</span><h3>%s</h3><p class="body">%s</p><ul>%s</ul></div>' % (
+        e(m['role']), e(m['name']), e(m['body']), ''.join('<li>%s</li>' % e(f) for f in m['facts'])) for m in c['team'])
+    values = ''.join('<div><h3>%s</h3><p>%s</p></div>' % (e(v['t']), e(v['b'])) for v in c['values'])
+    promises = ''.join('<li>%s</li>' % e(x) for x in c['promises'])
     story = ''.join('<li><span class="when">%s</span><h3>%s</h3><p>%s</p></li>' % (e(s['when']), e(s['title']), e(s['body']))
                     for s in c['story'])
     stats = ''.join('<div><b>%s</b><span>%s</span></div>' % (e(s['n']), e(s['t'])) for s in c['stats'])
@@ -99,6 +123,13 @@ def page(lang):
     <h1>%(h1)s</h1>
     <p class="lead">%(lead)s</p>
   </div></section>
+  <section id="team"><div class="wrap">
+    <span class="label">%(teamLabel)s</span>
+    <h2 style="max-width: 22ch;">%(teamTitle)s</h2>
+    <img class="team-img" src="/assets/img/founders.jpg" width="1600" height="457" alt="%(teamImgAlt)s" loading="lazy">
+    <div class="people">%(team)s</div>
+    <p class="note">%(teamNote)s</p>
+  </div></section>
   <section><div class="wrap">
     <div class="split">
       <h2>%(storyTitle)s</h2>
@@ -109,6 +140,12 @@ def page(lang):
   <section><div class="wrap split">
     <h2>%(aheadTitle)s</h2>
     <p class="ahead">%(ahead)s</p>
+  </div></section>
+  <section id="verdier"><div class="wrap">
+    <span class="label">%(valuesLabel)s</span>
+    <h2 style="max-width: 22ch;">%(valuesTitle)s</h2>
+    <div class="values">%(values)s</div>
+    <ul class="promises">%(promises)s</ul>
   </div></section>
   <section id="kontakt"><div class="wrap split">
     <div><h2>%(contactTitle)s</h2><p class="body" style="margin-top: 16px;">%(contactLead)s</p></div>
@@ -132,7 +169,9 @@ def page(lang):
            contactTitle=e(c['contactTitle']), contactLead=e(c['contactLead']),
            salesLabel=e(c['salesLabel']), postLabel=e(c['postLabel']), homeLabel=e(c['homeLabel']),
            otherLang=c['other'][0], otherHref=c['other'][1], otherLabel=c['other'][2],
-           story=story, stats=stats, links=links,
+           story=story, stats=stats, links=links, team=team, values=values, promises=promises,
+           teamLabel=e(c['teamLabel']), teamTitle=e(c['teamTitle']), teamImgAlt=e(c['teamImgAlt']),
+           teamNote=e(c['teamNote']), valuesLabel=e(c['valuesLabel']), valuesTitle=e(c['valuesTitle']),
            org=json.dumps(organization(c['desc']), ensure_ascii=False),
            about=json.dumps(about, ensure_ascii=False))
 
