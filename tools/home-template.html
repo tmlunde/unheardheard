@@ -10,6 +10,7 @@
       </div>
     </div>
   </sc-if>
+  <main>
   <section data-screen-label="Hero" style="position: relative; min-height: 100vh; display: flex; flex-direction: column; overflow: hidden; background: var(--canvas);">
     <sc-if value="{{ hasVimeo }}" hint-placeholder-val="{{ false }}">
       <iframe src="{{ vimeoSrc }}" allow="autoplay; fullscreen" frameborder="0" title="Background video" style="position: absolute; top: 50%; left: 50%; width: 100vw; height: 56.25vw; min-height: 100%; min-width: 177.78vh; transform: translate(-50%, -50%) scale(1.08); filter: {{ videoFilter }}; transition: {{ videoTransition }}; border: 0; pointer-events: none;"></iframe>
@@ -165,10 +166,28 @@
     </div>
   </section>
 
+  <section id="faq" data-screen-label="FAQ" style="background: var(--bg); padding: 120px var(--pad); border-top: 1px solid var(--line);">
+    <div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px 72px; align-items: start;">
+      <div style="display: flex; flex-direction: column; gap: 16px;">
+        <span class="label" style="color: var(--accent);">{{ t.faqLabel }}</span>
+        <h2 style="margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.08; letter-spacing: -0.015em; text-wrap: balance;">{{ t.faqTitle }}</h2>
+      </div>
+      <div style="display: flex; flex-direction: column; border-top: 1px solid var(--line-strong);">
+        <sc-for list="{{ t.faq }}" as="q" hint-placeholder-count="7">
+          <div style="display: flex; flex-direction: column; gap: 8px; padding: 22px 0; border-bottom: 1px solid var(--line);">
+            <h3 style="margin: 0; font-size: 17px; font-weight: 500; line-height: 1.4; color: var(--text);">{{ q.q }}</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 60ch; text-wrap: pretty;">{{ q.aHtml }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+  </main>
+
   <footer style="background: var(--bg); border-top: 1px solid var(--line); padding: 32px var(--pad);">
     <div style="max-width: 1280px; margin: 0 auto; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--faint);">
       <span>Phoniq AS</span>
-      <span style="display: flex; gap: 20px; flex-wrap: wrap;"><a href="/ylda" style="color: var(--faint);">{{ t.footLice }}</a><a href="/Whitepapers/" style="color: var(--faint);">{{ t.footPapers }}</a><a href="https://iq.phoniq.no/katalog/" style="color: var(--faint);">{{ t.footCatalog }}</a><a href="/personvern" style="color: var(--faint);">{{ t.footPrivacy }}</a></span>
+      <span style="display: flex; gap: 20px; flex-wrap: wrap;"><a href="/ylda" style="color: var(--faint);">{{ t.footLice }}</a><a href="/Whitepapers/" style="color: var(--faint);">{{ t.footPapers }}</a><a href="https://iq.phoniq.no/katalog/" style="color: var(--faint);">{{ t.footCatalog }}</a><a href="/personvern" style="color: var(--faint);">{{ t.footPrivacy }}</a><a href="mailto:skage@phoniq.no" style="color: var(--faint);">{{ t.footContact }}</a></span>
       <span>{{ t.orgNr }} 937 389 086</span>
     </div>
   </footer>

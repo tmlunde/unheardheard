@@ -21,10 +21,14 @@ COND_IMG = ['cond-feeding', 'cond-morke', 'cond-motlys', 'cond-grumset', 'cond-s
 LANGS = {
     'nb': {'path': '/', 'out': 'index.html', 'title': 'Phoniq · Lyttende havbruk',
            'desc': 'Phoniq lytter til fisken i merden og gjør lyden om til beslutninger om fôring. Nytt: Ylda, lusetelling fra papir til ferdig ført.',
-           'og_locale': 'nb_NO'},
+           'og_locale': 'nb_NO', 'product': 'Phoniq lyttestasjon', 'category': 'Akustisk overvåking for havbruk',
+           'md': {'more': 'Mer', 'film': 'Film', 'links': 'Lenker', 'home': 'Forsiden (HTML)',
+                  'other': ('English', '/en/index.md')}},
     'en': {'path': '/en/', 'out': 'en/index.html', 'title': 'Phoniq · Listening aquaculture',
            'desc': 'Phoniq listens to the fish in the pen and turns the sound into feeding decisions. New: Ylda, lice counting from paper to fully recorded.',
-           'og_locale': 'en_GB'},
+           'og_locale': 'en_GB', 'product': 'Phoniq listening station', 'category': 'Acoustic monitoring for aquaculture',
+           'md': {'more': 'More', 'film': 'Film', 'links': 'Links', 'home': 'Home page (HTML)',
+                  'other': ('Norsk', '/index.md')}},
 }
 
 
@@ -58,6 +62,7 @@ def prepare(tpl):
     tpl = once(tpl, '{{ wordEl }}', '<span data-pq="word" style="font-style: italic; display: inline-block;">{{ wordHtml }}</span>')
     # Conditions: hooks for the scroll-spy.
     tpl = once(tpl, 'sc-camel-on-click="{{ c.go }}" ', '')
+    tpl = once(tpl, '{{ q.aHtml }}', '{{ q.html }}')
     tpl = once(tpl, '<div role="img"', '<div data-pq="cimg" role="img"')
     tpl = once(tpl, '{{ pingEl }}', '{{ pingHtml }}')
     tpl = once(tpl, '<span>{{ curN }}</span>', '<span data-pq="curN">{{ curN }}</span>')
@@ -101,6 +106,35 @@ def render(tpl, ctx):
     return fill(tpl, ctx)
 
 
+LINK = re.compile(r'\[([^\]]+)\]\(([^)\s]+)\)')
+
+
+def link_html(text):
+    """FAQ answers carry [text](href) links; render them as <a>."""
+    out, pos = [], 0
+    for m in LINK.finditer(text):
+        out.append(html.escape(text[pos:m.start()]))
+        out.append('<a href="%s" style="color: var(--accent); text-decoration: underline; text-underline-offset: 3px;">%s</a>' % (html.escape(m.group(2), quote=True),
+                                                                         html.escape(m.group(1))))
+        pos = m.end()
+    out.append(html.escape(text[pos:]))
+    return Raw(''.join(out))
+
+
+def link_text(text):
+    """Plain text: link text, or the address itself for mailto links."""
+    return LINK.sub(lambda m: m.group(2)[7:] if m.group(2).startswith('mailto:') else m.group(1), text)
+
+
+def part_name(part):
+    """'EDGE AI' -> 'edge AI', 'HYDROPHONE' -> 'hydrophone'."""
+    return part.lower().replace(' ai', ' AI')
+
+
+def link_abs(text):
+    return LINK.sub(lambda m: '[%s](%s)' % (m.group(1), SITE + m.group(2) if m.group(2).startswith('/') else m.group(2)), text)
+
+
 def word_html(word):
     span = ('<span style="display: inline-block; white-space: pre; transform: translate3d(0, 0.0000em, 0); '
             'opacity: 1; filter: none;">%s</span>')
@@ -126,7 +160,7 @@ def context(lang):
                           bc='var(--muted)' if a else 'var(--faint)', nc='var(--accent)' if a else 'var(--faint)'))
     vimeo = 'https://player.vimeo.com/video/1237757811?background=1&autoplay=1&loop=1&muted=1&dnt=1'
     return {
-        't': t, 'wordHtml': word_html(t['words'][0]), 'pingHtml': PING,
+        't': dict(t, faq=[dict(q, html=link_html(q['a'])) for q in t['faq']]), 'wordHtml': word_html(t['words'][0]), 'pingHtml': PING,
         'fh': visible, 'fg': {'s': 1},
         'steps': [dict(s, d=250 + i * 550, **visible) for i, s in enumerate(t['steps'])],
         'fCircle': True, 'fHatch': False, 'fWave': False, 'fPanel': False,
@@ -155,6 +189,20 @@ def head(lang):
     }
     site = {'@context': 'https://schema.org', '@type': 'WebSite', 'url': url, 'name': 'Phoniq',
             'inLanguage': lang, 'publisher': {'@id': SITE + '/#org'}}
+    products = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'Product', '@id': SITE + '/#listening-station', 'name': L['product'],
+         'description': '%s %s' % (t['feedLead'], t['prodLead']), 'url': url + '#product',
+         'category': L['category'], 'brand': {'@id': SITE + '/#org'}, 'manufacturer': {'@id': SITE + '/#org'},
+         'additionalProperty': [{'@type': 'PropertyValue', 'name': part_name(p['part'])[0].upper() + part_name(p['part'])[1:], 'value': p['title']}
+                                for p in t['parts']]},
+        {'@type': 'SoftwareApplication', '@id': SITE + '/ylda#app', 'name': 'Ylda', 'url': SITE + '/ylda',
+         'description': link_text(t['faq'][5]['a']).rsplit('. ', 1)[0] + '.',
+         'applicationCategory': 'BusinessApplication', 'operatingSystem': 'iOS, Android',
+         'publisher': {'@id': SITE + '/#org'}},
+    ]}
+    faq = {'@context': 'https://schema.org', '@type': 'FAQPage', '@id': url + '#faq', 'inLanguage': lang,
+           'mainEntity': [{'@type': 'Question', 'name': q['q'],
+                           'acceptedAnswer': {'@type': 'Answer', 'text': link_text(q['a'])}} for q in t['faq']]}
     e = lambda s: html.escape(s, quote=True)
     fonts = ['spectral-300-latin.woff2', 'spectral-300-italic-latin.woff2', 'plus-jakarta-sans-400-latin.woff2']
     return '\n'.join([
@@ -169,6 +217,7 @@ def head(lang):
         '<link rel="alternate" hreflang="nb" href="%s/">' % SITE,
         '<link rel="alternate" hreflang="en" href="%s/en/">' % SITE,
         '<link rel="alternate" hreflang="x-default" href="%s/">' % SITE,
+        '<link rel="alternate" type="text/markdown" href="%s">' % (url + 'index.md'),
         '<meta property="og:type" content="website">',
         '<meta property="og:site_name" content="Phoniq">',
         '<meta property="og:locale" content="%s">' % L['og_locale'],
@@ -186,8 +235,41 @@ def head(lang):
         '<script src="/assets/js/home.js" defer></script>',
         '<script type="application/ld+json">%s</script>' % json.dumps(org, ensure_ascii=False),
         '<script type="application/ld+json">%s</script>' % json.dumps(site, ensure_ascii=False),
+        '<script type="application/ld+json">%s</script>' % json.dumps(products, ensure_ascii=False),
+        '<script type="application/ld+json">%s</script>' % json.dumps(faq, ensure_ascii=False),
         '</head>',
     ])
+
+
+def markdown(lang):
+    """The same page as Markdown, for agents: /index.md and /en/index.md."""
+    L, t = LANGS[lang], DATA['copy'][lang]
+    m = L['md']
+    out = ['# Phoniq: %s %s %s' % (t['pre1'], t['pre2'], t['words'][0]) + ' ' + t['post'], '',
+           '> %s' % L['desc'], '', t['lead'], '',
+           '## %s' % t['feedTitle'], '', t['feedLead'], '']
+    out += ['%s. **%s: %s.** %s' % (int(s['n']), s['verb'], s['title'], s['body']) for s in t['steps']] + ['']
+    out += ['## %s' % t['condTitle'], '', t['condLead'], '']
+    out += ['- **%s:** %s' % (c['big'], c['body']) for c in t['conds']] + ['']
+    out += ['## %s' % t['filmTitle'], '', '%s https://vimeo.com/%s' % (t['filmLead'], t['filmL']), '']
+    out += ['## %s' % t['prodTitle'], '', t['prodLead'], '']
+    out += ['- **%s (%s):** %s' % (p['title'], part_name(p['part']), p['body']) for p in t['parts']] + ['']
+    out += ['## %s' % t['faqLabel'], '']
+    for q in t['faq']:
+        out += ['### %s' % q['q'], '', link_abs(q['a']), '']
+    out += ['## %s' % m['links'], '',
+            '- [%s](%s%s)' % (m['home'], SITE, L['path']),
+            '- [%s](%s%s)' % (m['other'][0], SITE, m['other'][1]),
+            '- [Ylda](%s/ylda)' % SITE,
+            '- [White papers](%s/Whitepapers/)' % SITE,
+            '- [Phoniq Insight](https://iq.phoniq.no) · [%s](https://iq.phoniq.no/katalog/)' % t['footCatalog'],
+            '- [%s](https://map.phoniq.no)' % t['navMap'],
+            '- [%s](%s/personvern)' % (t['footPrivacy'], SITE),
+            '- %s: [skage@phoniq.no](mailto:skage@phoniq.no)' % t['footContact'],
+            '', 'Phoniq AS · %s 937 389 086' % t['orgNr'], '']
+    path = os.path.join(ROOT, os.path.dirname(L['out']), 'index.md')
+    open(path, 'w', encoding='utf-8').write('\n'.join(out))
+    print('%-14s %6d bytes' % (os.path.relpath(path, ROOT), os.path.getsize(path)))
 
 
 def build(lang):
@@ -209,6 +291,7 @@ def build(lang):
 if __name__ == '__main__':
     for lang in LANGS:
         build(lang)
+        markdown(lang)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import add_head
     add_head.main()

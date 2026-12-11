@@ -131,7 +131,44 @@
       "filmLead": "38 sekunder om hvorfor vi lytter i stedet for å se. Slå på lyden.",
       "filmTitleAttr": "Phoniq: fôring styrt av lyd (film)",
       "filmL": "1253425617",
-      "filmP": "1253426348"
+      "filmP": "1253426348",
+      "footContact": "Kontakt",
+      "faqLabel": "Spørsmål og svar",
+      "faqTitle": "Det folk spør oss om.",
+      "faq": [
+        {
+          "q": "Hva gjør Phoniq?",
+          "a": "Phoniq lager akustisk overvåking for oppdrett. AI-drevne lytteposter i merden hører det kameraet ikke ser, og gjør lyden om til beslutninger, først for fôring."
+        },
+        {
+          "q": "Hvordan vet Phoniq når fisken er mett?",
+          "a": "Fisk som spiser lager lyd. Når appetitten avtar, endres lydbildet. Phoniq måler appetitten gjennom hele måltidet og struper fôringen når fisken nærmer seg mettpunktet, før pelleten når bunnen."
+        },
+        {
+          "q": "Hvorfor lyd og ikke bare kamera?",
+          "a": "Kameraet trenger lys og klart vann. Lyd trenger bare vann. Phoniq hører i mørke, i motlys og i grumset vann, og hører hele merden, ikke bare det som svømmer forbi linsen. Kameraet bekrefter når sikten tillater det."
+        },
+        {
+          "q": "Hva består lyttestasjonen av?",
+          "a": "Én enhet i hver merd: hydrofon som hører spisingen under vann, mikrofon som skiller fisk fra vær og fartøy, kamera, edge AI som regner på merdkanten, og en internettbro som sender appetittscore og varsler til fôringsrommet."
+        },
+        {
+          "q": "Er Phoniq avhengig av skyen?",
+          "a": "Nei. Analysen kjører i enheten på merdkanten, så appetittscoren kommer i sanntid uten å vente på skyen."
+        },
+        {
+          "q": "Hva er Ylda?",
+          "a": "Ylda er en app for lusetelling: tell lus på papir, ta et bilde, og Ylda fører tellingen, med lusevarsel og originalarket arkivert. [Les mer om Ylda](/ylda)."
+        },
+        {
+          "q": "Hva koster Phoniq, og hvordan kommer vi i gang?",
+          "a": "Ta kontakt på [skage@phoniq.no](mailto:skage@phoniq.no) for pris og tilbud til deres lokaliteter."
+        },
+        {
+          "q": "Hvem står bak Phoniq?",
+          "a": "Phoniq AS i Bergen, org.nr. 937 389 086. Forskningen bak finner du i [våre white papers](/Whitepapers/)."
+        }
+      ]
     },
     "en": {
       "category": "Listening aquaculture",
@@ -264,7 +301,44 @@
       "filmLead": "38 seconds on why we listen instead of watch. Turn the sound on.",
       "filmTitleAttr": "Phoniq: feeding guided by sound (film)",
       "filmL": "1253427111",
-      "filmP": "1253426796"
+      "filmP": "1253426796",
+      "footContact": "Contact",
+      "faqLabel": "Questions and answers",
+      "faqTitle": "What people ask us.",
+      "faq": [
+        {
+          "q": "What does Phoniq do?",
+          "a": "Phoniq builds acoustic monitoring for fish farms. AI-driven listening posts in the pen hear what the camera cannot see, and turn the sound into decisions, starting with feeding."
+        },
+        {
+          "q": "How does Phoniq know when the fish are full?",
+          "a": "Feeding fish make sound. As appetite fades, the soundscape changes. Phoniq measures appetite through the whole meal and throttles feeding as the fish approach the satiety point, before the pellet reaches the bottom."
+        },
+        {
+          "q": "Why sound and not just a camera?",
+          "a": "A camera needs light and clear water. Sound only needs water. Phoniq hears in darkness, against the light and in murky water, and hears the whole pen, not just what swims past the lens. The camera confirms when visibility allows."
+        },
+        {
+          "q": "What is in the listening station?",
+          "a": "One unit in every pen: a hydrophone that hears feeding under water, a microphone that tells fish from weather and vessels, a camera, edge AI that runs at the pen, and an internet bridge that sends the appetite score and alerts to the feed room."
+        },
+        {
+          "q": "Does Phoniq depend on the cloud?",
+          "a": "No. Analysis runs on the unit at the pen, so the appetite score arrives in real time without waiting on the cloud."
+        },
+        {
+          "q": "What is Ylda?",
+          "a": "Ylda is a lice-counting app: count sea lice on paper, take a photo, and Ylda records the count, with lice alerts and the original sheet archived. [Read more about Ylda (Norwegian)](/ylda)."
+        },
+        {
+          "q": "What does Phoniq cost, and how do we get started?",
+          "a": "Write to [skage@phoniq.no](mailto:skage@phoniq.no) for pricing and a quote for your sites."
+        },
+        {
+          "q": "Who is behind Phoniq?",
+          "a": "Phoniq AS in Bergen, Norway, org. no. 937 389 086. The research behind it is in [our white papers](/Whitepapers/)."
+        }
+      ]
     }
   },
   "condPos": [

@@ -77,6 +77,7 @@ function gtag(){dataLayer.push(arguments);}
 <link rel="alternate" hreflang="nb" href="https://phoniq.no/">
 <link rel="alternate" hreflang="en" href="https://phoniq.no/en/">
 <link rel="alternate" hreflang="x-default" href="https://phoniq.no/">
+<link rel="alternate" type="text/markdown" href="https://phoniq.no/en/index.md">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Phoniq">
 <meta property="og:locale" content="en_GB">
@@ -96,6 +97,8 @@ function gtag(){dataLayer.push(arguments);}
 <script src="/assets/js/home.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://phoniq.no/#org", "name": "Phoniq AS", "alternateName": "Phoniq", "url": "https://phoniq.no/", "logo": "https://phoniq.no/assets/phoniq-logo.svg", "description": "Phoniq listens to the fish in the pen and turns the sound into feeding decisions. New: Ylda, lice counting from paper to fully recorded.", "taxID": "937389086", "identifier": {"@type": "PropertyValue", "propertyID": "Organisasjonsnummer", "value": "937 389 086"}, "address": {"@type": "PostalAddress", "addressCountry": "NO"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "skage@phoniq.no", "availableLanguage": ["nb", "en"]}, "sameAs": ["https://app.phoniq.no", "https://map.phoniq.no", "https://iq.phoniq.no"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "url": "https://phoniq.no/en/", "name": "Phoniq", "inLanguage": "en", "publisher": {"@id": "https://phoniq.no/#org"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Product", "@id": "https://phoniq.no/#listening-station", "name": "Phoniq listening station", "description": "Feeding fish make sound. As appetite fades, the soundscape changes. Phoniq registers the changes and adjusts feeding automatically to what the fish need. One unit in every pen. Sound decides when the fish are full, the camera confirms when visibility allows. The AI runs at the pen.", "url": "https://phoniq.no/en/#product", "category": "Acoustic monitoring for aquaculture", "brand": {"@id": "https://phoniq.no/#org"}, "manufacturer": {"@id": "https://phoniq.no/#org"}, "additionalProperty": [{"@type": "PropertyValue", "name": "Hydrophone", "value": "Hears feeding under water"}, {"@type": "PropertyValue", "name": "Microphone", "value": "Tells fish from weather and vessels"}, {"@type": "PropertyValue", "name": "Camera", "value": "Confirms when visibility allows"}, {"@type": "PropertyValue", "name": "Edge AI", "value": "Decides at the pen"}, {"@type": "PropertyValue", "name": "Internet bridge", "value": "Reaches the feed room"}]}, {"@type": "SoftwareApplication", "@id": "https://phoniq.no/ylda#app", "name": "Ylda", "url": "https://phoniq.no/ylda", "description": "Ylda is a lice-counting app: count sea lice on paper, take a photo, and Ylda records the count, with lice alerts and the original sheet archived.", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS, Android", "publisher": {"@id": "https://phoniq.no/#org"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://phoniq.no/en/#faq", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "What does Phoniq do?", "acceptedAnswer": {"@type": "Answer", "text": "Phoniq builds acoustic monitoring for fish farms. AI-driven listening posts in the pen hear what the camera cannot see, and turn the sound into decisions, starting with feeding."}}, {"@type": "Question", "name": "How does Phoniq know when the fish are full?", "acceptedAnswer": {"@type": "Answer", "text": "Feeding fish make sound. As appetite fades, the soundscape changes. Phoniq measures appetite through the whole meal and throttles feeding as the fish approach the satiety point, before the pellet reaches the bottom."}}, {"@type": "Question", "name": "Why sound and not just a camera?", "acceptedAnswer": {"@type": "Answer", "text": "A camera needs light and clear water. Sound only needs water. Phoniq hears in darkness, against the light and in murky water, and hears the whole pen, not just what swims past the lens. The camera confirms when visibility allows."}}, {"@type": "Question", "name": "What is in the listening station?", "acceptedAnswer": {"@type": "Answer", "text": "One unit in every pen: a hydrophone that hears feeding under water, a microphone that tells fish from weather and vessels, a camera, edge AI that runs at the pen, and an internet bridge that sends the appetite score and alerts to the feed room."}}, {"@type": "Question", "name": "Does Phoniq depend on the cloud?", "acceptedAnswer": {"@type": "Answer", "text": "No. Analysis runs on the unit at the pen, so the appetite score arrives in real time without waiting on the cloud."}}, {"@type": "Question", "name": "What is Ylda?", "acceptedAnswer": {"@type": "Answer", "text": "Ylda is a lice-counting app: count sea lice on paper, take a photo, and Ylda records the count, with lice alerts and the original sheet archived. Read more about Ylda (Norwegian)."}}, {"@type": "Question", "name": "What does Phoniq cost, and how do we get started?", "acceptedAnswer": {"@type": "Answer", "text": "Write to skage@phoniq.no for pricing and a quote for your sites."}}, {"@type": "Question", "name": "Who is behind Phoniq?", "acceptedAnswer": {"@type": "Answer", "text": "Phoniq AS in Bergen, Norway, org. no. 937 389 086. The research behind it is in our white papers."}}]}</script>
 </head>
 <body>
 <div id="dc-root"><div class="sc-host"><div style="min-height: 100vh; background: var(--bg); color: var(--text); font-family: var(--ui);">
@@ -108,6 +111,7 @@ function gtag(){dataLayer.push(arguments);}
       </div>
     </div>
   
+  <main>
   <section data-screen-label="Hero" style="position: relative; min-height: 100vh; display: flex; flex-direction: column; overflow: hidden; background: var(--canvas);">
     
       <iframe data-pq="hero-video" src="https://player.vimeo.com/video/1237757811?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;dnt=1" allow="autoplay; fullscreen" frameborder="0" title="Background video" style="position: absolute; top: 50%; left: 50%; width: 100vw; height: 56.25vw; min-height: 100%; min-width: 177.78vh; transform: translate(-50%, -50%) scale(1.08); filter: blur(6px) saturate(0.85); transition: filter 1800ms cubic-bezier(.4,0,.2,1); border: 0; pointer-events: none;"></iframe>
@@ -336,10 +340,63 @@ function gtag(){dataLayer.push(arguments);}
     </div>
   </section>
 
+  <section id="faq" data-screen-label="FAQ" style="background: var(--bg); padding: 120px var(--pad); border-top: 1px solid var(--line);">
+    <div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px 72px; align-items: start;">
+      <div style="display: flex; flex-direction: column; gap: 16px;">
+        <span class="label" style="color: var(--accent);">Questions and answers</span>
+        <h2 style="margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.08; letter-spacing: -0.015em; text-wrap: balance;">What people ask us.</h2>
+      </div>
+      <div style="display: flex; flex-direction: column; border-top: 1px solid var(--line-strong);">
+        
+          <div style="display: flex; flex-direction: column; gap: 8px; padding: 22px 0; border-bottom: 1px solid var(--line);">
+            <h3 style="margin: 0; font-size: 17px; font-weight: 500; line-height: 1.4; color: var(--text);">What does Phoniq do?</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 60ch; text-wrap: pretty;">Phoniq builds acoustic monitoring for fish farms. AI-driven listening posts in the pen hear what the camera cannot see, and turn the sound into decisions, starting with feeding.</p>
+          </div>
+        
+          <div style="display: flex; flex-direction: column; gap: 8px; padding: 22px 0; border-bottom: 1px solid var(--line);">
+            <h3 style="margin: 0; font-size: 17px; font-weight: 500; line-height: 1.4; color: var(--text);">How does Phoniq know when the fish are full?</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 60ch; text-wrap: pretty;">Feeding fish make sound. As appetite fades, the soundscape changes. Phoniq measures appetite through the whole meal and throttles feeding as the fish approach the satiety point, before the pellet reaches the bottom.</p>
+          </div>
+        
+          <div style="display: flex; flex-direction: column; gap: 8px; padding: 22px 0; border-bottom: 1px solid var(--line);">
+            <h3 style="margin: 0; font-size: 17px; font-weight: 500; line-height: 1.4; color: var(--text);">Why sound and not just a camera?</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 60ch; text-wrap: pretty;">A camera needs light and clear water. Sound only needs water. Phoniq hears in darkness, against the light and in murky water, and hears the whole pen, not just what swims past the lens. The camera confirms when visibility allows.</p>
+          </div>
+        
+          <div style="display: flex; flex-direction: column; gap: 8px; padding: 22px 0; border-bottom: 1px solid var(--line);">
+            <h3 style="margin: 0; font-size: 17px; font-weight: 500; line-height: 1.4; color: var(--text);">What is in the listening station?</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 60ch; text-wrap: pretty;">One unit in every pen: a hydrophone that hears feeding under water, a microphone that tells fish from weather and vessels, a camera, edge AI that runs at the pen, and an internet bridge that sends the appetite score and alerts to the feed room.</p>
+          </div>
+        
+          <div style="display: flex; flex-direction: column; gap: 8px; padding: 22px 0; border-bottom: 1px solid var(--line);">
+            <h3 style="margin: 0; font-size: 17px; font-weight: 500; line-height: 1.4; color: var(--text);">Does Phoniq depend on the cloud?</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 60ch; text-wrap: pretty;">No. Analysis runs on the unit at the pen, so the appetite score arrives in real time without waiting on the cloud.</p>
+          </div>
+        
+          <div style="display: flex; flex-direction: column; gap: 8px; padding: 22px 0; border-bottom: 1px solid var(--line);">
+            <h3 style="margin: 0; font-size: 17px; font-weight: 500; line-height: 1.4; color: var(--text);">What is Ylda?</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 60ch; text-wrap: pretty;">Ylda is a lice-counting app: count sea lice on paper, take a photo, and Ylda records the count, with lice alerts and the original sheet archived. <a href="/ylda" style="color: var(--accent); text-decoration: underline; text-underline-offset: 3px;">Read more about Ylda (Norwegian)</a>.</p>
+          </div>
+        
+          <div style="display: flex; flex-direction: column; gap: 8px; padding: 22px 0; border-bottom: 1px solid var(--line);">
+            <h3 style="margin: 0; font-size: 17px; font-weight: 500; line-height: 1.4; color: var(--text);">What does Phoniq cost, and how do we get started?</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 60ch; text-wrap: pretty;">Write to <a href="mailto:skage@phoniq.no" style="color: var(--accent); text-decoration: underline; text-underline-offset: 3px;">skage@phoniq.no</a> for pricing and a quote for your sites.</p>
+          </div>
+        
+          <div style="display: flex; flex-direction: column; gap: 8px; padding: 22px 0; border-bottom: 1px solid var(--line);">
+            <h3 style="margin: 0; font-size: 17px; font-weight: 500; line-height: 1.4; color: var(--text);">Who is behind Phoniq?</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 60ch; text-wrap: pretty;">Phoniq AS in Bergen, Norway, org. no. 937 389 086. The research behind it is in <a href="/Whitepapers/" style="color: var(--accent); text-decoration: underline; text-underline-offset: 3px;">our white papers</a>.</p>
+          </div>
+        
+      </div>
+    </div>
+  </section>
+  </main>
+
   <footer style="background: var(--bg); border-top: 1px solid var(--line); padding: 32px var(--pad);">
     <div style="max-width: 1280px; margin: 0 auto; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--faint);">
       <span>Phoniq AS</span>
-      <span style="display: flex; gap: 20px; flex-wrap: wrap;"><a href="/ylda" style="color: var(--faint);">Ylda · lice counting</a><a href="/Whitepapers/" style="color: var(--faint);">White papers</a><a href="https://iq.phoniq.no/katalog/" style="color: var(--faint);">Aquaculture directory</a><a href="/personvern" style="color: var(--faint);">Privacy</a></span>
+      <span style="display: flex; gap: 20px; flex-wrap: wrap;"><a href="/ylda" style="color: var(--faint);">Ylda · lice counting</a><a href="/Whitepapers/" style="color: var(--faint);">White papers</a><a href="https://iq.phoniq.no/katalog/" style="color: var(--faint);">Aquaculture directory</a><a href="/personvern" style="color: var(--faint);">Privacy</a><a href="mailto:skage@phoniq.no" style="color: var(--faint);">Contact</a></span>
       <span>Org. no. 937 389 086</span>
     </div>
   </footer>

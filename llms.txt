@@ -17,6 +17,7 @@
 
 ## Company
 - [Home (Norwegian)](https://phoniq.no/) · [Home (English)](https://phoniq.no/en/)
+- Home page as Markdown, with FAQ: [Norwegian](https://phoniq.no/index.md) · [English](https://phoniq.no/en/index.md)
 - [Privacy](https://phoniq.no/personvern)
 - Contact: skage@phoniq.no
 
