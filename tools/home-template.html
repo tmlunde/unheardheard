@@ -53,9 +53,10 @@
         <span class="label" style="color: var(--accent);">{{ t.category }}</span>
         <h1 style="margin: 0 0 0 -0.06em; display: flex; flex-direction: column; font-family: var(--serif); font-weight: 300; font-size: clamp(44px, min(7.4vw, 12vh), 120px); line-height: 1.06; letter-spacing: -0.035em; color: var(--text);">
           <span style="white-space: nowrap;">{{ t.pre1 }}</span>
-          <span style="white-space: nowrap; display: flex; gap: 0.25em;"><span>{{ t.pre2 }}</span><span style="color: var(--accent);">{{ wordEl }}</span></span>
+          <span style="white-space: nowrap; display: flex; gap: 0.25em;"><span>{{ t.pre2 }}</span> <span style="color: var(--accent);">{{ wordEl }}</span></span>
           <span style="white-space: nowrap;">{{ t.post }}</span>
         </h1>
+        <p class="lead" style="margin: 0; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.55; color: var(--text); opacity: 0.88; max-width: 56ch; text-wrap: pretty;">{{ t.lead }}</p>
       </div>
       <div style="display: flex; gap: 12px;">
         <a class="btn primary" href="mailto:skage@phoniq.no" style="height: 52px; padding: 0 28px; font-size: 16px; display: inline-flex; align-items: center;">{{ t.cta }}</a>
@@ -86,6 +87,19 @@
           </div>
         </sc-for>
       </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="species" data-screen-label="Species" style="background: var(--bg); padding: 120px var(--pad); border-top: 1px solid var(--line);">
+    <div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 64px; align-items: start;">
+      <div style="display: flex; flex-direction: column; gap: 16px;">
+        <span class="label" style="color: var(--accent);">{{ t.speciesLabel }}</span>
+        <h2 style="margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.08; letter-spacing: -0.015em; text-wrap: balance;">{{ t.speciesTitle }}</h2>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+        <p class="lead" style="margin: 0; font-size: 18px; line-height: 1.55; color: var(--muted); max-width: 52ch; text-wrap: pretty;">{{ t.speciesLead }}</p>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--faint); max-width: 52ch; text-wrap: pretty;">{{ t.speciesCodev }}</p>
       </div>
     </div>
   </section>

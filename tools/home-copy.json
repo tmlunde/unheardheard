@@ -11,7 +11,7 @@
         "beskytter",
         "forstår"
       ],
-      "lead": "AI-drevne lytteposter i merden hører det kameraet ikke ser. Phoniq gjør lyden om til beslutninger — først for fôring.",
+      "lead": "Phoniq utvikler autonom fôring for laks og ørret, sammen med oppdretterne. Lyttestasjoner i hver merd hører når fisken spiser og når den er mett, med flere mikrofoner over og under vann og kamera som støtte.",
       "placeholder": "Søk etter selskap, båt, lokalitet eller eier…",
       "cta": "Kontakt oss",
       "search": "Søk",
@@ -52,18 +52,18 @@
       ],
       "prodLabel": "Lyttestasjonen",
       "prodTitle": "Lyd leder. Bildet bekrefter.",
-      "prodLead": "Én enhet i hver merd. Lyden avgjør når fisken er mett, kameraet bekrefter når sikten tillater det. AI-en regner på merdkanten.",
+      "prodLead": "Én stasjon i hver merd, med flere mikrofoner over og under vann og kamera som støtte. Lyden avgjør når fisken er mett, kameraet bekrefter når sikten tillater det. AI-en regner på merdkanten.",
       "prodAlt": "Phoniq lyttestasjon, sprengskisse",
       "parts": [
         {
-          "part": "HYDROFON",
+          "part": "HYDROFONER",
           "title": "Hører spisingen under vann",
-          "body": "Fisken spiser under overflaten. Hydrofonen fanger mettpunktet der kameraet ikke ser."
+          "body": "Laksen spiser under overflaten. Hydrofonene fanger mettpunktet der kameraet ikke ser."
         },
         {
-          "part": "MIKROFON",
-          "title": "Skiller fisk fra vær og fartøy",
-          "body": "Hører vind, regn og båter over vannet, så AI-en kan trekke dem fra."
+          "part": "MIKROFONER",
+          "title": "Hører overflaten",
+          "body": "Hører ørret som spiser i overflaten, og vind, regn og båter, så AI-en kan skille fisk fra vær og fartøy."
         },
         {
           "part": "KAMERA",
@@ -138,7 +138,15 @@
       "faq": [
         {
           "q": "Hva gjør Phoniq?",
-          "a": "Phoniq lager akustisk overvåking for oppdrett. AI-drevne lytteposter i merden hører det kameraet ikke ser, og gjør lyden om til beslutninger, først for fôring."
+          "a": "Phoniq utvikler autonom fôring for laks og ørret, sammen med oppdretterne. Lyttestasjoner med flere mikrofoner over og under vann hører det kameraet ikke ser, og gjør lyden om til beslutninger om fôring."
+        },
+        {
+          "q": "Styrer Phoniq fôringen selv?",
+          "a": "Det er målet, og det vi utvikler sammen med oppdretterne. Phoniq måler appetitten gjennom hele måltidet, og fôringen justeres automatisk når fisken nærmer seg mettpunktet."
+        },
+        {
+          "q": "Fungerer Phoniq for ørret?",
+          "a": "Ja, systemet utvikles for både laks og ørret. Ørreten spiser i overflaten, der mikrofonene over vann hører den. Laksen spiser lenger nede, der hydrofonene hører den."
         },
         {
           "q": "Hvordan vet Phoniq når fisken er mett?",
@@ -150,7 +158,7 @@
         },
         {
           "q": "Hva består lyttestasjonen av?",
-          "a": "Én enhet i hver merd: hydrofon som hører spisingen under vann, mikrofon som skiller fisk fra vær og fartøy, kamera, edge AI som regner på merdkanten, og en internettbro som sender appetittscore og varsler til fôringsrommet."
+          "a": "Én stasjon i hver merd: hydrofoner som hører spisingen under vann, mikrofoner over vann som hører overflaten og skiller fisk fra vær og fartøy, kamera som støtte, edge AI som regner på merdkanten, og en internettbro som sender appetittscore og varsler til fôringsrommet."
         },
         {
           "q": "Er Phoniq avhengig av skyen?",
@@ -166,9 +174,13 @@
         },
         {
           "q": "Hvem står bak Phoniq?",
-          "a": "Phoniq AS i Bergen, org.nr. 937 389 086. Forskningen bak finner du i [våre white papers](/Whitepapers/)."
+          "a": "Phoniq AS i Bergen, org.nr. 937 389 086: et nytt selskap som utvikler teknologien sammen med oppdretterne. Forskningen bak finner du i [våre white papers](/Whitepapers/)."
         }
-      ]
+      ],
+      "speciesLabel": "Laks og ørret",
+      "speciesTitle": "Hører fisken der den spiser.",
+      "speciesLead": "Laksen tar fôret nede i merden, og der hører hydrofonene spisingen. Ørreten spiser i overflaten, og der fanger mikrofonene over vann opp aktiviteten. Med flere mikrofoner over og under vann i samme stasjon bygger vi ett system for begge artene. Kameraet er med som støtte, ikke som eneste kilde.",
+      "speciesCodev": "Phoniq er et nytt selskap. Vi utvikler teknologien sammen med oppdretterne, på deres lokaliteter og med deres fisk, og lærer AI-en lydbildet der den skal brukes."
     },
     "en": {
       "category": "Listening aquaculture",
@@ -181,7 +193,7 @@
         "protects",
         "understands"
       ],
-      "lead": "AI-driven listening posts in the pen hear what the camera cannot see. Phoniq turns the sound into decisions — starting with feeding.",
+      "lead": "Phoniq is developing autonomous feeding for salmon and trout, together with fish farmers. Listening stations in every pen hear when the fish feed and when they are full, with several microphones above and below the water and a camera in support.",
       "placeholder": "Search a company, vessel, location or owner…",
       "cta": "Contact us",
       "search": "Search",
@@ -222,18 +234,18 @@
       ],
       "prodLabel": "The listening station",
       "prodTitle": "Sound leads. Vision confirms.",
-      "prodLead": "One unit in every pen. Sound decides when the fish are full, the camera confirms when visibility allows. The AI runs at the pen.",
+      "prodLead": "One station in every pen, with several microphones above and below the water and a camera in support. Sound decides when the fish are full, the camera confirms when visibility allows. The AI runs at the pen.",
       "prodAlt": "Phoniq listening station, exploded view",
       "parts": [
         {
-          "part": "HYDROPHONE",
-          "title": "Hears feeding under water",
-          "body": "Fish feed below the surface. The hydrophone catches the satiety point where the camera cannot see."
+          "part": "HYDROPHONES",
+          "title": "Hear feeding under water",
+          "body": "Salmon feed below the surface. The hydrophones catch the satiety point where the camera cannot see."
         },
         {
-          "part": "MICROPHONE",
-          "title": "Tells fish from weather and vessels",
-          "body": "Hears wind, rain and boats above the water, so the AI can subtract them."
+          "part": "MICROPHONES",
+          "title": "Hear the surface",
+          "body": "Hear trout feeding at the surface, and wind, rain and boats, so the AI can tell fish from weather and vessels."
         },
         {
           "part": "CAMERA",
@@ -308,7 +320,15 @@
       "faq": [
         {
           "q": "What does Phoniq do?",
-          "a": "Phoniq builds acoustic monitoring for fish farms. AI-driven listening posts in the pen hear what the camera cannot see, and turn the sound into decisions, starting with feeding."
+          "a": "Phoniq is developing autonomous feeding for salmon and trout, together with fish farmers. Listening stations with several microphones above and below the water hear what the camera cannot see, and turn the sound into feeding decisions."
+        },
+        {
+          "q": "Does Phoniq control feeding on its own?",
+          "a": "That is the goal, and what we are developing together with fish farmers. Phoniq measures appetite through the whole meal, and feeding is adjusted automatically as the fish approach the satiety point."
+        },
+        {
+          "q": "Does Phoniq work for trout?",
+          "a": "Yes, the system is being developed for both salmon and trout. Trout feed at the surface, where the microphones above the water hear them. Salmon feed further down, where the hydrophones hear them."
         },
         {
           "q": "How does Phoniq know when the fish are full?",
@@ -320,7 +340,7 @@
         },
         {
           "q": "What is in the listening station?",
-          "a": "One unit in every pen: a hydrophone that hears feeding under water, a microphone that tells fish from weather and vessels, a camera, edge AI that runs at the pen, and an internet bridge that sends the appetite score and alerts to the feed room."
+          "a": "One station in every pen: hydrophones that hear feeding under water, microphones above the water that hear the surface and tell fish from weather and vessels, a camera in support, edge AI that runs at the pen, and an internet bridge that sends the appetite score and alerts to the feed room."
         },
         {
           "q": "Does Phoniq depend on the cloud?",
@@ -336,9 +356,13 @@
         },
         {
           "q": "Who is behind Phoniq?",
-          "a": "Phoniq AS in Bergen, Norway, org. no. 937 389 086. The research behind it is in [our white papers](/Whitepapers/)."
+          "a": "Phoniq AS in Bergen, Norway, org. no. 937 389 086: a new company developing the technology together with fish farmers. The research behind it is in [our white papers](/Whitepapers/)."
         }
-      ]
+      ],
+      "speciesLabel": "Salmon and trout",
+      "speciesTitle": "Hearing the fish where they feed.",
+      "speciesLead": "Salmon take their feed down in the pen, where the hydrophones hear them eat. Trout feed at the surface, where the microphones above the water pick up the activity. With several microphones above and below the water in one station, we are building one system for both species. The camera is there in support, not as the only source.",
+      "speciesCodev": "Phoniq is a new company. We develop the technology together with fish farmers, at their sites and with their fish, and teach the AI the soundscape where it will be used."
     }
   },
   "condPos": [

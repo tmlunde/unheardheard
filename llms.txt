@@ -1,9 +1,9 @@
 # Phoniq
 
-> Phoniq AS (Bergen, Norway; org. no. 937 389 086) builds acoustic monitoring for fish farms. AI-driven listening posts in each pen hear what the camera cannot see, and turn the sound into decisions, starting with feeding. Phoniq also makes Ylda, a lice-counting app, and runs Phoniq Insight, an open reference database of Norwegian aquaculture.
+> Phoniq AS (Bergen, Norway; org. no. 937 389 086) is a new company developing autonomous feeding for salmon and trout, together with fish farmers. Listening stations in each pen, with several microphones above and below the water and a camera in support, hear when the fish feed and when they are full. Salmon feed below the surface, where hydrophones hear them; trout feed at the surface, where microphones above the water hear them. Phoniq also makes Ylda, a lice-counting app, and runs Phoniq Insight, an open reference database of Norwegian aquaculture.
 
 ## Products
-- [Feeding control](https://phoniq.no/en/): one unit per pen with hydrophone, microphone, camera and edge AI. Feeding fish make sound; as appetite fades the soundscape changes, and Phoniq adjusts feeding to what the fish need. Sound decides when the fish are full; the camera confirms when visibility allows. Works in darkness, against the light and in murky water, where cameras fail.
+- [Autonomous feeding](https://phoniq.no/en/): one station per pen with hydrophones, microphones above the water, camera and edge AI, for salmon and trout. Feeding fish make sound; as appetite fades the soundscape changes, and Phoniq adjusts feeding to what the fish need. Sound decides when the fish are full; the camera confirms when visibility allows. Works in darkness, against the light and in murky water, where cameras fail. Developed together with fish farmers at their sites.
 - [Ylda](https://phoniq.no/ylda): count sea lice on paper, take a photo, and Ylda records the count, with lice alerts and the original sheet archived (Norwegian).
 - [Phoniq Insight](https://iq.phoniq.no/llms.txt): every Norwegian sea site, aquaculture company, hatchery, slaughterhouse and the vessels that visit them, with JSON per entity and bulk downloads.
 

@@ -1,8 +1,8 @@
 # Phoniq: Intelligence that feeds the fish.
 
-> Phoniq listens to the fish in the pen and turns the sound into feeding decisions. New: Ylda, lice counting from paper to fully recorded.
+> Phoniq is developing autonomous feeding for salmon and trout: microphones above and below the water hear when the fish are full. New: Ylda, lice counting.
 
-AI-driven listening posts in the pen hear what the camera cannot see. Phoniq turns the sound into decisions — starting with feeding.
+Phoniq is developing autonomous feeding for salmon and trout, together with fish farmers. Listening stations in every pen hear when the fish feed and when they are full, with several microphones above and below the water and a camera in support.
 
 ## Listen. Understand. Save feed.
 
@@ -11,6 +11,12 @@ Feeding fish make sound. As appetite fades, the soundscape changes. Phoniq regis
 1. **Listen: Ears in every pen.** AI-driven listening posts in every pen, around the clock. Phoniq hears everything, but surfaces only the moments that matter.
 2. **Understand: Sound becomes meaning.** Phoniq trains AI on the soundscape at your site, telling feeding apart from wind, sea and vessels to know when the fish are full.
 3. **Save feed: Continuous appetite score.** Appetite is measured through the whole meal. As the fish approach the satiety point, feeding is throttled, before the pellet reaches the bottom.
+
+## Salmon and trout: Hearing the fish where they feed.
+
+Salmon take their feed down in the pen, where the hydrophones hear them eat. Trout feed at the surface, where the microphones above the water pick up the activity. With several microphones above and below the water in one station, we are building one system for both species. The camera is there in support, not as the only source.
+
+Phoniq is a new company. We develop the technology together with fish farmers, at their sites and with their fish, and teach the AI the soundscape where it will be used.
 
 ## Ears that never clock out.
 
@@ -29,10 +35,10 @@ A camera needs light and clear water. Sound only needs water.
 
 ## Sound leads. Vision confirms.
 
-One unit in every pen. Sound decides when the fish are full, the camera confirms when visibility allows. The AI runs at the pen.
+One station in every pen, with several microphones above and below the water and a camera in support. Sound decides when the fish are full, the camera confirms when visibility allows. The AI runs at the pen.
 
-- **Hears feeding under water (hydrophone):** Fish feed below the surface. The hydrophone catches the satiety point where the camera cannot see.
-- **Tells fish from weather and vessels (microphone):** Hears wind, rain and boats above the water, so the AI can subtract them.
+- **Hear feeding under water (hydrophones):** Salmon feed below the surface. The hydrophones catch the satiety point where the camera cannot see.
+- **Hear the surface (microphones):** Hear trout feeding at the surface, and wind, rain and boats, so the AI can tell fish from weather and vessels.
 - **Confirms when visibility allows (camera):** Vision as support, not the only source. Sound and image are weighed together.
 - **Decides at the pen (edge AI):** Analysis runs on the unit. The appetite score arrives in real time, without waiting on the cloud.
 - **Reaches the feed room (internet bridge):** Sends appetite score and alerts to where the decision is made.
@@ -41,7 +47,15 @@ One unit in every pen. Sound decides when the fish are full, the camera confirms
 
 ### What does Phoniq do?
 
-Phoniq builds acoustic monitoring for fish farms. AI-driven listening posts in the pen hear what the camera cannot see, and turn the sound into decisions, starting with feeding.
+Phoniq is developing autonomous feeding for salmon and trout, together with fish farmers. Listening stations with several microphones above and below the water hear what the camera cannot see, and turn the sound into feeding decisions.
+
+### Does Phoniq control feeding on its own?
+
+That is the goal, and what we are developing together with fish farmers. Phoniq measures appetite through the whole meal, and feeding is adjusted automatically as the fish approach the satiety point.
+
+### Does Phoniq work for trout?
+
+Yes, the system is being developed for both salmon and trout. Trout feed at the surface, where the microphones above the water hear them. Salmon feed further down, where the hydrophones hear them.
 
 ### How does Phoniq know when the fish are full?
 
@@ -53,7 +67,7 @@ A camera needs light and clear water. Sound only needs water. Phoniq hears in da
 
 ### What is in the listening station?
 
-One unit in every pen: a hydrophone that hears feeding under water, a microphone that tells fish from weather and vessels, a camera, edge AI that runs at the pen, and an internet bridge that sends the appetite score and alerts to the feed room.
+One station in every pen: hydrophones that hear feeding under water, microphones above the water that hear the surface and tell fish from weather and vessels, a camera in support, edge AI that runs at the pen, and an internet bridge that sends the appetite score and alerts to the feed room.
 
 ### Does Phoniq depend on the cloud?
 
@@ -69,7 +83,7 @@ Write to [skage@phoniq.no](mailto:skage@phoniq.no) for pricing and a quote for y
 
 ### Who is behind Phoniq?
 
-Phoniq AS in Bergen, Norway, org. no. 937 389 086. The research behind it is in [our white papers](https://phoniq.no/Whitepapers/).
+Phoniq AS in Bergen, Norway, org. no. 937 389 086: a new company developing the technology together with fish farmers. The research behind it is in [our white papers](https://phoniq.no/Whitepapers/).
 
 ## Links
 

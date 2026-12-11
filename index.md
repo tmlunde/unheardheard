@@ -1,8 +1,8 @@
 # Phoniq: Intelligens som mater fisken.
 
-> Phoniq lytter til fisken i merden og gjør lyden om til beslutninger om fôring. Nytt: Ylda, lusetelling fra papir til ferdig ført.
+> Phoniq utvikler autonom fôring for laks og ørret: mikrofoner over og under vann hører når fisken er mett, kamera bekrefter. Nytt: Ylda for lusetelling.
 
-AI-drevne lytteposter i merden hører det kameraet ikke ser. Phoniq gjør lyden om til beslutninger — først for fôring.
+Phoniq utvikler autonom fôring for laks og ørret, sammen med oppdretterne. Lyttestasjoner i hver merd hører når fisken spiser og når den er mett, med flere mikrofoner over og under vann og kamera som støtte.
 
 ## Lytt. Forstå. Spar fôr.
 
@@ -11,6 +11,12 @@ Fisk som spiser lager lyd. Når appetitten avtar, endres lydbildet. Phoniq regis
 1. **Lytt: Ører i hver merd.** AI-drevne lytteposter i hver merd, døgnet rundt. Phoniq hører alt, men løfter bare fram øyeblikkene som betyr noe.
 2. **Forstå: Lyd blir til mening.** Phoniq trener AI på lydbildet på deres lokasjon, og skiller spising fra vind, sjø og fartøy for å forstå når fisken er mett.
 3. **Spar fôr: Kontinuerlig appetittscore.** Appetitten måles hele måltidet. Når fisken nærmer seg mettpunktet, strupes fôringen, før pelleten når bunnen.
+
+## Laks og ørret: Hører fisken der den spiser.
+
+Laksen tar fôret nede i merden, og der hører hydrofonene spisingen. Ørreten spiser i overflaten, og der fanger mikrofonene over vann opp aktiviteten. Med flere mikrofoner over og under vann i samme stasjon bygger vi ett system for begge artene. Kameraet er med som støtte, ikke som eneste kilde.
+
+Phoniq er et nytt selskap. Vi utvikler teknologien sammen med oppdretterne, på deres lokaliteter og med deres fisk, og lærer AI-en lydbildet der den skal brukes.
 
 ## Ører som aldri går av vakt.
 
@@ -29,10 +35,10 @@ Kameraet trenger lys og klart vann. Lyd trenger bare vann.
 
 ## Lyd leder. Bildet bekrefter.
 
-Én enhet i hver merd. Lyden avgjør når fisken er mett, kameraet bekrefter når sikten tillater det. AI-en regner på merdkanten.
+Én stasjon i hver merd, med flere mikrofoner over og under vann og kamera som støtte. Lyden avgjør når fisken er mett, kameraet bekrefter når sikten tillater det. AI-en regner på merdkanten.
 
-- **Hører spisingen under vann (hydrofon):** Fisken spiser under overflaten. Hydrofonen fanger mettpunktet der kameraet ikke ser.
-- **Skiller fisk fra vær og fartøy (mikrofon):** Hører vind, regn og båter over vannet, så AI-en kan trekke dem fra.
+- **Hører spisingen under vann (hydrofoner):** Laksen spiser under overflaten. Hydrofonene fanger mettpunktet der kameraet ikke ser.
+- **Hører overflaten (mikrofoner):** Hører ørret som spiser i overflaten, og vind, regn og båter, så AI-en kan skille fisk fra vær og fartøy.
 - **Bekrefter når sikten tillater det (kamera):** Bilde som støtte, ikke som eneste kilde. Lyd og bilde vurderes sammen.
 - **Avgjør på merdkanten (edge AI):** Analysen kjører i enheten. Appetittscoren kommer i sanntid, uten å vente på skyen.
 - **Når fram til fôringsrommet (internettbro):** Sender appetittscore og varsler dit beslutningen tas.
@@ -41,7 +47,15 @@ Kameraet trenger lys og klart vann. Lyd trenger bare vann.
 
 ### Hva gjør Phoniq?
 
-Phoniq lager akustisk overvåking for oppdrett. AI-drevne lytteposter i merden hører det kameraet ikke ser, og gjør lyden om til beslutninger, først for fôring.
+Phoniq utvikler autonom fôring for laks og ørret, sammen med oppdretterne. Lyttestasjoner med flere mikrofoner over og under vann hører det kameraet ikke ser, og gjør lyden om til beslutninger om fôring.
+
+### Styrer Phoniq fôringen selv?
+
+Det er målet, og det vi utvikler sammen med oppdretterne. Phoniq måler appetitten gjennom hele måltidet, og fôringen justeres automatisk når fisken nærmer seg mettpunktet.
+
+### Fungerer Phoniq for ørret?
+
+Ja, systemet utvikles for både laks og ørret. Ørreten spiser i overflaten, der mikrofonene over vann hører den. Laksen spiser lenger nede, der hydrofonene hører den.
 
 ### Hvordan vet Phoniq når fisken er mett?
 
@@ -53,7 +67,7 @@ Kameraet trenger lys og klart vann. Lyd trenger bare vann. Phoniq hører i mørk
 
 ### Hva består lyttestasjonen av?
 
-Én enhet i hver merd: hydrofon som hører spisingen under vann, mikrofon som skiller fisk fra vær og fartøy, kamera, edge AI som regner på merdkanten, og en internettbro som sender appetittscore og varsler til fôringsrommet.
+Én stasjon i hver merd: hydrofoner som hører spisingen under vann, mikrofoner over vann som hører overflaten og skiller fisk fra vær og fartøy, kamera som støtte, edge AI som regner på merdkanten, og en internettbro som sender appetittscore og varsler til fôringsrommet.
 
 ### Er Phoniq avhengig av skyen?
 
@@ -69,7 +83,7 @@ Ta kontakt på [skage@phoniq.no](mailto:skage@phoniq.no) for pris og tilbud til 
 
 ### Hvem står bak Phoniq?
 
-Phoniq AS i Bergen, org.nr. 937 389 086. Forskningen bak finner du i [våre white papers](https://phoniq.no/Whitepapers/).
+Phoniq AS i Bergen, org.nr. 937 389 086: et nytt selskap som utvikler teknologien sammen med oppdretterne. Forskningen bak finner du i [våre white papers](https://phoniq.no/Whitepapers/).
 
 ## Lenker
 

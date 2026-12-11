@@ -20,12 +20,12 @@ COND_IMG = ['cond-feeding', 'cond-morke', 'cond-motlys', 'cond-grumset', 'cond-s
 
 LANGS = {
     'nb': {'path': '/', 'out': 'index.html', 'title': 'Phoniq · Lyttende havbruk',
-           'desc': 'Phoniq lytter til fisken i merden og gjør lyden om til beslutninger om fôring. Nytt: Ylda, lusetelling fra papir til ferdig ført.',
+           'desc': 'Phoniq utvikler autonom fôring for laks og ørret: mikrofoner over og under vann hører når fisken er mett, kamera bekrefter. Nytt: Ylda for lusetelling.',
            'og_locale': 'nb_NO', 'product': 'Phoniq lyttestasjon', 'category': 'Akustisk overvåking for havbruk',
            'md': {'more': 'Mer', 'film': 'Film', 'links': 'Lenker', 'home': 'Forsiden (HTML)',
                   'other': ('English', '/en/index.md')}},
     'en': {'path': '/en/', 'out': 'en/index.html', 'title': 'Phoniq · Listening aquaculture',
-           'desc': 'Phoniq listens to the fish in the pen and turns the sound into feeding decisions. New: Ylda, lice counting from paper to fully recorded.',
+           'desc': 'Phoniq is developing autonomous feeding for salmon and trout: microphones above and below the water hear when the fish are full. New: Ylda, lice counting.',
            'og_locale': 'en_GB', 'product': 'Phoniq listening station', 'category': 'Acoustic monitoring for aquaculture',
            'md': {'more': 'More', 'film': 'Film', 'links': 'Links', 'home': 'Home page (HTML)',
                   'other': ('Norsk', '/index.md')}},
@@ -196,7 +196,7 @@ def head(lang):
          'additionalProperty': [{'@type': 'PropertyValue', 'name': part_name(p['part'])[0].upper() + part_name(p['part'])[1:], 'value': p['title']}
                                 for p in t['parts']]},
         {'@type': 'SoftwareApplication', '@id': SITE + '/ylda#app', 'name': 'Ylda', 'url': SITE + '/ylda',
-         'description': link_text(t['faq'][5]['a']).rsplit('. ', 1)[0] + '.',
+         'description': link_text(next(q['a'] for q in t['faq'] if '(/ylda)' in q['a'])).rsplit('. ', 1)[0] + '.',
          'applicationCategory': 'BusinessApplication', 'operatingSystem': 'iOS, Android',
          'publisher': {'@id': SITE + '/#org'}},
     ]}
@@ -249,6 +249,7 @@ def markdown(lang):
            '> %s' % L['desc'], '', t['lead'], '',
            '## %s' % t['feedTitle'], '', t['feedLead'], '']
     out += ['%s. **%s: %s.** %s' % (int(s['n']), s['verb'], s['title'], s['body']) for s in t['steps']] + ['']
+    out += ['## %s: %s' % (t['speciesLabel'], t['speciesTitle']), '', t['speciesLead'], '', t['speciesCodev'], '']
     out += ['## %s' % t['condTitle'], '', t['condLead'], '']
     out += ['- **%s:** %s' % (c['big'], c['body']) for c in t['conds']] + ['']
     out += ['## %s' % t['filmTitle'], '', '%s https://vimeo.com/%s' % (t['filmLead'], t['filmL']), '']
