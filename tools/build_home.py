@@ -161,6 +161,7 @@ def context(lang):
     vimeo = 'https://player.vimeo.com/video/1237757811?background=1&autoplay=1&loop=1&muted=1&dnt=1'
     return {
         'aboutHref': LANGS[lang]['about'],
+        'homeHref': LANGS[lang]['path'],
         'sustHref': LANGS[lang]['sust'],
         't': dict(t, faq=[dict(q, html=link_html(q['a'])) for q in t['faq']], speciesCodHtml=link_html(t['speciesCod'])), 'wordHtml': word_html(t['words'][0]), 'pingHtml': PING,
         'fh': visible, 'fg': {'s': 1},
