@@ -149,6 +149,10 @@
           "a": "Ja, systemet utvikles for både laks og ørret. Ørreten spiser i overflaten, der mikrofonene over vann hører den. Laksen spiser lenger nede, der hydrofonene hører den."
         },
         {
+          "q": "Fungerer Phoniq for torsk?",
+          "a": "Torsken lager lyd selv, og det gjør den til en god kandidat for lytting. Vi har ikke testet på torsk ennå, men vil gjerne: [ta kontakt](mailto:skage@phoniq.no)."
+        },
+        {
           "q": "Hvordan vet Phoniq når fisken er mett?",
           "a": "Fisk som spiser lager lyd. Når appetitten avtar, endres lydbildet. Phoniq måler appetitten gjennom hele måltidet og struper fôringen når fisken nærmer seg mettpunktet, før pelleten når bunnen."
         },
@@ -177,10 +181,11 @@
           "a": "Phoniq AS i Bergen, org.nr. 937 389 086: et nytt selskap som utvikler teknologien sammen med oppdretterne. [Les historien vår](/om). Forskningen bak finner du i [våre white papers](/Whitepapers/)."
         }
       ],
-      "speciesLabel": "Laks og ørret",
+      "speciesLabel": "Ørret og laks",
       "speciesTitle": "Hører fisken der den spiser.",
-      "speciesLead": "Laksen tar fôret nede i merden, og der hører hydrofonene spisingen. Ørreten spiser i overflaten, og der fanger mikrofonene over vann opp aktiviteten. Med flere mikrofoner over og under vann i samme stasjon bygger vi ett system for begge artene. Kameraet er med som støtte, ikke som eneste kilde.",
+      "speciesLead": "Ørreten spiser i overflaten, og der fanger mikrofonene over vann opp aktiviteten. Laksen tar fôret nede i merden, og der hører hydrofonene spisingen. Med flere mikrofoner over og under vann i samme stasjon bygger vi ett system for begge artene. Kameraet er med som støtte, ikke som eneste kilde.",
       "speciesCodev": "Phoniq er et nytt selskap. Vi utvikler teknologien sammen med oppdretterne, på deres lokaliteter og med deres fisk, og lærer AI-en lydbildet der den skal brukes.",
+      "speciesCod": "Torsken lager lyd selv. Vi vil gjerne teste teknologien på torsk: [ta kontakt](mailto:skage@phoniq.no).",
       "footAbout": "Om oss",
       "footSust": "Bærekraft"
     },
@@ -333,6 +338,10 @@
           "a": "Yes, the system is being developed for both salmon and trout. Trout feed at the surface, where the microphones above the water hear them. Salmon feed further down, where the hydrophones hear them."
         },
         {
+          "q": "Does Phoniq work for cod?",
+          "a": "Cod is a vocal species: it makes sounds of its own, which makes it a good candidate for listening. We have not tested on cod yet, but would love to: [get in touch](mailto:skage@phoniq.no)."
+        },
+        {
           "q": "How does Phoniq know when the fish are full?",
           "a": "Feeding fish make sound. As appetite fades, the soundscape changes. Phoniq measures appetite through the whole meal and throttles feeding as the fish approach the satiety point, before the pellet reaches the bottom."
         },
@@ -361,10 +370,11 @@
           "a": "Phoniq AS in Bergen, Norway, org. no. 937 389 086: a new company developing the technology together with fish farmers. [Read our story](/en/about). The research behind it is in [our white papers](/Whitepapers/)."
         }
       ],
-      "speciesLabel": "Salmon and trout",
+      "speciesLabel": "Trout and salmon",
       "speciesTitle": "Hearing the fish where they feed.",
-      "speciesLead": "Salmon take their feed down in the pen, where the hydrophones hear them eat. Trout feed at the surface, where the microphones above the water pick up the activity. With several microphones above and below the water in one station, we are building one system for both species. The camera is there in support, not as the only source.",
+      "speciesLead": "Trout feed at the surface, where the microphones above the water pick up the activity. Salmon take their feed down in the pen, where the hydrophones hear them eat. With several microphones above and below the water in one station, we are building one system for both species. The camera is there in support, not as the only source.",
       "speciesCodev": "Phoniq is a new company. We develop the technology together with fish farmers, at their sites and with their fish, and teach the AI the soundscape where it will be used.",
+      "speciesCod": "Cod is a vocal species: it makes sounds of its own. We would love to test the technology on cod: [get in touch](mailto:skage@phoniq.no).",
       "footAbout": "About",
       "footSust": "Sustainability"
     }

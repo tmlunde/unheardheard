@@ -12,11 +12,13 @@ Fisk som spiser lager lyd. Når appetitten avtar, endres lydbildet. Phoniq regis
 2. **Forstå: Lyd blir til mening.** Phoniq trener AI på lydbildet på deres lokasjon, og skiller spising fra vind, sjø og fartøy for å forstå når fisken er mett.
 3. **Spar fôr: Kontinuerlig appetittscore.** Appetitten måles hele måltidet. Når fisken nærmer seg mettpunktet, strupes fôringen, før pelleten når bunnen.
 
-## Laks og ørret: Hører fisken der den spiser.
+## Ørret og laks: Hører fisken der den spiser.
 
-Laksen tar fôret nede i merden, og der hører hydrofonene spisingen. Ørreten spiser i overflaten, og der fanger mikrofonene over vann opp aktiviteten. Med flere mikrofoner over og under vann i samme stasjon bygger vi ett system for begge artene. Kameraet er med som støtte, ikke som eneste kilde.
+Ørreten spiser i overflaten, og der fanger mikrofonene over vann opp aktiviteten. Laksen tar fôret nede i merden, og der hører hydrofonene spisingen. Med flere mikrofoner over og under vann i samme stasjon bygger vi ett system for begge artene. Kameraet er med som støtte, ikke som eneste kilde.
 
 Phoniq er et nytt selskap. Vi utvikler teknologien sammen med oppdretterne, på deres lokaliteter og med deres fisk, og lærer AI-en lydbildet der den skal brukes.
+
+Torsken lager lyd selv. Vi vil gjerne teste teknologien på torsk: skage@phoniq.no.
 
 ## Ører som aldri går av vakt.
 
@@ -56,6 +58,10 @@ Det er målet, og det vi utvikler sammen med oppdretterne. Phoniq måler appetit
 ### Fungerer Phoniq for ørret?
 
 Ja, systemet utvikles for både laks og ørret. Ørreten spiser i overflaten, der mikrofonene over vann hører den. Laksen spiser lenger nede, der hydrofonene hører den.
+
+### Fungerer Phoniq for torsk?
+
+Torsken lager lyd selv, og det gjør den til en god kandidat for lytting. Vi har ikke testet på torsk ennå, men vil gjerne: [ta kontakt](mailto:skage@phoniq.no).
 
 ### Hvordan vet Phoniq når fisken er mett?
 

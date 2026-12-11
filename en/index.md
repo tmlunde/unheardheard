@@ -12,11 +12,13 @@ Feeding fish make sound. As appetite fades, the soundscape changes. Phoniq regis
 2. **Understand: Sound becomes meaning.** Phoniq trains AI on the soundscape at your site, telling feeding apart from wind, sea and vessels to know when the fish are full.
 3. **Save feed: Continuous appetite score.** Appetite is measured through the whole meal. As the fish approach the satiety point, feeding is throttled, before the pellet reaches the bottom.
 
-## Salmon and trout: Hearing the fish where they feed.
+## Trout and salmon: Hearing the fish where they feed.
 
-Salmon take their feed down in the pen, where the hydrophones hear them eat. Trout feed at the surface, where the microphones above the water pick up the activity. With several microphones above and below the water in one station, we are building one system for both species. The camera is there in support, not as the only source.
+Trout feed at the surface, where the microphones above the water pick up the activity. Salmon take their feed down in the pen, where the hydrophones hear them eat. With several microphones above and below the water in one station, we are building one system for both species. The camera is there in support, not as the only source.
 
 Phoniq is a new company. We develop the technology together with fish farmers, at their sites and with their fish, and teach the AI the soundscape where it will be used.
+
+Cod is a vocal species: it makes sounds of its own. We would love to test the technology on cod: skage@phoniq.no.
 
 ## Ears that never clock out.
 
@@ -56,6 +58,10 @@ That is the goal, and what we are developing together with fish farmers. Phoniq 
 ### Does Phoniq work for trout?
 
 Yes, the system is being developed for both salmon and trout. Trout feed at the surface, where the microphones above the water hear them. Salmon feed further down, where the hydrophones hear them.
+
+### Does Phoniq work for cod?
+
+Cod is a vocal species: it makes sounds of its own, which makes it a good candidate for listening. We have not tested on cod yet, but would love to: [get in touch](mailto:skage@phoniq.no).
 
 ### How does Phoniq know when the fish are full?
 

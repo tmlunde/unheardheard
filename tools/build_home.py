@@ -162,7 +162,7 @@ def context(lang):
     return {
         'aboutHref': LANGS[lang]['about'],
         'sustHref': LANGS[lang]['sust'],
-        't': dict(t, faq=[dict(q, html=link_html(q['a'])) for q in t['faq']]), 'wordHtml': word_html(t['words'][0]), 'pingHtml': PING,
+        't': dict(t, faq=[dict(q, html=link_html(q['a'])) for q in t['faq']], speciesCodHtml=link_html(t['speciesCod'])), 'wordHtml': word_html(t['words'][0]), 'pingHtml': PING,
         'fh': visible, 'fg': {'s': 1},
         'steps': [dict(s, d=250 + i * 550, **visible) for i, s in enumerate(t['steps'])],
         'fCircle': True, 'fHatch': False, 'fWave': False, 'fPanel': False,
@@ -258,7 +258,7 @@ def markdown(lang):
            '> %s' % L['desc'], '', t['lead'], '',
            '## %s' % t['feedTitle'], '', t['feedLead'], '']
     out += ['%s. **%s: %s.** %s' % (int(s['n']), s['verb'], s['title'], s['body']) for s in t['steps']] + ['']
-    out += ['## %s: %s' % (t['speciesLabel'], t['speciesTitle']), '', t['speciesLead'], '', t['speciesCodev'], '']
+    out += ['## %s: %s' % (t['speciesLabel'], t['speciesTitle']), '', t['speciesLead'], '', t['speciesCodev'], '', link_text(t['speciesCod']), '']
     out += ['## %s' % t['condTitle'], '', t['condLead'], '']
     out += ['- **%s:** %s' % (c['big'], c['body']) for c in t['conds']] + ['']
     out += ['## %s' % t['filmTitle'], '', '%s https://vimeo.com/%s' % (t['filmLead'], t['filmL']), '']
